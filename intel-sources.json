@@ -24,18 +24,6 @@
    ],
    "muted": false,
    "speciesId": "008"
-  },
-  {
-   "id": "cha002",
-   "name": "游商 · 老周",
-   "kind": "person",
-   "avatar": "",
-   "title": "荒野游商",
-   "battle": [
-    "2333-02-20"
-   ],
-   "muted": false,
-   "note": "七天后断线示例"
   }
  ]
 }
