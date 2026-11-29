@@ -3,90 +3,282 @@
  "days": {
   "2333-03-01": {
    "gossip": {
-    "top": { "text": "水脉两族族尊于断流峡私斗，沧水獭一脉落败，浪浪獭连夜接管水权", "used": "done", "note": "第 3 天兑现" },
-    "blast": { "text": "煌焰猫族长与御兽师当众翻脸，火绒猫一脉三日内迁出火脉", "used": "open", "note": "" },
-    "hot": { "text": "城南斗场传武小狗七连败，看客已改口叫「七连跪」", "used": "open", "note": "" }
+    "top": {
+     "text": "水脉两族族尊于断流峡私斗，沧水獭一脉落败，浪浪獭连夜接管水权",
+     "used": "done",
+     "note": "第 3 天兑现"
+    },
+    "blast": {
+     "text": "煌焰猫族长与御兽师当众翻脸，火绒猫一脉三日内迁出火脉",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "城南斗场传武小狗七连败，看客已改口叫「七连跪」",
+     "used": "open",
+     "note": ""
+    }
    },
    "contest": {
-    "top": { "text": "九牧联盟秋季排位赛改规：族尊段不得越级报名", "used": "open", "note": "" },
-    "blast": { "text": "匿名御兽师携三只初灵越级挑落精英，疑藏「元」字血脉", "used": "open", "note": "" },
-    "hot": { "text": "东区斗场今日押注：武豪对浮水鸥，赔率三比七", "used": "done", "note": "" }
+    "top": {
+     "text": "九牧联盟秋季排位赛改规：族尊段不得越级报名",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "匿名御兽师携三只初灵越级挑落精英，疑藏「元」字血脉",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "东区斗场今日押注：武豪对浮水鸥，赔率三比七",
+     "used": "done",
+     "note": ""
+    }
    },
    "resource": {
-    "top": { "text": "荒野北缘裂谷现中型灵矿，联盟封区三日", "used": "open", "note": "" },
-    "blast": { "text": "古森鹿一脉看守的青芽泉泉眼位移，坐标只有族内三人知晓", "used": "open", "note": "" },
-    "hot": { "text": "城西黑市有人甩卖「水之波动」残页，真假未知", "used": "done", "note": "抄本，没用" }
+    "top": {
+     "text": "荒野北缘裂谷现中型灵矿，联盟封区三日",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "古森鹿一脉看守的青芽泉泉眼位移，坐标只有族内三人知晓",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "城西黑市有人甩卖「水之波动」残页，真假未知",
+     "used": "done",
+     "note": "抄本，没用"
+    }
    },
    "manual": {
-    "top": { "text": "御兽师协会修订《升灵期技能核心凝练纲要》，新增「双核」禁条", "used": "open", "note": "" },
-    "blast": { "text": "某枢座私传「以痛代悟」偏方，三例成两例精神崩坏", "used": "open", "note": "" },
-    "hot": { "text": "新手圈流行「一夜冥想法」，学术协会已辟谣", "used": "void", "note": "" }
+    "top": {
+     "text": "御兽师协会修订《升灵期技能核心凝练纲要》，新增「双核」禁条",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "某枢座私传「以痛代悟」偏方，三例成两例精神崩坏",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "新手圈流行「一夜冥想法」，学术协会已辟谣",
+     "used": "void",
+     "note": ""
+    }
    }
   },
   "2333-03-02": {
    "gossip": {
-    "top": { "text": "浪浪獭接管水权第三日，沧水獭族长闭门谢客，族内已有人另投", "used": "open", "note": "" },
-    "blast": { "text": "火绒猫迁族途中遭荒野兽群截道，损失两车灵材", "used": "open", "note": "" },
-    "hot": { "text": "斗场看客改押「七连跪」第八场，赌他能赢", "used": "open", "note": "" }
+    "top": {
+     "text": "浪浪獭接管水权第三日，沧水獭族长闭门谢客，族内已有人另投",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "火绒猫迁族途中遭荒野兽群截道，损失两车灵材",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "斗场看客改押「七连跪」第八场，赌他能赢",
+     "used": "open",
+     "note": ""
+    }
    },
    "contest": {
-    "top": { "text": "秋赛预选名单公示：七人因「血脉来源不明」被刷", "used": "open", "note": "" },
-    "blast": { "text": "东区擂主浮水鸥赛前失踪半日，回来时翅上带伤", "used": "open", "note": "" },
-    "hot": { "text": "城南斗场临时加赛，武小狗对无名新人", "used": "open", "note": "" }
+    "top": {
+     "text": "秋赛预选名单公示：七人因「血脉来源不明」被刷",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "东区擂主浮水鸥赛前失踪半日，回来时翅上带伤",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "城南斗场临时加赛，武小狗对无名新人",
+     "used": "open",
+     "note": ""
+    }
    },
    "resource": {
-    "top": { "text": "联盟封区令延至五日，北缘裂谷外围出现私采者", "used": "open", "note": "" },
-    "blast": { "text": "有人拿着「青芽泉」旧图在荒野兜售，疑为假图", "used": "done", "note": "私信印证是假的" },
-    "hot": { "text": "黑市「水之波动」残页被证实为抄本", "used": "open", "note": "" }
+    "top": {
+     "text": "联盟封区令延至五日，北缘裂谷外围出现私采者",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "有人拿着「青芽泉」旧图在荒野兜售，疑为假图",
+     "used": "done",
+     "note": "私信印证是假的"
+    },
+    "hot": {
+     "text": "黑市「水之波动」残页被证实为抄本",
+     "used": "open",
+     "note": ""
+    }
    },
    "manual": {
-    "top": { "text": "协会派员下区抽查「双核」违规，三日内到九牧", "used": "open", "note": "" },
-    "blast": { "text": "某学院私开「速成凝练班」，收费奇高", "used": "open", "note": "" },
-    "hot": { "text": "《纲要》修订版全文流出，新手圈连夜传抄", "used": "open", "note": "" }
+    "top": {
+     "text": "协会派员下区抽查「双核」违规，三日内到九牧",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "某学院私开「速成凝练班」，收费奇高",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "《纲要》修订版全文流出，新手圈连夜传抄",
+     "used": "open",
+     "note": ""
+    }
    }
   },
   "2333-03-03": {
    "gossip": {
-    "top": { "text": "沧水獭族长当众让权，浪浪獭正式接掌水脉", "used": "open", "note": "" },
-    "blast": { "text": "煌焰猫族长之女离族未归，火脉内部传「被扣」", "used": "open", "note": "" },
-    "hot": { "text": "「七连跪」第八场赢了，看客改叫「八连胜」", "used": "open", "note": "" }
+    "top": {
+     "text": "沧水獭族长当众让权，浪浪獭正式接掌水脉",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "煌焰猫族长之女离族未归，火脉内部传「被扣」",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "「七连跪」第八场赢了，看客改叫「八连胜」",
+     "used": "open",
+     "note": ""
+    }
    },
    "contest": {
-    "top": { "text": "秋赛正赛延期七日，因预选名单争议未平", "used": "open", "note": "" },
-    "blast": { "text": "浮水鸥退赛，官方称「伤情」，圈内称「避战」", "used": "open", "note": "" },
-    "hot": { "text": "无名新人连挑三名精英，身份成谜", "used": "open", "note": "" }
+    "top": {
+     "text": "秋赛正赛延期七日，因预选名单争议未平",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "浮水鸥退赛，官方称「伤情」，圈内称「避战」",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "无名新人连挑三名精英，身份成谜",
+     "used": "open",
+     "note": ""
+    }
    },
    "resource": {
-    "top": { "text": "北缘裂谷灵矿归属裁定：三成归联盟，七成归发现者", "used": "open", "note": "" },
-    "blast": { "text": "青芽泉新泉眼确认，古森鹿一脉封锁周边", "used": "open", "note": "" },
-    "hot": { "text": "私采者被逮两人，灵材没收", "used": "open", "note": "" }
+    "top": {
+     "text": "北缘裂谷灵矿归属裁定：三成归联盟，七成归发现者",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "青芽泉新泉眼确认，古森鹿一脉封锁周边",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "私采者被逮两人，灵材没收",
+     "used": "open",
+     "note": ""
+    }
    },
    "manual": {
-    "top": { "text": "抽查组进驻九牧，首日查停两家「速成班」", "used": "open", "note": "" },
-    "blast": { "text": "「双核」禁条细则公布：同核异属者一律判废", "used": "open", "note": "" },
-    "hot": { "text": "学院圈传「以痛代悟」改头换面复课", "used": "open", "note": "" }
+    "top": {
+     "text": "抽查组进驻九牧，首日查停两家「速成班」",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "「双核」禁条细则公布：同核异属者一律判废",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "学院圈传「以痛代悟」改头换面复课",
+     "used": "open",
+     "note": ""
+    }
    }
   },
   "2333-03-04": {
    "gossip": {
-    "top": { "text": "水脉新主首日议事，三族代表缺席其二", "used": "open", "note": "" },
-    "blast": { "text": "火绒猫一族落脚荒野东口，与当地猎团起摩擦", "used": "open", "note": "" },
-    "hot": { "text": "「八连胜」本人否认连胜，称「对手让的」", "used": "open", "note": "" }
+    "top": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    }
    },
    "contest": {
-    "top": { "text": "秋赛正赛名单终定，两席空缺由预选递补", "used": "open", "note": "" },
-    "blast": { "text": "退赛的浮水鸥出现在荒野北缘，有人见其与私采者同行", "used": "open", "note": "" },
-    "hot": { "text": "城南斗场开出「新人王」盘口", "used": "open", "note": "" }
+    "top": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    }
    },
    "resource": {
-    "top": { "text": "联盟设「北缘矿务司」，矿工登记制", "used": "open", "note": "" },
-    "blast": { "text": "青芽泉周边发现第二处泉眼，古森鹿一脉未表态", "used": "open", "note": "" },
-    "hot": { "text": "黑市灵材价跌三成，因矿务司将查来源", "used": "open", "note": "" }
+    "top": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    }
    },
    "manual": {
-    "top": { "text": "抽查组公布首批合格名单，九牧两家学院在列", "used": "open", "note": "" },
-    "blast": { "text": "「双核」判废首例：一名精英御兽师被降级", "used": "open", "note": "" },
-    "hot": { "text": "新手圈转卖「合格学院」入学名额", "used": "open", "note": "" }
+    "top": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    }
    }
   }
  }
