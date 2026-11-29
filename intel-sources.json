@@ -4,22 +4,26 @@
    "id": "cha001",
    "name": "示例人物",
    "kind": "person",
-   "avatar": "",
    "title": "九牧联盟 · 职业御兽师",
-   "battle": ["2333-03-01", "2333-03-02", "2333-03-03"],
-   "muted": false,
-   "note": ""
+   "avatar": "",
+   "battle": [
+    "2333-03-01",
+    "2333-03-02",
+    "2333-03-03"
+   ],
+   "muted": false
   },
   {
    "id": "ind001",
    "name": "沐沐",
    "kind": "vow",
-   "avatar": "",
-   "speciesId": "008",
    "title": "浪浪獭 · 族尊",
-   "battle": ["2333-03-03"],
+   "avatar": "",
+   "battle": [
+    "2333-03-03"
+   ],
    "muted": false,
-   "note": ""
+   "speciesId": "008"
   },
   {
    "id": "cha002",
@@ -27,7 +31,9 @@
    "kind": "person",
    "avatar": "",
    "title": "荒野游商",
-   "battle": ["2333-02-20"],
+   "battle": [
+    "2333-02-20"
+   ],
    "muted": false,
    "note": "七天后断线示例"
   }
