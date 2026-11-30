@@ -811,6 +811,170 @@
                 "spd": 49
             },
             "rank": ""
+        },
+        {
+            "id": "498",
+            "name": "小牙豚",
+            "types": [
+                "地面",
+                "草"
+            ],
+            "stage": "一阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "",
+            "abilityEffect": "",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [],
+            "evoTo": [
+                "499"
+            ],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "",
+            "height": 0.5,
+            "weight": 12,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "地面",
+                "phylum": "脊索动物",
+                "class": "哺乳",
+                "order": "偶蹄",
+                "family": "猪",
+                "genus": "穰豕",
+                "species": "丰收豕"
+            },
+            "region": [
+                "九牧地区"
+            ],
+            "origin": "山海经-当康；野猪（Sus scrofa）",
+            "image": "sprites/498.png",
+            "shiny": [
+                "sprites/498_s.png"
+            ],
+            "description": "小牙豚会用前蹄刨开田土，捡食收割后漏下的谷粒。吃饱后，它常在原地踏步。农人把这个动作叫作「穰舞」，并相信它踏得越欢，当年的收成越好。",
+            "stats": {
+                "hp": 68,
+                "atk": 44,
+                "def": 68,
+                "spAtk": 22,
+                "spDef": 52,
+                "spd": 20
+            },
+            "rank": ""
+        },
+        {
+            "id": "499",
+            "name": "谷牙豚",
+            "types": [
+                "地面",
+                "草"
+            ],
+            "stage": "二阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "",
+            "abilityEffect": "",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [
+                "498"
+            ],
+            "evoTo": [
+                "500"
+            ],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "",
+            "height": 1.1,
+            "weight": 78,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "地面",
+                "phylum": "脊索动物",
+                "class": "哺乳",
+                "order": "偶蹄",
+                "family": "猪",
+                "genus": "穰豕",
+                "species": "丰收豕"
+            },
+            "region": [
+                "九牧地区"
+            ],
+            "origin": "山海经-当康；野猪（Sus scrofa）",
+            "image": "sprites/499.png",
+            "shiny": [
+                "sprites/499_s.png"
+            ],
+            "description": "谷牙豚能拱开收割后变硬的田土，把埋在土里的漏谷翻出来。农人收完谷后常留一垄给它，因为它翻过的地更松，来年更好下种。",
+            "stats": {
+                "hp": 100,
+                "atk": 55,
+                "def": 95,
+                "spAtk": 31,
+                "spDef": 75,
+                "spd": 40
+            },
+            "rank": ""
+        },
+        {
+            "id": "500",
+            "name": "丰收豕",
+            "types": [
+                "地面",
+                "草"
+            ],
+            "stage": "三阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "",
+            "abilityEffect": "",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [
+                "499"
+            ],
+            "evoTo": [],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "",
+            "height": 2.0,
+            "weight": 320,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "地面",
+                "phylum": "脊索动物",
+                "class": "哺乳",
+                "order": "偶蹄",
+                "family": "猪",
+                "genus": "穰豕",
+                "species": "丰收豕"
+            },
+            "region": [
+                "九牧地区"
+            ],
+            "origin": "山海经-当康；野猪（Sus scrofa）",
+            "image": "sprites/500.png",
+            "shiny": [
+                "sprites/500_s.png"
+            ],
+            "description": "丰收豕会带领族群在田里捡食落谷，不碰未收割的庄稼。据说丰收豕走过田埂，庄稼会大丰收。",
+            "stats": {
+                "hp": 135,
+                "atk": 80,
+                "def": 120,
+                "spAtk": 40,
+                "spDef": 105,
+                "spd": 50
+            },
+            "rank": ""
         }
     ]
 }
