@@ -49,7 +49,7 @@ vowmon_data/
 - `js/global-search.js`、`js/intel-data.js`、`js/myth-data-loader.js`
 - `functions/data/[[path]].js` 的路径白名单
 - 各后台页面的上传 / 拉取路径
-- `..\site\README.md`、`..\docs\AI-GUIDE.md`、`..\site\INTEL-README.md`
+- `..\site\README.md`、`..\docs\AI-GUIDE.md`、`..\docs\INTEL-README.md`
 
 ## 兼容约定
 
