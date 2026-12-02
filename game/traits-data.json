@@ -13,6 +13,47 @@
             "hiddenPokemons": [],
             "effect": "晴天环境下，自身速度提升至2倍。",
             "origin": "宝可梦-叶绿素"
+        },
+        {
+            "id": "t002",
+            "name": "余烬鳞",
+            "types": [
+                "火"
+            ],
+            "pokemons": [
+                "炭尾蜥"
+            ],
+            "hiddenPokemons": [],
+            "effect": "受到接触类招式攻击时，有30%的几率使攻击者灼伤。",
+            "origin": "原创"
+        },
+        {
+            "id": "t003",
+            "name": "赤甲",
+            "types": [
+                "火",
+                "格斗"
+            ],
+            "pokemons": [
+                "赤甲兽"
+            ],
+            "hiddenPokemons": [],
+            "effect": "受到火属性招式攻击时，伤害减半。",
+            "origin": "原创"
+        },
+        {
+            "id": "t004",
+            "name": "熔翼",
+            "types": [
+                "火",
+                "龙"
+            ],
+            "pokemons": [
+                "熔翼龙"
+            ],
+            "hiddenPokemons": [],
+            "effect": "自身火属性和龙属性招式的威力提升20%。",
+            "origin": "原创"
         }
     ]
 }

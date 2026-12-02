@@ -975,6 +975,157 @@
                 "spd": 50
             },
             "rank": ""
+        },
+        {
+            "id": "501",
+            "name": "炭尾蜥",
+            "types": [
+                "火"
+            ],
+            "stage": "一阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "余烬鳞",
+            "abilityEffect": "受到接触类招式攻击时，有30%的几率使攻击者灼伤。",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [],
+            "evoTo": [
+                "502"
+            ],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "",
+            "height": 0.55,
+            "weight": 7.8,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "火",
+                "phylum": "脊索动物",
+                "class": "爬行",
+                "order": "有鳞",
+                "family": "蜥",
+                "genus": "炭尾",
+                "species": "熔翼龙"
+            },
+            "region": [],
+            "origin": "神话-沙罗曼达；现实-蜥蜴",
+            "image": "",
+            "shiny": [],
+            "description": "尾尖缀着一簇温热的余烬，短足在碎石间穿行时会先把尾巴压低。它靠舔食岩壁上的热苔维生，受惊时会把身体缩成一团。",
+            "stats": {
+                "hp": 50,
+                "atk": 46,
+                "def": 40,
+                "spAtk": 55,
+                "spDef": 38,
+                "spd": 45
+            },
+            "rank": ""
+        },
+        {
+            "id": "502",
+            "name": "赤甲兽",
+            "types": [
+                "火",
+                "格斗"
+            ],
+            "stage": "二阶",
+            "evoPos": "中间",
+            "form": "主形态",
+            "ability": "赤甲",
+            "abilityEffect": "受到火属性招式攻击时，伤害减半。",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [
+                "501"
+            ],
+            "evoTo": [
+                "503"
+            ],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "",
+            "height": 1.15,
+            "weight": 36,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "火",
+                "phylum": "脊索动物",
+                "class": "爬行",
+                "order": "有鳞",
+                "family": "蜥",
+                "genus": "炭尾",
+                "species": "熔翼龙"
+            },
+            "region": [],
+            "origin": "神话-沙罗曼达；现实-蜥蜴、兽脚类恐龙",
+            "image": "",
+            "shiny": [],
+            "description": "炭尾蜥在熔岩地带蜕去旧鳞后，肩背凝成赤色甲壳。它用后肢撑起身体，短前肢刨开冷却的岩渣，寻找埋在下面的热石。",
+            "stats": {
+                "hp": 75,
+                "atk": 65,
+                "def": 55,
+                "spAtk": 75,
+                "spDef": 55,
+                "spd": 71
+            },
+            "rank": ""
+        },
+        {
+            "id": "503",
+            "name": "熔翼龙",
+            "types": [
+                "火",
+                "龙"
+            ],
+            "stage": "三阶",
+            "evoPos": "最终",
+            "form": "主形态",
+            "ability": "熔翼",
+            "abilityEffect": "自身火属性和龙属性招式的威力提升20%。",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [
+                "502"
+            ],
+            "evoTo": [],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "",
+            "height": 2.1,
+            "weight": 118,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "火",
+                "phylum": "脊索动物",
+                "class": "爬行",
+                "order": "有鳞",
+                "family": "蜥",
+                "genus": "炭尾",
+                "species": "熔翼龙"
+            },
+            "region": [],
+            "origin": "神话-沙罗曼达、西方龙；现实-兽脚类恐龙",
+            "image": "",
+            "shiny": [],
+            "description": "赤甲兽在雷暴引燃山脊后，背甲裂开并展开覆着熔壳的翼膜。它借火山口的热流盘旋，翼缘不断滴落火星，却很少主动点燃地面。",
+            "stats": {
+                "hp": 100,
+                "atk": 90,
+                "def": 80,
+                "spAtk": 100,
+                "spDef": 70,
+                "spd": 90
+            },
+            "rank": ""
         }
     ]
 }
