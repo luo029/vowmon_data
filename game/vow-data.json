@@ -1012,7 +1012,7 @@
             },
             "region": [],
             "origin": "宝可梦-小火龙；神话-沙罗曼达；现实-中国石龙子（Plestiodon chinensis）",
-            "image": "",
+            "image": "sprites/909.png",
             "shiny": [],
             "description": "常出没于废灶与灰堆，靠余温保温，受惊时缩成土块状。",
             "stats": {
@@ -1064,7 +1064,7 @@
             },
             "region": [],
             "origin": "宝可梦-小火龙；神话-沙罗曼达；现实-中国石龙子（Plestiodon chinensis）",
-            "image": "",
+            "image": "sprites/910.png",
             "shiny": [],
             "description": "背脊的陶片在窑火边烧结成陶，常守在窑口吸收余热。",
             "stats": {
@@ -1114,7 +1114,7 @@
             },
             "region": [],
             "origin": "宝可梦-小火龙；神话-沙罗曼达；现实-中国石龙子（Plestiodon chinensis）",
-            "image": "",
+            "image": "sprites/911.png",
             "shiny": [],
             "description": "身子像一条伏地的龙窑，走过之处，泥土也被烤成砖块。",
             "stats": {
