@@ -975,6 +975,157 @@
                 "spd": 50
             },
             "rank": ""
+        },
+        {
+            "id": "909",
+            "name": "泥坯蜥",
+            "types": [
+                "火"
+            ],
+            "stage": "一阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "",
+            "abilityEffect": "",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [],
+            "evoTo": [
+                "910"
+            ],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "",
+            "height": 0.4,
+            "weight": 6.5,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "火",
+                "phylum": "脊索动物",
+                "class": "爬行",
+                "order": "有鳞",
+                "family": "石龙子",
+                "genus": "陶窑",
+                "species": "窑变龙"
+            },
+            "region": [],
+            "origin": "宝可梦-小火龙；神话-沙罗曼达；现实-中国石龙子（Plestiodon chinensis）",
+            "image": "",
+            "shiny": [],
+            "description": "常出没于废灶与灰堆，靠余温保温，受惊时缩成土块状。",
+            "stats": {
+                "hp": 56,
+                "atk": 45,
+                "def": 60,
+                "spAtk": 60,
+                "spDef": 42,
+                "spd": 25
+            },
+            "rank": ""
+        },
+        {
+            "id": "910",
+            "name": "陶胎蜥",
+            "types": [
+                "火",
+                "岩石"
+            ],
+            "stage": "二阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "",
+            "abilityEffect": "",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [
+                "909"
+            ],
+            "evoTo": [
+                "911"
+            ],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "",
+            "height": 1.0,
+            "weight": 58,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "火",
+                "phylum": "脊索动物",
+                "class": "爬行",
+                "order": "有鳞",
+                "family": "石龙子",
+                "genus": "陶窑",
+                "species": "窑变龙"
+            },
+            "region": [],
+            "origin": "宝可梦-小火龙；神话-沙罗曼达；现实-中国石龙子（Plestiodon chinensis）",
+            "image": "",
+            "shiny": [],
+            "description": "背脊的陶片在窑火边烧结成陶，常守在窑口吸收余热。",
+            "stats": {
+                "hp": 82,
+                "atk": 56,
+                "def": 88,
+                "spAtk": 80,
+                "spDef": 62,
+                "spd": 32
+            },
+            "rank": ""
+        },
+        {
+            "id": "911",
+            "name": "窑变龙",
+            "types": [
+                "火",
+                "岩石"
+            ],
+            "stage": "三阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "",
+            "abilityEffect": "",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [
+                "910"
+            ],
+            "evoTo": [],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "",
+            "height": 2.5,
+            "weight": 900,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "火",
+                "phylum": "脊索动物",
+                "class": "爬行",
+                "order": "有鳞",
+                "family": "石龙子",
+                "genus": "陶窑",
+                "species": "窑变龙"
+            },
+            "region": [],
+            "origin": "宝可梦-小火龙；神话-沙罗曼达；现实-中国石龙子（Plestiodon chinensis）",
+            "image": "",
+            "shiny": [],
+            "description": "身子像一条伏地的龙窑，走过之处，泥土也被烤成砖块。",
+            "stats": {
+                "hp": 110,
+                "atk": 64,
+                "def": 106,
+                "spAtk": 109,
+                "spDef": 88,
+                "spd": 58
+            },
+            "rank": ""
         }
     ]
 }
