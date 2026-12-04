@@ -46,7 +46,7 @@
   },
   "ranks.c2": {
    "label": "精灵阶元与权限 · p #2",
-   "html": "\n            精灵与御兽师的等级，本质上是<b>「在生态界中占据的地位」</b>。\n            高阶精灵形态不变，改变的是权限、法则与技能特效——蟋蟀永远是蟋蟀，龙永远是龙。\n        "
+   "html": "\n            精灵与御兽师的等级，本质上是<b>「在生态界中占据的地位」</b>。\n            高阶精灵形态不变，改变的是权限、法则与招式特效——蟋蟀永远是蟋蟀，龙永远是龙。\n        "
   },
   "ranks.c110": {
    "label": "核心三律 · 标题",
@@ -58,7 +58,7 @@
   },
   "ranks.c3": {
    "label": "力 战力 · p #1",
-   "html": "精灵自身的<b>数值面板与技能</b>，是纯粹的实力。有【力】不需要争夺，修炼就能增长。"
+   "html": "精灵自身的<b>数值面板与招式</b>，是纯粹的实力。有【力】不需要争夺，修炼就能增长。"
   },
   "ranks.c112": {
    "label": "位 生态位 · 标题",
@@ -214,7 +214,7 @@
   },
   "ranks.c30": {
    "label": "阶元权限总表 · td #9",
-   "html": "基础觉醒：掌握本能技能，纯看数值。"
+   "html": "基础觉醒：掌握本能招式，纯看数值。"
   },
   "ranks.c31": {
    "label": "阶元权限总表 · td #10",
@@ -230,7 +230,7 @@
   },
   "ranks.c35": {
    "label": "阶元权限总表 · td #14",
-   "html": "形态跃迁：完成进化，技能体系成型。"
+   "html": "形态跃迁：完成进化，招式体系成型。"
   },
   "ranks.c36": {
    "label": "阶元权限总表 · td #15",
@@ -246,7 +246,7 @@
   },
   "ranks.c40": {
    "label": "阶元权限总表 · td #19",
-   "html": "种群之主：统御同科，技能产生共鸣。"
+   "html": "种群之主：统御同科，招式产生共鸣。"
   },
   "ranks.c41": {
    "label": "阶元权限总表 · td #20",
@@ -262,11 +262,11 @@
   },
   "ranks.c45": {
    "label": "阶元权限总表 · td #24",
-   "html": "生命支点：统合多科特征，技能绝对特效。"
+   "html": "生命支点：统合多科特征，招式绝对特效。"
   },
   "ranks.c46": {
    "label": "阶元权限总表 · td #25",
-   "html": "修改技能特效"
+   "html": "修改招式特效"
   },
   "ranks.c47": {
    "label": "阶元权限总表 · td #26",
@@ -342,7 +342,7 @@
   },
   "ranks.c68": {
    "label": "八阶逐级拆解 · div #2",
-   "html": "<b class=\"label\"><i class=\"fa-solid fa-location-dot\"></i>定位</b>底层基石。纯靠自身面板（六维）和【技能核心】打输出，打不过就是数值不够。"
+   "html": "<b class=\"label\"><i class=\"fa-solid fa-location-dot\"></i>定位</b>底层基石。纯靠自身面板（六维）和【招式核心】打输出，打不过就是数值不够。"
   },
   "ranks.c69": {
    "label": "八阶逐级拆解 · div #3",
@@ -374,7 +374,7 @@
   },
   "ranks.c76": {
    "label": "八阶逐级拆解 · div #10",
-   "html": "<b class=\"label\"><i class=\"fa-solid fa-moon\"></i>无权时</b>只是一只面板极高、技能极强的散修，不影响环境。"
+   "html": "<b class=\"label\"><i class=\"fa-solid fa-moon\"></i>无权时</b>只是一只面板极高、招式极强的散修，不影响环境。"
   },
   "ranks.c77": {
    "label": "八阶逐级拆解 · div #11",
@@ -386,7 +386,7 @@
   },
   "ranks.c79": {
    "label": "八阶逐级拆解 · div #13",
-   "html": "<b class=\"label\"><i class=\"fa-solid fa-circle-info\"></i>案例</b>虫系某科族尊掌权，一声令下，周围所有虫系技能全部共鸣，形成声浪海啸。"
+   "html": "<b class=\"label\"><i class=\"fa-solid fa-circle-info\"></i>案例</b>虫系某科族尊掌权，一声令下，周围所有虫系招式全部共鸣，形成声浪海啸。"
   },
   "ranks.c80": {
    "label": "八阶逐级拆解 · span #14",
@@ -398,11 +398,11 @@
   },
   "ranks.c82": {
    "label": "八阶逐级拆解 · div #16",
-   "html": "<b class=\"label\"><i class=\"fa-solid fa-moon\"></i>无权时</b>自己打架时，技能自带一种极端的「法则特效」。"
+   "html": "<b class=\"label\"><i class=\"fa-solid fa-moon\"></i>无权时</b>自己打架时，招式自带一种极端的「法则特效」。"
   },
   "ranks.c83": {
    "label": "八阶逐级拆解 · div #17",
-   "html": "<b class=\"label\"><i class=\"fa-solid fa-crown\"></i>掌权后</b>【修改技能 · 特效覆盖】：将自己掌握的「特效法则」强行覆盖给全境同目的精灵。"
+   "html": "<b class=\"label\"><i class=\"fa-solid fa-crown\"></i>掌权后</b>【修改招式 · 特效覆盖】：将自己掌握的「特效法则」强行覆盖给全境同目的精灵。"
   },
   "ranks.c84": {
    "label": "八阶逐级拆解 · div #18",
@@ -410,7 +410,7 @@
   },
   "ranks.c85": {
    "label": "八阶逐级拆解 · div #19",
-   "html": "<b class=\"label\"><i class=\"fa-solid fa-circle-info\"></i>案例</b>火系基座定下【不灭法则】——它掌权期间，全大陆所有火系技能都变成「毒火 / 粘火」，被水浇灭后依然继续燃烧。"
+   "html": "<b class=\"label\"><i class=\"fa-solid fa-circle-info\"></i>案例</b>火系基座定下【不灭法则】——它掌权期间，全大陆所有火系招式都变成「毒火 / 粘火」，被水浇灭后依然继续燃烧。"
   },
   "ranks.c86": {
    "label": "八阶逐级拆解 · span #20",
@@ -450,7 +450,7 @@
   },
   "ranks.c95": {
    "label": "八阶逐级拆解 · div #29",
-   "html": "<b class=\"label\"><i class=\"fa-solid fa-crown\"></i>掌权后</b>【修改外在表现与全图克制】（全图广播）：① 修改本系技能表现——把「燃烧」改成「爆炸」，全天下火系技能全变成爆炸；② 临时反转克制关系——火系律冠正面击败水系律冠并夺权成功，全图立刻变成火克水，直到水系律冠重新打赢。"
+   "html": "<b class=\"label\"><i class=\"fa-solid fa-crown\"></i>掌权后</b>【修改外在表现与全图克制】（全图广播）：① 修改本系招式表现——把「燃烧」改成「爆炸」，全天下火系招式全变成爆炸；② 临时反转克制关系——火系律冠正面击败水系律冠并夺权成功，全图立刻变成火克水，直到水系律冠重新打赢。"
   },
   "ranks.c96": {
    "label": "八阶逐级拆解 · div #30",
@@ -502,7 +502,7 @@
   },
   "ranks.c106": {
    "label": "战斗逻辑 · p #1",
-   "html": "低级打高级，哪怕克制，也打不过——<b>数值碾压</b>。但同级别打架，看的是环境、特效和战术（技能核心组合）。"
+   "html": "低级打高级，哪怕克制，也打不过——<b>数值碾压</b>。但同级别打架，看的是环境、特效和战术（招式核心组合）。"
   },
   "ranks.c128": {
    "label": "形态原则 · 标题",
@@ -562,11 +562,11 @@
   },
   "bloodlines.c7": {
    "label": "共鸣机制 · p #1",
-   "html": "\n                御兽师手持<b style=\"color:var(--ink);\">血脉之石</b>，与精灵的<b style=\"color:var(--ink);\">对应后天血脉</b>产生共鸣——\n                由此唤醒精灵沉睡的力量，掌握（或催动）其强大的技能。\n            "
+   "html": "\n                御兽师手持<b style=\"color:var(--ink);\">血脉之石</b>，与精灵的<b style=\"color:var(--ink);\">对应后天血脉</b>产生共鸣——\n                由此唤醒精灵沉睡的力量，掌握（或催动）其强大的招式。\n            "
   },
   "bloodlines.c51": {
    "label": "共鸣机制 · div #1",
-   "html": "\n<b>血脉不是属性，不参与克制。</b><br/>\n<span class=\"type-pill\" style=\"background:#6390F0\"><i class=\"fa-solid fa-droplet\"></i> 水</span>\n                    克制\n                    <span class=\"type-pill\" style=\"background:#EE8130\"><i class=\"fa-solid fa-fire\"></i> 火</span>——\n                    一只拥有【水】血脉的火系精灵，<b>依旧被水系克制</b>。血脉赋予的是「形态与技能」，不是「克制关系」。\n                "
+   "html": "\n<b>血脉不是属性，不参与克制。</b><br/>\n<span class=\"type-pill\" style=\"background:#6390F0\"><i class=\"fa-solid fa-droplet\"></i> 水</span>\n                    克制\n                    <span class=\"type-pill\" style=\"background:#EE8130\"><i class=\"fa-solid fa-fire\"></i> 火</span>——\n                    一只拥有【水】血脉的火系精灵，<b>依旧被水系克制</b>。血脉赋予的是「形态与招式」，不是「克制关系」。\n                "
   },
   "bloodlines.c52": {
    "label": "四大后天血脉 · 标题",
@@ -586,7 +586,7 @@
   },
   "bloodlines.c10": {
    "label": "异变血脉 · div #3",
-   "html": "\n                    与精灵的【异变血脉】共鸣，使用掌握的强大技能。产生<b>可控、可逆</b>的异变。\n                "
+   "html": "\n                    与精灵的【异变血脉】共鸣，使用掌握的强大招式。产生<b>可控、可逆</b>的异变。\n                "
   },
   "bloodlines.c54": {
    "label": "异变血脉 · div #1",
@@ -622,11 +622,11 @@
   },
   "bloodlines.c17": {
    "label": "黑暗血脉 · div #3",
-   "html": "\n                    御兽师持【黑暗之石】与精灵的【黑暗血脉】共鸣，使用掌握的强大技能。\n                    对应精灵被称作<b>【邪恶精灵】、【黑暗精灵】</b>。\n                "
+   "html": "\n                    御兽师持【黑暗之石】与精灵的【黑暗血脉】共鸣，使用掌握的强大招式。\n                    对应精灵被称作<b>【邪恶精灵】、【黑暗精灵】</b>。\n                "
   },
   "bloodlines.c56": {
    "label": "黑暗血脉 · div #1",
-   "html": "<b class=\"label\"><i class=\"fa-solid fa-khanda\"></i>技能</b><span><b>固定四技能</b>，且必定拥有一个强大技能。</span>"
+   "html": "<b class=\"label\"><i class=\"fa-solid fa-khanda\"></i>招式</b><span><b>固定四招式</b>，且必定拥有一个强大招式。</span>"
   },
   "bloodlines.c57": {
    "label": "黑暗血脉 · div #2",
@@ -638,11 +638,11 @@
   },
   "bloodlines.c18": {
    "label": "黑暗血脉 · span #4",
-   "html": "固定四技能"
+   "html": "固定四招式"
   },
   "bloodlines.c19": {
    "label": "黑暗血脉 · span #5",
-   "html": "必带强大技能"
+   "html": "必带强大招式"
   },
   "bloodlines.c20": {
    "label": "黑暗血脉 · span #6",
@@ -670,11 +670,11 @@
   },
   "bloodlines.c25": {
    "label": "光明血脉 · div #3",
-   "html": "\n                    御兽师持【光明之石】与精灵的【光明血脉】共鸣，使用掌握的强大技能。\n                    对应精灵被称作<b>【正义精灵】、【光明精灵】</b>。\n                "
+   "html": "\n                    御兽师持【光明之石】与精灵的【光明血脉】共鸣，使用掌握的强大招式。\n                    对应精灵被称作<b>【正义精灵】、【光明精灵】</b>。\n                "
   },
   "bloodlines.c60": {
    "label": "光明血脉 · div #1",
-   "html": "<b class=\"label\"><i class=\"fa-solid fa-khanda\"></i>技能</b><span><b>固定四技能</b>——随机其他属性的技能，不一定本系；且必定拥有一个强大技能。</span>"
+   "html": "<b class=\"label\"><i class=\"fa-solid fa-khanda\"></i>招式</b><span><b>固定四招式</b>——随机其他属性的招式，不一定本系；且必定拥有一个强大招式。</span>"
   },
   "bloodlines.c61": {
    "label": "光明血脉 · div #2",
@@ -682,11 +682,11 @@
   },
   "bloodlines.c26": {
    "label": "光明血脉 · span #4",
-   "html": "固定四技能"
+   "html": "固定四招式"
   },
   "bloodlines.c27": {
    "label": "光明血脉 · span #5",
-   "html": "技能随机他系"
+   "html": "招式随机他系"
   },
   "bloodlines.c28": {
    "label": "光明血脉 · span #6",
@@ -714,15 +714,15 @@
   },
   "bloodlines.c33": {
    "label": "属性血脉 · div #3",
-   "html": "\n                    与精灵的【属性血脉】共鸣，精灵会多出<b>一个血脉技能</b>与<b>一个属性技能</b>。\n                "
+   "html": "\n                    与精灵的【属性血脉】共鸣，精灵会多出<b>一个血脉招式</b>与<b>一个属性招式</b>。\n                "
   },
   "bloodlines.c63": {
    "label": "属性血脉 · div #1",
-   "html": "<b class=\"label\"><i class=\"fa-solid fa-star\"></i>属性技能</b><span>【本心一击】——固定技能，所有精灵都有。即<b>不改变属性的太晶化 + 太晶爆发</b>；技能属性为属性血脉所代表的属性。</span>"
+   "html": "<b class=\"label\"><i class=\"fa-solid fa-star\"></i>属性招式</b><span>【本心一击】——固定招式，所有精灵都有。即<b>不改变属性的太晶化 + 太晶爆发</b>；招式属性为属性血脉所代表的属性。</span>"
   },
   "bloodlines.c64": {
    "label": "属性血脉 · div #2",
-   "html": "<b class=\"label\"><i class=\"fa-solid fa-people-roof\"></i>血脉技能</b><span>取决于所在族群【族尊】给予的族群技能——<b>随时有可能改变</b>，看族尊的想法。族尊除了本系技能，还需向其他属性的精灵<b>借技能</b>，拿来当本族群的血脉属性技能。</span>"
+   "html": "<b class=\"label\"><i class=\"fa-solid fa-people-roof\"></i>血脉招式</b><span>取决于所在族群【族尊】给予的族群招式——<b>随时有可能改变</b>，看族尊的想法。族尊除了本系招式，还需向其他属性的精灵<b>借招式</b>，拿来当本族群的血脉属性招式。</span>"
   },
   "bloodlines.c65": {
    "label": "属性血脉 · div #3",
@@ -738,7 +738,7 @@
   },
   "bloodlines.c35": {
    "label": "属性血脉 · span #5",
-   "html": "族群技能"
+   "html": "族群招式"
   },
   "bloodlines.c36": {
    "label": "属性血脉 · span #6",
@@ -778,7 +778,7 @@
   },
   "bloodlines.c44": {
    "label": "血脉口诀 · div #6",
-   "html": "血脉给形态与技能，不给克制关系。"
+   "html": "血脉给形态与招式，不给克制关系。"
   },
   "trainers.c83": {
    "label": "开头 · span #1",
@@ -814,7 +814,7 @@
   },
   "trainers.c4": {
    "label": "精神 MIND · p #1",
-   "html": "一个人的<b>灵魂强度</b>，越强越适合当御兽师，也越适合构建<b>技能核心</b>。精神提升后可同步御兽，让御兽加快技能领悟。"
+   "html": "一个人的<b>灵魂强度</b>，越强越适合当御兽师，也越适合构建<b>招式核心</b>。精神提升后可同步御兽，让御兽加快招式领悟。"
   },
   "trainers.c88": {
    "label": "能量 ENERGY · 标题",
@@ -1050,7 +1050,7 @@
   },
   "trainers.c74": {
    "label": "契约与反噬 · div #6",
-   "html": "<b class=\"label\">耗尽</b>当【能量】耗尽，御兽师将<b>感知不到御兽空间</b>：精灵相关 buff 全部失效；御兽只能自主作战，或由御兽师口头下令；通过契约在脑海中下令会消耗能量——所以大部分普通御兽师会<b>喊出技能</b>来传达对战意图，减少能量消耗。"
+   "html": "<b class=\"label\">耗尽</b>当【能量】耗尽，御兽师将<b>感知不到御兽空间</b>：精灵相关 buff 全部失效；御兽只能自主作战，或由御兽师口头下令；通过契约在脑海中下令会消耗能量——所以大部分普通御兽师会<b>喊出招式</b>来传达对战意图，减少能量消耗。"
   },
   "trainers.c75": {
    "label": "契约与反噬 · div #7",
