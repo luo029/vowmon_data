@@ -40,6 +40,32 @@
             "hiddenPokemons": [],
             "effect": "自身 HP 不高于最大 HP 的 1/2 时，自身火系招式威力提升 50%。",
             "origin": "原创；器物-陶窑开窑；宝可梦-猛火"
+        },
+        {
+            "id": "t004",
+            "name": "演奏家",
+            "types": [
+                "虫"
+            ],
+            "pokemons": [
+                "401"
+            ],
+            "hiddenPokemons": [],
+            "effect": "HP 减少的时候，虫属性的招式威力会提高。",
+            "origin": "宝可梦-虫之预感"
+        },
+        {
+            "id": "t005",
+            "name": "音乐家",
+            "types": [
+                "虫"
+            ],
+            "pokemons": [
+                "402"
+            ],
+            "hiddenPokemons": [],
+            "effect": "攻击时，可以将威力较低的招式的威力提高。",
+            "origin": "宝可梦-技术高手"
         }
     ]
 }
