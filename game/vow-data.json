@@ -1132,6 +1132,161 @@
                 "spd": 58
             },
             "rank": ""
+        },
+        {
+            "id": "725",
+            "name": "黑子猫",
+            "types": [
+                "火"
+            ],
+            "stage": "一阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "焦土",
+            "abilityEffect": "将场地变为「焦土」，持续 5 回合；敌方在焦土上每回合结束时损失最大 HP 的 1/16；我方火系招式威力提高 20%。",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [],
+            "evoTo": [
+                "726"
+            ],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "",
+            "height": 0.38,
+            "weight": 5.2,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "火",
+                "phylum": "脊索动物",
+                "class": "哺乳",
+                "order": "食肉",
+                "family": "猫",
+                "genus": "阳猫",
+                "species": "日轮猫"
+            },
+            "region": [],
+            "origin": "原创；宝可梦-火斑喵线（只取三阶火猫结构）；现实-猫科骨架参考",
+            "image": "sprites/725.png",
+            "shiny": [
+                "sprites/725_s.png"
+            ],
+            "description": "从灰堆里滚出来的煤球幼猫。短腿坐地，靠肚皮余火取暖；受惊时缩成一块黑炭，只留两点铜金眼。",
+            "stats": {
+                "hp": 40,
+                "atk": 58,
+                "def": 42,
+                "spAtk": 48,
+                "spDef": 40,
+                "spd": 82
+            },
+            "rank": ""
+        },
+        {
+            "id": "726",
+            "name": "焦尾猫",
+            "types": [
+                "火"
+            ],
+            "stage": "二阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "焦土",
+            "abilityEffect": "将场地变为「焦土」，持续 5 回合；敌方在焦土上每回合结束时损失最大 HP 的 1/16；我方火系招式威力提高 20%。",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [
+                "725"
+            ],
+            "evoTo": [
+                "727"
+            ],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "",
+            "height": 1.12,
+            "weight": 19.8,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "火",
+                "phylum": "脊索动物",
+                "class": "哺乳",
+                "order": "食肉",
+                "family": "猫",
+                "genus": "阳猫",
+                "species": "日轮猫"
+            },
+            "region": [],
+            "origin": "原创；宝可梦-火斑喵线（只取三阶火猫结构）；现实-猫科骨架参考",
+            "image": "sprites/726.png",
+            "shiny": [
+                "sprites/726_s.png"
+            ],
+            "description": "黑子猫在余火里蜕去煤壳，半直立站起。长后腿、短前腿，尾巴像烧焦的灯芯只冒细烟；第一次独立扑倒猎物时，身上留下余烬裂纹。",
+            "stats": {
+                "hp": 60,
+                "atk": 86,
+                "def": 56,
+                "spAtk": 60,
+                "spDef": 56,
+                "spd": 87
+            },
+            "rank": ""
+        },
+        {
+            "id": "727",
+            "name": "日轮猫",
+            "types": [
+                "火"
+            ],
+            "stage": "三阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "焦土",
+            "abilityEffect": "将场地变为「焦土」，持续 5 回合；敌方在焦土上每回合结束时损失最大 HP 的 1/16；我方火系招式威力提高 20%。",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "日冕",
+            "hiddenAbilityEffect": "太阳轮展开：火系招式威力提高 50%，每回合结束时回复最大 HP 的 1/16，受到伤害降低 20%。",
+            "evoFrom": [
+                "726"
+            ],
+            "evoTo": [],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "",
+            "height": 1.08,
+            "weight": 92.5,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "火",
+                "phylum": "脊索动物",
+                "class": "哺乳",
+                "order": "食肉",
+                "family": "猫",
+                "genus": "阳猫",
+                "species": "日轮猫"
+            },
+            "region": [],
+            "origin": "原创；宝可梦-火斑喵线（只取三阶火猫结构）；现实-猫科骨架参考",
+            "image": "sprites/727.png",
+            "shiny": [
+                "sprites/727_s.png"
+            ],
+            "description": "焦尾猫守住第一片焦土后，额头太阳轮成形。矮宽厚实的四足低伏，颈胸太阳毛环展开时像一轮日冕，把领地圈成太阳。",
+            "stats": {
+                "hp": 100,
+                "atk": 112,
+                "def": 92,
+                "spAtk": 65,
+                "spDef": 86,
+                "spd": 95
+            },
+            "rank": ""
         }
     ]
 }
