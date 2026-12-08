@@ -1155,8 +1155,8 @@
             "realmTags": [],
             "eggGroup": "",
             "rideable": "",
-            "height": 0.38,
-            "weight": 5.2,
+            "height": 0.42,
+            "weight": 5.6,
             "taxonomy": {
                 "domain": "元",
                 "kingdom": "火",
@@ -1173,14 +1173,14 @@
             "shiny": [
                 "sprites/725_s.png"
             ],
-            "description": "从灰堆里滚出来的煤球幼猫。短腿坐地，靠肚皮余火取暖；受惊时缩成一块黑炭，只留两点铜金眼。",
+            "description": "煤球似的幼猫总往冷却的灰堆里钻，短腿贴地，借肚皮底下那点余火取暖。耳内透出橙红，稍有动静就团成一块圆炭，只剩两点铜金眼从暗处露出来。",
             "stats": {
-                "hp": 40,
-                "atk": 58,
-                "def": 42,
-                "spAtk": 48,
-                "spDef": 40,
-                "spd": 82
+                "hp": 38,
+                "atk": 56,
+                "def": 38,
+                "spAtk": 44,
+                "spDef": 38,
+                "spd": 96
             },
             "rank": ""
         },
@@ -1208,8 +1208,8 @@
             "realmTags": [],
             "eggGroup": "",
             "rideable": "",
-            "height": 1.12,
-            "weight": 19.8,
+            "height": 1.18,
+            "weight": 24.8,
             "taxonomy": {
                 "domain": "元",
                 "kingdom": "火",
@@ -1226,14 +1226,14 @@
             "shiny": [
                 "sprites/726_s.png"
             ],
-            "description": "黑子猫在余火里蜕去煤壳，半直立站起。长后腿、短前腿，尾巴像烧焦的灯芯只冒细烟；第一次独立扑倒猎物时，身上留下余烬裂纹。",
+            "description": "褪去煤壳后，它常在火场边缘练习站立：后腿撑地，前爪收回胸前，焦黑的长尾垂着，尾尖还燃着一簇小火苗，像一截将熄的灯芯。第一次独自拖回猎物时，腿侧的余烬裂纹才彻底亮起来。",
             "stats": {
                 "hp": 60,
-                "atk": 86,
+                "atk": 104,
                 "def": 56,
-                "spAtk": 60,
-                "spDef": 56,
-                "spd": 87
+                "spAtk": 54,
+                "spDef": 48,
+                "spd": 83
             },
             "rank": ""
         },
@@ -1259,8 +1259,8 @@
             "realmTags": [],
             "eggGroup": "",
             "rideable": "",
-            "height": 1.08,
-            "weight": 92.5,
+            "height": 1.9,
+            "weight": 112.6,
             "taxonomy": {
                 "domain": "元",
                 "kingdom": "火",
@@ -1277,14 +1277,14 @@
             "shiny": [
                 "sprites/727_s.png"
             ],
-            "description": "焦尾猫守住第一片焦土后，额头太阳轮成形。矮宽厚实的四足低伏，颈胸太阳毛环展开时像一轮日冕，把领地圈成太阳。",
+            "description": "它把烧焦的领地视作猎场，直立时肩背宽厚，胸腹前挺，粗壮前臂上盘着金色日纹；额头与腹部各有一枚太阳轮，尾端环着金芒，像一轮行走的日冕，连风都带着灼意。",
             "stats": {
-                "hp": 100,
-                "atk": 112,
-                "def": 92,
-                "spAtk": 65,
-                "spDef": 86,
-                "spd": 95
+                "hp": 126,
+                "atk": 100,
+                "def": 112,
+                "spAtk": 60,
+                "spDef": 94,
+                "spd": 58
             },
             "rank": ""
         }
