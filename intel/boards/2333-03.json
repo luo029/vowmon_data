@@ -214,51 +214,51 @@
   "2333-03-04": {
    "gossip": {
     "top": {
-     "text": "九牧与凛冬两地联盟为“炎拳”约战互发照会，这场私下比斗被抬成地区对抗",
+     "text": "九牧·称号级枢座“炎拳”，二度落败",
      "used": "open",
      "note": ""
     },
     "blast": {
-     "text": "族尊·沧水獭疗伤期间水脉无主，沿岸三城取水配额被联盟临时接管",
+     "text": "天竺地区，一御兽师强行与他人精灵发生关系，事后，精灵郁郁寡欢，该御兽师或被判“伤害精灵罪”",
      "used": "open",
      "note": ""
     },
     "hot": {
-     "text": "临海市码头有人打听“冰女王”的行程，被巡队带走问话",
+     "text": "九牧地区，“我家火绒猫有点不对劲“一事，已引发全地区初生御兽师讨论！",
      "used": "open",
      "note": ""
     }
    },
    "contest": {
     "top": {
-     "text": "世界御兽师锦标赛举办地之争升级：亚墨联盟拒派代表出席筹备会",
+     "text": "世界御兽师锦标赛举办地之争升级，亚墨联盟拒派代表出席筹备会",
      "used": "open",
      "note": ""
     },
     "blast": {
-     "text": "九牧青少年杯报名截止，初生组名额一日内报满",
+     "text": "",
      "used": "open",
      "note": ""
     },
     "hot": {
-     "text": "临海市青少年杯预选点增设三处，报名处前排到街口",
+     "text": "九牧青少年杯，高中组进入预选阶段，各大高中踊跃参加！",
      "used": "open",
      "note": ""
     }
    },
    "resource": {
     "top": {
-     "text": "沧水珠停产的消息外流，各联盟药商开始囤积旧货",
+     "text": "",
      "used": "open",
      "note": ""
     },
     "blast": {
-     "text": "凛冬地区封了三处冰系灵材矿，只供“冰女王”一系调用",
+     "text": "",
      "used": "open",
      "note": ""
     },
     "hot": {
-     "text": "临海市旧货市场的沧水珠一日涨三倍，摊主只收现结",
+     "text": "",
      "used": "open",
      "note": ""
     }
@@ -276,6 +276,76 @@
     },
     "hot": {
      "text": "临海市研究所贴出招募：愿契约虫蛋者，须先过精神强度测试",
+     "used": "open",
+     "note": ""
+    }
+   }
+  },
+  "2333-03-05": {
+   "gossip": {
+    "top": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    }
+   },
+   "contest": {
+    "top": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    }
+   },
+   "resource": {
+    "top": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    }
+   },
+   "manual": {
+    "top": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "",
      "used": "open",
      "note": ""
     }
