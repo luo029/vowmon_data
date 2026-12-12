@@ -45,6 +45,28 @@
             "birthplace": "九牧北境·溪谷",
             "vowIds": [
                 "ind001"
+            ],
+            "body": 200,
+            "spirit": 200,
+            "energy": 5000,
+            "certRank": "枢座",
+            "certSegment": null,
+            "leagueNo": "12345",
+            "leagueNoHistory": [
+                {
+                    "date": "九牧历三年·谷雨",
+                    "rank": "初生",
+                    "segment": 6,
+                    "no": "12873",
+                    "reason": "初入联盟"
+                },
+                {
+                    "date": "九牧历五年·霜降",
+                    "rank": "枢座",
+                    "segment": null,
+                    "no": "12345",
+                    "reason": "晋升戎枢"
+                }
             ]
         }
     ]

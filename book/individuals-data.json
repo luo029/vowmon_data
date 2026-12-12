@@ -13,24 +13,30 @@
     {
      "name": "水枪",
      "level": "完美",
-     "mode": ""
+     "mode": "",
+     "core": false
     },
     {
      "name": "急冻拳",
      "level": "专精",
-     "mode": "迅疾"
+     "mode": "迅疾",
+     "core": false
     },
     {
      "name": "守住",
      "level": "熟练",
-     "mode": ""
+     "mode": "",
+     "core": false
     },
     {
      "name": "水之波动",
      "level": "入门",
-     "mode": ""
+     "mode": "",
+     "core": false
     }
    ],
+   "racialSkills": [],
+   "inheritedSkills": [],
    "bloodline": "属性",
    "bloodlineSkill": "本心一击",
    "bloodlineAttr": "冰",
