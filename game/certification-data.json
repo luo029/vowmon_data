@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "version": 1,
+    "title": "御兽师认证换算",
+    "updated": "2026-12-12",
+    "note": "阶位 / 段位 / 三维门槛 / 续航系数。页面运行时读取；改这里不用改页面。"
+  },
+  "ranks": [
+    {
+      "key": "novice",
+      "name": "初生",
+      "tiered": true,
+      "tiers": 9,
+      "bodyBase": 1,
+      "bodyStep": 1,
+      "spiritBase": 1,
+      "spiritStep": 1,
+      "energyBase": 10,
+      "energyStep": 10,
+      "subtitle": "刚拿到联盟临时证，三维个位数起步"
+    },
+    {
+      "key": "elite",
+      "name": "精英",
+      "tiered": true,
+      "tiers": 9,
+      "bodyBase": 10,
+      "bodyStep": 10,
+      "spiritBase": 10,
+      "spiritStep": 10,
+      "energyBase": 300,
+      "energyStep": 300,
+      "subtitle": "能独立处理低阶异变，联盟正式注册"
+    },
+    {
+      "key": "pro",
+      "name": "职业",
+      "tiered": true,
+      "tiers": 9,
+      "bodyBase": 100,
+      "bodyStep": 11,
+      "spiritBase": 100,
+      "spiritStep": 11,
+      "energyBase": 3000,
+      "energyStep": 200,
+      "subtitle": "靠御兽吃饭，可带队伍接联盟委托"
+    },
+    {
+      "key": "pivot",
+      "name": "枢座",
+      "tiered": false,
+      "tiers": 1,
+      "bodyBase": 200,
+      "bodyStep": 0,
+      "spiritBase": 200,
+      "spiritStep": 0,
+      "energyBase": 5000,
+      "energyStep": 0,
+      "subtitle": "一城一域的枢轴，无段位"
+    },
+    {
+      "key": "chancellor",
+      "name": "承相",
+      "tiered": false,
+      "tiers": 1,
+      "bodyBase": 500,
+      "bodyStep": 0,
+      "spiritBase": 500,
+      "spiritStep": 0,
+      "energyBase": 20000,
+      "energyStep": 0,
+      "subtitle": "联盟决策层，无段位"
+    },
+    {
+      "key": "judge",
+      "name": "司律",
+      "tiered": false,
+      "tiers": 1,
+      "bodyBase": 1000,
+      "bodyStep": 0,
+      "spiritBase": 1000,
+      "spiritStep": 0,
+      "energyBase": 50000,
+      "energyStep": 0,
+      "subtitle": "律法本身的执掌者，无段位"
+    }
+  ],
+  "stageBases": [
+    {
+      "name": "初灵",
+      "min": 1,
+      "max": 15,
+      "base": 1
+    },
+    {
+      "name": "升灵",
+      "min": 16,
+      "max": 35,
+      "base": 10
+    },
+    {
+      "name": "族尊",
+      "min": 36,
+      "max": 50,
+      "base": 100
+    },
+    {
+      "name": "基座",
+      "min": 51,
+      "max": 60,
+      "base": 200
+    },
+    {
+      "name": "灵相",
+      "min": 61,
+      "max": 70,
+      "base": 500
+    },
+    {
+      "name": "律冠",
+      "min": 71,
+      "max": 89,
+      "base": 1000
+    },
+    {
+      "name": "元灵",
+      "min": 90,
+      "max": 99,
+      "base": 3000
+    }
+  ],
+  "coreRates": [
+    {
+      "name": "入门",
+      "rate": 0.0125,
+      "label": "1.25%"
+    },
+    {
+      "name": "熟练",
+      "rate": 0.025,
+      "label": "2.5%"
+    },
+    {
+      "name": "专精",
+      "rate": 0.0375,
+      "label": "3.75%"
+    },
+    {
+      "name": "完美",
+      "rate": 0.05,
+      "label": "5%"
+    }
+  ],
+  "battleMultipliers": [
+    {
+      "name": "入门",
+      "mult": 2,
+      "label": "2×"
+    },
+    {
+      "name": "熟练",
+      "mult": 1.5,
+      "label": "1.5×"
+    },
+    {
+      "name": "专精",
+      "mult": 1,
+      "label": "1×"
+    },
+    {
+      "name": "完美",
+      "mult": 0.5,
+      "label": "0.5×"
+    }
+  ]
+}
