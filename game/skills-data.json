@@ -23,7 +23,8 @@
                 "008",
                 "009"
             ],
-            "stoneLearners": []
+            "stoneLearners": [],
+            "racial": []
         },
         {
             "id": "s007",
@@ -51,7 +52,8 @@
                 "726",
                 "727"
             ],
-            "stoneLearners": []
+            "stoneLearners": [],
+            "racial": []
         },
         {
             "id": "s009",
@@ -73,7 +75,8 @@
                 "910",
                 "911"
             ],
-            "stoneLearners": []
+            "stoneLearners": [],
+            "racial": []
         },
         {
             "id": "s010",
@@ -92,7 +95,8 @@
                 "910",
                 "911"
             ],
-            "stoneLearners": []
+            "stoneLearners": [],
+            "racial": []
         },
         {
             "id": "s011",
@@ -111,7 +115,8 @@
                 "727",
                 "911"
             ],
-            "stoneLearners": []
+            "stoneLearners": [],
+            "racial": []
         },
         {
             "id": "s012",
@@ -130,7 +135,8 @@
                 "727",
                 "911"
             ],
-            "stoneLearners": []
+            "stoneLearners": [],
+            "racial": []
         },
         {
             "id": "s013",
@@ -151,7 +157,8 @@
                 "910",
                 "911"
             ],
-            "stoneLearners": []
+            "stoneLearners": [],
+            "racial": []
         },
         {
             "id": "s014",
@@ -169,7 +176,8 @@
                 "401",
                 "402"
             ],
-            "stoneLearners": []
+            "stoneLearners": [],
+            "racial": []
         },
         {
             "id": "s015",
@@ -188,7 +196,8 @@
                 "401",
                 "402"
             ],
-            "stoneLearners": []
+            "stoneLearners": [],
+            "racial": []
         },
         {
             "id": "s016",
@@ -207,7 +216,8 @@
                 "401",
                 "402"
             ],
-            "stoneLearners": []
+            "stoneLearners": [],
+            "racial": []
         },
         {
             "id": "s017",
@@ -225,7 +235,8 @@
                 "401",
                 "402"
             ],
-            "stoneLearners": []
+            "stoneLearners": [],
+            "racial": []
         },
         {
             "id": "s018",
@@ -243,7 +254,8 @@
                 "401",
                 "402"
             ],
-            "stoneLearners": []
+            "stoneLearners": [],
+            "racial": []
         },
         {
             "id": "s019",
@@ -261,7 +273,8 @@
             "learners": [
                 "401"
             ],
-            "stoneLearners": []
+            "stoneLearners": [],
+            "racial": []
         },
         {
             "id": "s020",
@@ -278,7 +291,8 @@
             "learners": [
                 "402"
             ],
-            "stoneLearners": []
+            "stoneLearners": [],
+            "racial": []
         },
         {
             "id": "s021",
@@ -297,7 +311,8 @@
                 "726",
                 "727"
             ],
-            "stoneLearners": []
+            "stoneLearners": [],
+            "racial": []
         },
         {
             "id": "s022",
@@ -315,7 +330,8 @@
                 "726",
                 "727"
             ],
-            "stoneLearners": []
+            "stoneLearners": [],
+            "racial": []
         },
         {
             "id": "s023",
@@ -332,7 +348,8 @@
             "learners": [
                 "727"
             ],
-            "stoneLearners": []
+            "stoneLearners": [],
+            "racial": []
         }
     ]
 }
