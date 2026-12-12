@@ -40,6 +40,9 @@
    "bloodline": "属性",
    "bloodlineSkill": "本心一击",
    "bloodlineAttr": "冰",
+   "body": null,
+   "spirit": null,
+   "energy": null,
    "level": 42,
    "ownerId": "cha001",
    "items": [
