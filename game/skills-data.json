@@ -350,6 +350,29 @@
             ],
             "stoneLearners": [],
             "racial": []
+        },
+        {
+            "id": "s024",
+            "name": "眠歌",
+            "type": "一般",
+            "category": "变化",
+            "cost": 2,
+            "power": 0,
+            "tags": [
+                "睡眠"
+            ],
+            "desc": "用低缓的调子哄对方入睡，对方容易陷入睡眠状态。",
+            "effect": "有 50% 的几率使目标陷入睡眠状态。\n\n无视目标的替身状态。\n\n对静音天禀的精灵无效。",
+            "learners": [],
+            "stoneLearners": [],
+            "racial": [
+                {
+                    "rank": "species",
+                    "kingdom": "虫",
+                    "node": "鸣笙君",
+                    "level": 6
+                }
+            ]
         }
     ]
 }
