@@ -49,7 +49,8 @@
                 "spDef": 85,
                 "spd": 55
             },
-            "rank": ""
+            "rank": "",
+            "evoMethods": []
         },
         {
             "id": "067",
@@ -100,7 +101,8 @@
                 "family": "犬",
                 "genus": "武犬",
                 "species": "武豪"
-            }
+            },
+            "evoMethods": []
         },
         {
             "id": "066",
@@ -149,7 +151,8 @@
                 "family": "犬",
                 "genus": "武犬",
                 "species": "武豪"
-            }
+            },
+            "evoMethods": []
         },
         {
             "id": "279",
@@ -201,7 +204,8 @@
                 "spDef": 70,
                 "spd": 61
             },
-            "rank": ""
+            "rank": "",
+            "evoMethods": []
         },
         {
             "id": "278",
@@ -251,7 +255,8 @@
                 "family": "鹈鹕",
                 "genus": "随浪",
                 "species": "浮水鸥"
-            }
+            },
+            "evoMethods": []
         },
         {
             "id": "402",
@@ -302,7 +307,8 @@
                 "spDef": 51,
                 "spd": 65
             },
-            "rank": ""
+            "rank": "",
+            "evoMethods": []
         },
         {
             "id": "401",
@@ -353,7 +359,8 @@
                 "spDef": 41,
                 "spd": 22
             },
-            "rank": ""
+            "rank": "",
+            "evoMethods": []
         },
         {
             "id": "009",
@@ -404,7 +411,8 @@
                 "spDef": 115,
                 "spd": 55
             },
-            "rank": ""
+            "rank": "",
+            "evoMethods": []
         },
         {
             "id": "008",
@@ -455,7 +463,8 @@
                 "family": "鼬",
                 "genus": "沧水",
                 "species": "沧水獭"
-            }
+            },
+            "evoMethods": []
         },
         {
             "id": "007",
@@ -505,7 +514,8 @@
                 "spDef": 64,
                 "spd": 42
             },
-            "rank": ""
+            "rank": "",
+            "evoMethods": []
         },
         {
             "id": "006",
@@ -556,7 +566,8 @@
                 "spDef": 75,
                 "spd": 126
             },
-            "rank": ""
+            "rank": "",
+            "evoMethods": []
         },
         {
             "id": "005",
@@ -607,7 +618,8 @@
                 "family": "猫",
                 "genus": "焰猫",
                 "species": "煌焰猫"
-            }
+            },
+            "evoMethods": []
         },
         {
             "id": "004",
@@ -657,7 +669,8 @@
                 "spDef": 43,
                 "spd": 71
             },
-            "rank": ""
+            "rank": "",
+            "evoMethods": []
         },
         {
             "id": "003",
@@ -708,7 +721,8 @@
                 "spDef": 110,
                 "spd": 75
             },
-            "rank": ""
+            "rank": "",
+            "evoMethods": []
         },
         {
             "id": "002",
@@ -760,7 +774,8 @@
                 "spDef": 85,
                 "spd": 54
             },
-            "rank": ""
+            "rank": "",
+            "evoMethods": []
         },
         {
             "id": "001",
@@ -810,7 +825,8 @@
                 "spDef": 65,
                 "spd": 49
             },
-            "rank": ""
+            "rank": "",
+            "evoMethods": []
         },
         {
             "id": "498",
@@ -864,7 +880,8 @@
                 "spDef": 52,
                 "spd": 20
             },
-            "rank": ""
+            "rank": "",
+            "evoMethods": []
         },
         {
             "id": "499",
@@ -920,7 +937,8 @@
                 "spDef": 75,
                 "spd": 40
             },
-            "rank": ""
+            "rank": "",
+            "evoMethods": []
         },
         {
             "id": "500",
@@ -974,7 +992,8 @@
                 "spDef": 105,
                 "spd": 50
             },
-            "rank": ""
+            "rank": "",
+            "evoMethods": []
         },
         {
             "id": "909",
@@ -1025,7 +1044,8 @@
                 "spDef": 42,
                 "spd": 25
             },
-            "rank": ""
+            "rank": "",
+            "evoMethods": []
         },
         {
             "id": "910",
@@ -1079,7 +1099,8 @@
                 "spDef": 62,
                 "spd": 32
             },
-            "rank": ""
+            "rank": "",
+            "evoMethods": []
         },
         {
             "id": "911",
@@ -1131,7 +1152,8 @@
                 "spDef": 88,
                 "spd": 58
             },
-            "rank": ""
+            "rank": "",
+            "evoMethods": []
         },
         {
             "id": "725",
@@ -1182,7 +1204,8 @@
                 "spDef": 40,
                 "spd": 70
             },
-            "rank": ""
+            "rank": "",
+            "evoMethods": []
         },
         {
             "id": "726",
@@ -1235,7 +1258,8 @@
                 "spDef": 50,
                 "spd": 90
             },
-            "rank": ""
+            "rank": "",
+            "evoMethods": []
         },
         {
             "id": "727",
@@ -1287,7 +1311,8 @@
                 "spDef": 90,
                 "spd": 60
             },
-            "rank": ""
+            "rank": "",
+            "evoMethods": []
         }
     ]
 }
