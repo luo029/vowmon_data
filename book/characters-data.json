@@ -174,7 +174,7 @@
    "avatarFace": "",
    "leagueNoHistory": [],
    "milestones": [],
-   "groupId": "",
+   "groupId": "枢座级别",
    "customFields": [],
    "notes": ""
   },
@@ -193,7 +193,13 @@
    "energy": 70,
    "inventory": [],
    "vowIds": [],
-   "links": [],
+   "links": [
+    {
+     "id": "cha002",
+     "rel": "同学",
+     "note": ""
+    }
+   ],
    "bio": "",
    "background": "临海一中，零班学生",
    "personality": "喜欢看书，喜欢科普知识，看书疯魔",
@@ -215,7 +221,7 @@
    "faction": "",
    "birthplace": "九牧",
    "position": "",
-   "leagueNo": "",
+   "leagueNo": "52333",
    "intlNo": "",
    "money": 163432,
    "body": 9,
@@ -238,9 +244,53 @@
    "strength": "",
    "avatar": "",
    "avatarFace": "",
-   "leagueNoHistory": [],
+   "leagueNoHistory": [
+    {
+     "date": "2333-03-04",
+     "rank": "",
+     "segment": null,
+     "no": "52333",
+     "reason": ""
+    }
+   ],
    "milestones": [],
    "groupId": "重要角色",
+   "customFields": [],
+   "notes": ""
+  },
+  {
+   "id": "cha008",
+   "name": "林义",
+   "title": "",
+   "faction": "",
+   "birthplace": "",
+   "position": "",
+   "leagueNo": "",
+   "intlNo": "",
+   "money": 0,
+   "body": 7,
+   "spirit": 6,
+   "energy": 78,
+   "inventory": [],
+   "vowIds": [],
+   "links": [
+    {
+     "id": "cha002",
+     "rel": "高中同学",
+     "note": ""
+    }
+   ],
+   "bio": "",
+   "background": "",
+   "personality": "喜欢说脏话，但并非侮辱人",
+   "relations": "",
+   "appearance": "正常男高中生",
+   "strength": "",
+   "avatar": "",
+   "avatarFace": "",
+   "leagueNoHistory": [],
+   "milestones": [],
+   "groupId": "临海一中",
    "customFields": [],
    "notes": ""
   }
@@ -262,11 +312,15 @@
  "groups": [
   {
    "name": "重要角色",
-   "color": "#38b2ac"
+   "color": "#e53e3e"
   },
   {
    "name": "临海一中",
    "color": "#38b2ac"
+  },
+  {
+   "name": "枢座级别",
+   "color": "#3182ce"
   }
  ],
  "fieldTemplates": []
