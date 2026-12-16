@@ -84,7 +84,7 @@
     }
    ],
    "milestones": [],
-   "groupId": "",
+   "groupId": "重要角色",
    "customFields": [
     {
      "label": "外号",
@@ -102,7 +102,7 @@
    "position": "",
    "leagueNo": "13209",
    "intlNo": "",
-   "money": 0,
+   "money": 2421235,
    "body": 99,
    "spirit": 100,
    "energy": 3333,
@@ -112,6 +112,11 @@
     {
      "id": "cha002",
      "rel": "好友",
+     "note": ""
+    },
+    {
+     "id": "cha005",
+     "rel": "父母",
      "note": ""
     }
    ],
@@ -133,7 +138,109 @@
     }
    ],
    "milestones": [],
+   "groupId": "重要角色",
+   "customFields": [],
+   "notes": ""
+  },
+  {
+   "id": "cha005",
+   "name": "秦政",
+   "title": "秦王",
+   "faction": "九牧联盟",
+   "birthplace": "",
+   "position": "",
+   "leagueNo": "",
+   "intlNo": "",
+   "money": 176923421,
+   "body": 420,
+   "spirit": 490,
+   "energy": 12999,
+   "inventory": [],
+   "vowIds": [],
+   "links": [
+    {
+     "id": "cha004",
+     "rel": "子女",
+     "note": ""
+    }
+   ],
+   "bio": "",
+   "background": "",
+   "personality": "不苟言笑，严肃",
+   "relations": "",
+   "appearance": "两米多高，多穿玄色长衣\n威仪满满，气场强大",
+   "strength": "",
+   "avatar": "",
+   "avatarFace": "",
+   "leagueNoHistory": [],
+   "milestones": [],
    "groupId": "",
+   "customFields": [],
+   "notes": ""
+  },
+  {
+   "id": "cha006",
+   "name": "周新",
+   "title": "",
+   "faction": "",
+   "birthplace": "九牧",
+   "position": "",
+   "leagueNo": "",
+   "intlNo": "",
+   "money": 124312,
+   "body": 8,
+   "spirit": 7,
+   "energy": 70,
+   "inventory": [],
+   "vowIds": [],
+   "links": [],
+   "bio": "",
+   "background": "临海一中，零班学生",
+   "personality": "喜欢看书，喜欢科普知识，看书疯魔",
+   "relations": "",
+   "appearance": "戴金框眼镜的斯文男",
+   "strength": "",
+   "avatar": "",
+   "avatarFace": "",
+   "leagueNoHistory": [],
+   "milestones": [],
+   "groupId": "临海一中",
+   "customFields": [],
+   "notes": ""
+  },
+  {
+   "id": "cha007",
+   "name": "童瑶",
+   "title": "",
+   "faction": "",
+   "birthplace": "九牧",
+   "position": "",
+   "leagueNo": "",
+   "intlNo": "",
+   "money": 163432,
+   "body": 9,
+   "spirit": 9,
+   "energy": 9,
+   "inventory": [],
+   "vowIds": [],
+   "links": [
+    {
+     "id": "cha002",
+     "rel": "好友",
+     "note": ""
+    }
+   ],
+   "bio": "",
+   "background": "单亲家庭",
+   "personality": "外表温柔，内心有几分腹黑，做事缜密\n白切黑",
+   "relations": "",
+   "appearance": "头发黑长直，童颜巨乳，细枝结硕果",
+   "strength": "",
+   "avatar": "",
+   "avatarFace": "",
+   "leagueNoHistory": [],
+   "milestones": [],
+   "groupId": "重要角色",
    "customFields": [],
    "notes": ""
   }
@@ -155,6 +262,10 @@
  "groups": [
   {
    "name": "重要角色",
+   "color": "#38b2ac"
+  },
+  {
+   "name": "临海一中",
    "color": "#38b2ac"
   }
  ],
