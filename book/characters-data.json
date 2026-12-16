@@ -1,73 +1,59 @@
 {
-    "characters": [
-        {
-            "id": "cha001",
-            "name": "示例人物",
-            "title": "职业（称号）",
-            "faction": "九牧联盟",
-            "money": 125000,
-            "inventory": [
-                {
-                    "name": "神秘水滴",
-                    "note": "携带道具"
-                },
-                {
-                    "name": "净化药剂",
-                    "note": "×2"
-                },
-                {
-                    "name": "异变之石",
-                    "note": "祖传"
-                }
-            ],
-            "bio": "示例条目，可自由修改或删除。九牧联盟注册职业御兽师，契约精灵以水系见长。",
-            "notes": "",
-            "milestones": [
-                {
-                    "chapter": "第 12 章",
-                    "title": "契约沐沐",
-                    "date": "九牧历三年·谷雨",
-                    "note": "在溪谷救下幼兽，成为注册御兽师。"
-                },
-                {
-                    "chapter": "第 58 章",
-                    "title": "晋升联盟戎枢",
-                    "date": "九牧历五年·霜降",
-                    "note": "因护城战功，获九牧联盟破格提拔。"
-                }
-            ],
-            "position": "戎枢",
-            "background": "生于九牧北境的猎户之家，少年时救过一只异变精灵，因此被九牧联盟吸纳为注册御兽师。",
-            "personality": "外表沉稳寡言，对熟人极其护短；遇事先观察再出手，不喜欢无谓的争斗。",
-            "appearance": "灰发绿瞳，常年披一件洗得发白的旧斗篷，腰间挂着一枚水系徽章。",
-            "relations": "师父 · 林殊　|　宿敌 · 赤霄　|　搭档 · 沐沐",
-            "strength": "擅长水系控场与高速突袭，能借地形打出越阶配合；弱点是持久战与精神抗性。",
-            "birthplace": "九牧北境·溪谷",
-            "vowIds": [
-                "ind001"
-            ],
-            "body": 200,
-            "spirit": 200,
-            "energy": 5000,
-            "certRank": "枢座",
-            "certSegment": null,
-            "leagueNo": "12345",
-            "leagueNoHistory": [
-                {
-                    "date": "九牧历三年·谷雨",
-                    "rank": "初生",
-                    "segment": 6,
-                    "no": "12873",
-                    "reason": "初入联盟"
-                },
-                {
-                    "date": "九牧历五年·霜降",
-                    "rank": "枢座",
-                    "segment": null,
-                    "no": "12345",
-                    "reason": "晋升戎枢"
-                }
-            ]
-        }
-    ]
+ "characters": [
+  {
+   "id": "cha002",
+   "name": "李德",
+   "title": "",
+   "faction": "",
+   "birthplace": "九牧",
+   "position": "",
+   "leagueNo": "576075971",
+   "intlNo": "",
+   "money": 2333,
+   "body": 2,
+   "spirit": 10,
+   "energy": 10,
+   "inventory": [],
+   "vowIds": [],
+   "links": [],
+   "bio": "",
+   "background": "重生者，主角",
+   "personality": "遇到感兴趣的课题将会战力全开，但大部分时候喜欢摸鱼，享受精灵生活……",
+   "relations": "",
+   "appearance": "红白风衣",
+   "strength": "",
+   "avatar": "characters/cha002.png",
+   "avatarFace": "characters/cha002-face.png",
+   "leagueNoHistory": [
+    {
+     "date": "2026-12-17",
+     "rank": "",
+     "segment": null,
+     "no": "576075971",
+     "reason": ""
+    }
+   ],
+   "milestones": [],
+   "groupId": "重要角色",
+   "customFields": [],
+   "notes": ""
+  }
+ ],
+ "factions": [
+  {
+   "name": "九牧联盟",
+   "color": "#2b6cb0"
+  },
+  {
+   "name": "荒野",
+   "color": "#2f855a"
+  }
+ ],
+ "groups": [
+  {
+   "name": "重要角色",
+   "color": "#38b2ac"
+  }
+ ],
+ "fieldTemplates": []
 }
