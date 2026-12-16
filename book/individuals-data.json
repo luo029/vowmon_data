@@ -244,6 +244,155 @@
     "ritual": "翱翔万里，途径暗流、风暴"
    },
    "notes": ""
+  },
+  {
+   "id": "ind006",
+   "nickname": "",
+   "speciesId": "004",
+   "gender": "雄",
+   "nature": "",
+   "personality": "",
+   "traits": [
+    "余火"
+   ],
+   "skills": [],
+   "racialSkills": [],
+   "inheritedSkills": [],
+   "bloodline": "无",
+   "bloodlineSkill": "",
+   "bloodlineAttr": "",
+   "level": 10,
+   "ownerId": "cha006",
+   "items": [],
+   "shiny": false,
+   "body": null,
+   "spirit": null,
+   "energy": null,
+   "rankFlags": {
+    "quan": false,
+    "wei": true,
+    "li": true
+   },
+   "scopeNote": "",
+   "taxonomy": {
+    "domain": "",
+    "kingdom": "",
+    "phylum": "",
+    "class": "",
+    "order": "",
+    "family": "",
+    "genus": "",
+    "species": ""
+   },
+   "contractDate": "",
+   "contractChapter": "",
+   "milestones": [],
+   "experience": "",
+   "customFields": [],
+   "notes": ""
+  },
+  {
+   "id": "ind007",
+   "nickname": "",
+   "speciesId": "001",
+   "gender": "雄",
+   "nature": "",
+   "personality": "",
+   "traits": [
+    "返青"
+   ],
+   "skills": [],
+   "racialSkills": [],
+   "inheritedSkills": [],
+   "bloodline": "无",
+   "bloodlineSkill": "",
+   "bloodlineAttr": "",
+   "level": 8,
+   "ownerId": "cha008",
+   "items": [],
+   "shiny": false,
+   "body": null,
+   "spirit": null,
+   "energy": null,
+   "rankFlags": {
+    "quan": false,
+    "wei": true,
+    "li": true
+   },
+   "scopeNote": "",
+   "taxonomy": {
+    "domain": "",
+    "kingdom": "",
+    "phylum": "",
+    "class": "",
+    "order": "",
+    "family": "",
+    "genus": "",
+    "species": ""
+   },
+   "contractDate": "",
+   "contractChapter": "",
+   "milestones": [],
+   "experience": "",
+   "customFields": [],
+   "notes": ""
+  },
+  {
+   "id": "ind008",
+   "nickname": "煤球",
+   "speciesId": "725",
+   "gender": "雌",
+   "nature": "固执",
+   "personality": "憨憨的，喜欢蹲着一动不动",
+   "traits": [
+    "焦土"
+   ],
+   "skills": [],
+   "racialSkills": [],
+   "inheritedSkills": [],
+   "bloodline": "无",
+   "bloodlineSkill": "",
+   "bloodlineAttr": "",
+   "level": 15,
+   "ownerId": "cha007",
+   "items": [],
+   "shiny": false,
+   "body": null,
+   "spirit": null,
+   "energy": null,
+   "rankFlags": {
+    "quan": false,
+    "wei": true,
+    "li": true
+   },
+   "scopeNote": "",
+   "taxonomy": {
+    "domain": "",
+    "kingdom": "",
+    "phylum": "",
+    "class": "",
+    "order": "",
+    "family": "",
+    "genus": "",
+    "species": ""
+   },
+   "contractDate": "",
+   "contractChapter": "",
+   "milestones": [],
+   "experience": "",
+   "customFields": [],
+   "evoPlan": {
+    "to": "726",
+    "keys": [
+     "material",
+     "environment",
+     "ritual"
+    ],
+    "material": "火山灰",
+    "environment": "火山",
+    "ritual": "战胜十只精灵"
+   },
+   "notes": ""
   }
  ],
  "fieldTemplates": []
