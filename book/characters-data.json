@@ -15,7 +15,13 @@
    "energy": 10,
    "inventory": [],
    "vowIds": [],
-   "links": [],
+   "links": [
+    {
+     "id": "cha003",
+     "rel": "挚友",
+     "note": ""
+    }
+   ],
    "bio": "",
    "background": "重生者，主角",
    "personality": "遇到感兴趣的课题将会战力全开，但大部分时候喜欢摸鱼，享受精灵生活……",
@@ -27,7 +33,7 @@
    "leagueNoHistory": [
     {
      "date": "2026-12-17",
-     "rank": "",
+     "rank": "初生",
      "segment": null,
      "no": "576075971",
      "reason": ""
@@ -35,6 +41,99 @@
    ],
    "milestones": [],
    "groupId": "重要角色",
+   "customFields": [],
+   "notes": ""
+  },
+  {
+   "id": "cha003",
+   "name": "裴居易",
+   "title": "",
+   "faction": "裴氏农场",
+   "birthplace": "九牧",
+   "position": "",
+   "leagueNo": "576075970",
+   "intlNo": "",
+   "money": 99999,
+   "body": 5,
+   "spirit": 3,
+   "energy": 20,
+   "inventory": [],
+   "vowIds": [],
+   "links": [
+    {
+     "id": "cha002",
+     "rel": "挚友",
+     "note": "小初高同学，玩得来"
+    }
+   ],
+   "bio": "",
+   "background": "裴家少主，经营裴氏农场。",
+   "personality": "精明算计，爱财，生财有道\n善于利用憨厚外表，示敌以弱，打听情报\n",
+   "relations": "",
+   "appearance": "大胖子",
+   "strength": "",
+   "avatar": "",
+   "avatarFace": "",
+   "leagueNoHistory": [
+    {
+     "date": "2026-12-17",
+     "rank": "初生",
+     "segment": null,
+     "no": "576075970",
+     "reason": ""
+    }
+   ],
+   "milestones": [],
+   "groupId": "",
+   "customFields": [
+    {
+     "label": "外号",
+     "value": "大胖"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "cha004",
+   "name": "秦夕夕",
+   "title": "",
+   "faction": "",
+   "birthplace": "",
+   "position": "",
+   "leagueNo": "13209",
+   "intlNo": "",
+   "money": 0,
+   "body": 99,
+   "spirit": 100,
+   "energy": 3333,
+   "inventory": [],
+   "vowIds": [],
+   "links": [
+    {
+     "id": "cha002",
+     "rel": "好友",
+     "note": ""
+    }
+   ],
+   "bio": "",
+   "background": "",
+   "personality": "大大咧咧，热爱精灵对战\n乐观活泼",
+   "relations": "",
+   "appearance": "腰长腿细，身材高挑",
+   "strength": "",
+   "avatar": "",
+   "avatarFace": "",
+   "leagueNoHistory": [
+    {
+     "date": "2026-12-17",
+     "rank": "",
+     "segment": null,
+     "no": "13209",
+     "reason": ""
+    }
+   ],
+   "milestones": [],
+   "groupId": "",
    "customFields": [],
    "notes": ""
   }
@@ -47,6 +146,10 @@
   {
    "name": "荒野",
    "color": "#2f855a"
+  },
+  {
+   "name": "裴氏农场",
+   "color": "#718096"
   }
  ],
  "groups": [
