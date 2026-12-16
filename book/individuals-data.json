@@ -4,7 +4,7 @@
    "id": "ind002",
    "nickname": "圆法师",
    "speciesId": "401",
-   "gender": "",
+   "gender": "雌",
    "nature": "内敛",
    "personality": "喜欢唱歌，梦想是【在万众瞩目的舞台上，用歌声打动所有人！】\n对人内敛，但对精灵外向，亲和度极高\n喜欢戳精灵",
    "traits": [
@@ -75,6 +75,175 @@
     "environment": "能量充沛",
     "ritual": "用歌声平定一场战役，童子终成君，其鸣彻四方。"
    }
+  },
+  {
+   "id": "ind003",
+   "nickname": "小水",
+   "speciesId": "008",
+   "gender": "雌",
+   "nature": "大胆",
+   "personality": "和主人一样热情，大大咧咧\n开心了耳朵会像风扇一样旋转\n不开心了耳朵也会像风扇一样旋转，扇在对面身上",
+   "traits": [
+    "回流"
+   ],
+   "skills": [],
+   "racialSkills": [],
+   "inheritedSkills": [],
+   "bloodline": "无",
+   "bloodlineSkill": "",
+   "bloodlineAttr": "",
+   "level": 35,
+   "ownerId": "cha004",
+   "items": [],
+   "shiny": false,
+   "body": null,
+   "spirit": null,
+   "energy": null,
+   "rankFlags": {
+    "quan": false,
+    "wei": true,
+    "li": true
+   },
+   "scopeNote": "",
+   "taxonomy": {
+    "domain": "",
+    "kingdom": "",
+    "phylum": "",
+    "class": "",
+    "order": "",
+    "family": "",
+    "genus": "",
+    "species": ""
+   },
+   "contractDate": "2332-03-02",
+   "contractChapter": "",
+   "milestones": [],
+   "experience": "",
+   "customFields": [],
+   "evoPlan": {
+    "to": "009",
+    "keys": [
+     "material",
+     "environment",
+     "ritual"
+    ],
+    "material": "沧海之泪",
+    "environment": "冰川深海",
+    "ritual": "控制水流撞碎一座冰山"
+   },
+   "notes": ""
+  },
+  {
+   "id": "ind004",
+   "nickname": "小火",
+   "speciesId": "909",
+   "gender": "雌",
+   "nature": "内敛",
+   "personality": "喜欢待在温暖地方的小蜥蜴",
+   "traits": [
+    "烧心"
+   ],
+   "skills": [],
+   "racialSkills": [],
+   "inheritedSkills": [],
+   "bloodline": "无",
+   "bloodlineSkill": "",
+   "bloodlineAttr": "",
+   "level": 9,
+   "ownerId": "cha004",
+   "items": [],
+   "shiny": false,
+   "body": null,
+   "spirit": null,
+   "energy": null,
+   "rankFlags": {
+    "quan": false,
+    "wei": true,
+    "li": true
+   },
+   "scopeNote": "",
+   "taxonomy": {
+    "domain": "",
+    "kingdom": "",
+    "phylum": "",
+    "class": "",
+    "order": "",
+    "family": "",
+    "genus": "",
+    "species": ""
+   },
+   "contractDate": "2333-02-22",
+   "contractChapter": "",
+   "milestones": [],
+   "experience": "",
+   "customFields": [],
+   "evoPlan": {
+    "to": "910",
+    "keys": [
+     "material",
+     "environment",
+     "ritual"
+    ],
+    "material": "焦炭",
+    "environment": "火炉",
+    "ritual": "于寒冬之夜，维持一座火炉不灭"
+   },
+   "notes": ""
+  },
+  {
+   "id": "ind005",
+   "nickname": "裴鸥",
+   "speciesId": "278",
+   "gender": "雌",
+   "nature": "胆小",
+   "personality": "胆小的小公主，喜欢待在裴居易的头顶。\n时而展翅，但却不飞翔。",
+   "traits": [],
+   "skills": [],
+   "racialSkills": [],
+   "inheritedSkills": [],
+   "bloodline": "无",
+   "bloodlineSkill": "",
+   "bloodlineAttr": "",
+   "level": 1,
+   "ownerId": "cha003",
+   "items": [],
+   "shiny": true,
+   "body": null,
+   "spirit": null,
+   "energy": null,
+   "rankFlags": {
+    "quan": false,
+    "wei": true,
+    "li": true
+   },
+   "scopeNote": "",
+   "taxonomy": {
+    "domain": "",
+    "kingdom": "",
+    "phylum": "",
+    "class": "",
+    "order": "",
+    "family": "",
+    "genus": "",
+    "species": ""
+   },
+   "contractDate": "2333-03-04",
+   "contractChapter": "",
+   "milestones": [],
+   "experience": "",
+   "customFields": [],
+   "evoPlan": {
+    "to": "279",
+    "keys": [
+     "material",
+     "environment",
+     "ritual"
+    ],
+    "material": "水精石",
+    "environment": "大海高空",
+    "ritual": "翱翔万里，途径暗流、风暴"
+   },
+   "notes": ""
   }
  ],
  "fieldTemplates": []
