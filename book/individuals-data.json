@@ -20,6 +20,16 @@
      "name": "变球",
      "level": "入门",
      "core": false
+    },
+    {
+     "name": "鸣响",
+     "level": "入门",
+     "core": false
+    },
+    {
+     "name": "冲撞",
+     "level": "入门",
+     "core": false
     }
    ],
    "racialSkills": [
@@ -74,7 +84,8 @@
     "material": "回响之笙",
     "environment": "能量充沛",
     "ritual": "用歌声平定一场战役，童子终成君，其鸣彻四方。"
-   }
+   },
+   "groupId": ""
   },
   {
    "id": "ind003",
@@ -131,7 +142,8 @@
     "environment": "冰川深海",
     "ritual": "控制水流撞碎一座冰山"
    },
-   "notes": ""
+   "notes": "",
+   "groupId": ""
   },
   {
    "id": "ind004",
@@ -188,7 +200,8 @@
     "environment": "火炉",
     "ritual": "于寒冬之夜，维持一座火炉不灭"
    },
-   "notes": ""
+   "notes": "",
+   "groupId": ""
   },
   {
    "id": "ind005",
@@ -243,7 +256,8 @@
     "environment": "大海高空",
     "ritual": "翱翔万里，途径暗流、风暴"
    },
-   "notes": ""
+   "notes": "",
+   "groupId": ""
   },
   {
    "id": "ind006",
@@ -289,7 +303,8 @@
    "milestones": [],
    "experience": "",
    "customFields": [],
-   "notes": ""
+   "notes": "",
+   "groupId": ""
   },
   {
    "id": "ind007",
@@ -335,7 +350,8 @@
    "milestones": [],
    "experience": "",
    "customFields": [],
-   "notes": ""
+   "notes": "",
+   "groupId": ""
   },
   {
    "id": "ind008",
@@ -392,8 +408,10 @@
     "environment": "火山",
     "ritual": "战胜十只精灵"
    },
-   "notes": ""
+   "notes": "",
+   "groupId": ""
   }
  ],
- "fieldTemplates": []
+ "fieldTemplates": [],
+ "groups": []
 }
