@@ -19,7 +19,9 @@
                 "067"
             ],
             "evoTo": [],
-            "realmTags": [],
+            "realmTags": [
+                "late"
+            ],
             "eggGroup": "",
             "rideable": "",
             "height": 1.9,
@@ -102,7 +104,10 @@
                 "genus": "武犬",
                 "species": "武豪"
             },
-            "evoMethods": []
+            "evoMethods": [],
+            "realmTags": [
+                "late"
+            ]
         },
         {
             "id": "066",
@@ -152,7 +157,10 @@
                 "genus": "武犬",
                 "species": "武豪"
             },
-            "evoMethods": []
+            "evoMethods": [],
+            "realmTags": [
+                "late"
+            ]
         },
         {
             "id": "279",
@@ -485,7 +493,9 @@
             "evoTo": [
                 "008"
             ],
-            "realmTags": [],
+            "realmTags": [
+                "starter"
+            ],
             "eggGroup": "",
             "rideable": "",
             "height": 0.52,
@@ -640,7 +650,9 @@
             "evoTo": [
                 "005"
             ],
-            "realmTags": [],
+            "realmTags": [
+                "starter"
+            ],
             "eggGroup": "",
             "rideable": "",
             "height": 0.55,
@@ -796,7 +808,9 @@
             "evoTo": [
                 "002"
             ],
-            "realmTags": [],
+            "realmTags": [
+                "starter"
+            ],
             "eggGroup": "",
             "rideable": "",
             "height": 0.6,
@@ -960,7 +974,9 @@
                 "499"
             ],
             "evoTo": [],
-            "realmTags": [],
+            "realmTags": [
+                "legendary"
+            ],
             "eggGroup": "",
             "rideable": "",
             "height": 2.0,
@@ -1457,7 +1473,9 @@
                 "751"
             ],
             "evoTo": [],
-            "realmTags": [],
+            "realmTags": [
+                "mythical"
+            ],
             "eggGroup": "",
             "rideable": "是",
             "height": 2.5,
