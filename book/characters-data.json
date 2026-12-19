@@ -20,6 +20,26 @@
      "id": "cha003",
      "rel": "挚友",
      "note": ""
+    },
+    {
+     "id": "cha004",
+     "rel": "挚友",
+     "note": ""
+    },
+    {
+     "id": "cha008",
+     "rel": "同学",
+     "note": ""
+    },
+    {
+     "id": "cha007",
+     "rel": "挚友",
+     "note": ""
+    },
+    {
+     "id": "cha006",
+     "rel": "同学",
+     "note": ""
     }
    ],
    "bio": "",
@@ -111,7 +131,7 @@
    "links": [
     {
      "id": "cha002",
-     "rel": "好友",
+     "rel": "挚友",
      "note": ""
     },
     {
@@ -232,7 +252,7 @@
    "links": [
     {
      "id": "cha002",
-     "rel": "好友",
+     "rel": "挚友",
      "note": ""
     }
    ],
@@ -276,7 +296,7 @@
    "links": [
     {
      "id": "cha002",
-     "rel": "高中同学",
+     "rel": "同学",
      "note": ""
     }
    ],
@@ -323,5 +343,82 @@
    "color": "#3182ce"
   }
  ],
- "fieldTemplates": []
+ "fieldTemplates": [],
+ "relationPresets": [
+  {
+   "name": "师父",
+   "rev": "徒弟",
+   "isDefault": true
+  },
+  {
+   "name": "徒弟",
+   "rev": "师父",
+   "isDefault": true
+  },
+  {
+   "name": "父亲",
+   "rev": "子女",
+   "isDefault": true
+  },
+  {
+   "name": "母亲",
+   "rev": "子女",
+   "isDefault": true
+  },
+  {
+   "name": "子女",
+   "rev": "父母",
+   "isDefault": true
+  },
+  {
+   "name": "兄弟",
+   "rev": "兄弟",
+   "isDefault": true
+  },
+  {
+   "name": "姐妹",
+   "rev": "姐妹",
+   "isDefault": true
+  },
+  {
+   "name": "兄妹",
+   "rev": "兄妹",
+   "isDefault": true
+  },
+  {
+   "name": "夫妻",
+   "rev": "夫妻",
+   "isDefault": true
+  },
+  {
+   "name": "挚友",
+   "rev": "挚友",
+   "isDefault": true
+  },
+  {
+   "name": "同学",
+   "rev": "同学",
+   "isDefault": true
+  },
+  {
+   "name": "上下级",
+   "rev": "上下级",
+   "isDefault": true
+  },
+  {
+   "name": "宿敌",
+   "rev": "宿敌",
+   "isDefault": true
+  },
+  {
+   "name": "仇敌",
+   "rev": "仇敌",
+   "isDefault": true
+  },
+  {
+   "name": "契约搭档",
+   "rev": "契约搭档",
+   "isDefault": true
+  }
+ ]
 }
