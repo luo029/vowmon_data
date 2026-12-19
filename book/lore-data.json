@@ -29,6 +29,36 @@
    "title": "元域演化史",
    "file": "lore.html",
    "count": 45
+  },
+  {
+   "id": "evolution",
+   "title": "进化与晋位",
+   "file": "evolution.html",
+   "count": 130
+  },
+  {
+   "id": "compendium",
+   "title": "设定总览",
+   "file": "compendium.html",
+   "count": 101
+  },
+  {
+   "id": "ranks-path",
+   "title": "阶元路径",
+   "file": "ranks-path.html",
+   "count": 4
+  },
+  {
+   "id": "authority",
+   "title": "权柄看板",
+   "file": "authority.html",
+   "count": 8
+  },
+  {
+   "id": "certification",
+   "title": "认证换算",
+   "file": "certification.html",
+   "count": 9
   }
  ],
  "blocks": {
@@ -1479,6 +1509,1014 @@
   "lore.c37": {
    "label": "石板尾声 · div #6",
    "html": "—— 传世石板 · 尾声"
+  },
+  "evolution.c1": {
+   "label": "开头 · span #1",
+   "html": "<i class=\"fa-solid fa-arrow-trend-up\"></i> 世界观 · 进化与晋位"
+  },
+  "evolution.c2": {
+   "label": "进化与晋位 · 标题",
+   "html": "进化与晋位"
+  },
+  "evolution.c3": {
+   "label": "进化与晋位 · div #1",
+   "html": "进化改形态，晋位提地位。<br>族尊级以下叫<em>进化</em>，族尊级起叫<em>晋位</em>。"
+  },
+  "evolution.c4": {
+   "label": "进化与晋位 · span #2",
+   "html": "初灵 → 升灵 → 族尊"
+  },
+  "evolution.c5": {
+   "label": "进化与晋位 · span #3",
+   "html": "族尊起，外形不再变"
+  },
+  "evolution.c6": {
+   "label": "进化与晋位 · span #4",
+   "html": "五枚权引，争一个位"
+  },
+  "evolution.c7": {
+   "label": "两个词，各管一段 · 标题",
+   "html": "两个词，各管一段"
+  },
+  "evolution.c8": {
+   "label": "两个词，各管一段 · p #1",
+   "html": "看一个精灵往上走，先分清它是在<b>改形态</b>，还是在<b>提地位</b>。"
+  },
+  "evolution.c9": {
+   "label": "进化 · 标题",
+   "html": "进化"
+  },
+  "evolution.c10": {
+   "label": "进化 · p #1",
+   "html": "改形态，也提境界。"
+  },
+  "evolution.c11": {
+   "label": "进化 · li #2",
+   "html": "<i class=\"fa-solid fa-circle\"></i><span><b>三段路</b>：初灵 → 升灵 → 族尊，每一段到顶就要进化。</span>"
+  },
+  "evolution.c12": {
+   "label": "进化 · li #3",
+   "html": "<i class=\"fa-solid fa-circle\"></i><span><b>三格条件</b>：进化材料 / 进化环境 / 进化仪式，凑齐一种就能进化，不必三格全填。</span>"
+  },
+  "evolution.c13": {
+   "label": "进化 · li #4",
+   "html": "<i class=\"fa-solid fa-circle\"></i><span><b>普通与天赋</b>：普通精灵按各自条件进化；有天赋的精灵，才需要凑三把钥匙。</span>"
+  },
+  "evolution.c14": {
+   "label": "进化 · li #5",
+   "html": "<i class=\"fa-solid fa-circle\"></i><span><b>两段形态</b>的种族，升到族尊级就不再改外形。</span>"
+  },
+  "evolution.c15": {
+   "label": "晋位 · 标题",
+   "html": "晋位"
+  },
+  "evolution.c16": {
+   "label": "晋位 · p #1",
+   "html": "只提地位，<span>外形不变</span>。"
+  },
+  "evolution.c17": {
+   "label": "晋位 · li #2",
+   "html": "<i class=\"fa-solid fa-circle\"></i><span><b>从哪开始</b>：族尊级起，一级一级往上，直到元灵级。</span>"
+  },
+  "evolution.c18": {
+   "label": "晋位 · li #3",
+   "html": "<i class=\"fa-solid fa-circle\"></i><span><b>怎么走</b>：先集权引，再等生态界垂青，然后挑战现任或等继位。</span>"
+  },
+  "evolution.c19": {
+   "label": "晋位 · li #4",
+   "html": "<i class=\"fa-solid fa-circle\"></i><span><b>掌权之后</b>：可以留在本级当顶点，也可以继续晋位下一段。</span>"
+  },
+  "evolution.c20": {
+   "label": "晋位 · li #5",
+   "html": "<i class=\"fa-solid fa-circle\"></i><span><b>前提</b>：先有位可争。位一直在，只是可能暂时没人掌。</span>"
+  },
+  "evolution.c21": {
+   "label": "八阶与等级上限 · 标题",
+   "html": "八阶与等级上限"
+  },
+  "evolution.c22": {
+   "label": "八阶与等级上限 · p #1",
+   "html": "等级不是无限的。每一段都有天花板，<b>到顶就必须进化或晋位</b>。"
+  },
+  "evolution.c23": {
+   "label": "八阶与等级上限 · th #2",
+   "html": "境界"
+  },
+  "evolution.c24": {
+   "label": "八阶与等级上限 · th #3",
+   "html": "等级区间"
+  },
+  "evolution.c25": {
+   "label": "八阶与等级上限 · th #4",
+   "html": "段内上限"
+  },
+  "evolution.c26": {
+   "label": "八阶与等级上限 · th #5",
+   "html": "到顶之后"
+  },
+  "evolution.c27": {
+   "label": "八阶与等级上限 · td #6",
+   "html": "<span class=\"tier\" style=\"background:linear-gradient(135deg,var(--text-faint),var(--text-sub))\">初灵级</span>"
+  },
+  "evolution.c28": {
+   "label": "八阶与等级上限 · td #7",
+   "html": "1 – 15"
+  },
+  "evolution.c29": {
+   "label": "八阶与等级上限 · td #8",
+   "html": "<span class=\"cap\">15</span>"
+  },
+  "evolution.c30": {
+   "label": "八阶与等级上限 · td #9",
+   "html": "进化，升入升灵级"
+  },
+  "evolution.c31": {
+   "label": "八阶与等级上限 · td #10",
+   "html": "<span class=\"tier\" style=\"background:linear-gradient(135deg,var(--rank-blue),var(--rank-blue-deep))\">升灵级</span>"
+  },
+  "evolution.c32": {
+   "label": "八阶与等级上限 · td #11",
+   "html": "16 – 35"
+  },
+  "evolution.c33": {
+   "label": "八阶与等级上限 · td #12",
+   "html": "<span class=\"cap\">35</span>"
+  },
+  "evolution.c34": {
+   "label": "八阶与等级上限 · td #13",
+   "html": "进化，升入族尊级"
+  },
+  "evolution.c35": {
+   "label": "八阶与等级上限 · td #14",
+   "html": "<span class=\"tier\" style=\"background:linear-gradient(135deg,var(--rank-green),var(--rank-green-deep))\">族尊级</span>"
+  },
+  "evolution.c36": {
+   "label": "八阶与等级上限 · td #15",
+   "html": "36 – 50"
+  },
+  "evolution.c37": {
+   "label": "八阶与等级上限 · td #16",
+   "html": "<span class=\"cap\">50</span>"
+  },
+  "evolution.c38": {
+   "label": "八阶与等级上限 · td #17",
+   "html": "可晋位，登基座级"
+  },
+  "evolution.c39": {
+   "label": "八阶与等级上限 · td #18",
+   "html": "<span class=\"tier\" style=\"background:linear-gradient(135deg,var(--rank-yellow),var(--rank-yellow-deep))\">基座级</span>"
+  },
+  "evolution.c40": {
+   "label": "八阶与等级上限 · td #19",
+   "html": "51 – 60"
+  },
+  "evolution.c41": {
+   "label": "八阶与等级上限 · td #20",
+   "html": "<span class=\"cap\">60</span>"
+  },
+  "evolution.c42": {
+   "label": "八阶与等级上限 · td #21",
+   "html": "可晋位，入灵相级"
+  },
+  "evolution.c43": {
+   "label": "八阶与等级上限 · td #22",
+   "html": "<span class=\"tier\" style=\"background:linear-gradient(135deg,var(--rank-orange),var(--rank-orange-deep))\">灵相级</span>"
+  },
+  "evolution.c44": {
+   "label": "八阶与等级上限 · td #23",
+   "html": "61 – 70"
+  },
+  "evolution.c45": {
+   "label": "八阶与等级上限 · td #24",
+   "html": "<span class=\"cap\">70</span>"
+  },
+  "evolution.c46": {
+   "label": "八阶与等级上限 · td #25",
+   "html": "可晋位，入律冠级"
+  },
+  "evolution.c47": {
+   "label": "八阶与等级上限 · td #26",
+   "html": "<span class=\"tier\" style=\"background:linear-gradient(135deg,var(--rank-pink),var(--rank-pink-deep))\">律冠级</span>"
+  },
+  "evolution.c48": {
+   "label": "八阶与等级上限 · td #27",
+   "html": "71 – 89"
+  },
+  "evolution.c49": {
+   "label": "八阶与等级上限 · td #28",
+   "html": "<span class=\"cap\">89</span>"
+  },
+  "evolution.c50": {
+   "label": "八阶与等级上限 · td #29",
+   "html": "可晋位，入元灵级"
+  },
+  "evolution.c51": {
+   "label": "八阶与等级上限 · td #30",
+   "html": "<span class=\"tier\" style=\"background:linear-gradient(135deg,var(--rank-purple),var(--rank-purple-deep))\">元灵级</span>"
+  },
+  "evolution.c52": {
+   "label": "八阶与等级上限 · td #31",
+   "html": "90 – 99"
+  },
+  "evolution.c53": {
+   "label": "八阶与等级上限 · td #32",
+   "html": "<span class=\"cap\">99</span>"
+  },
+  "evolution.c54": {
+   "label": "八阶与等级上限 · td #33",
+   "html": "到头，不能再往上"
+  },
+  "evolution.c55": {
+   "label": "八阶与等级上限 · td #34",
+   "html": "100"
+  },
+  "evolution.c56": {
+   "label": "八阶与等级上限 · td #35",
+   "html": "传说中的创世，不可达"
+  },
+  "evolution.c57": {
+   "label": "八阶与等级上限 · p #36",
+   "html": "<b>一句话</b>：练到段顶就卡住，想再涨，只能进化或晋位。"
+  },
+  "evolution.c58": {
+   "label": "阶元、谱系与三律 · 标题",
+   "html": "阶元、谱系与三律"
+  },
+  "evolution.c59": {
+   "label": "阶元、谱系与三律 · p #1",
+   "html": "每个境界都对应谱系里的一层，也决定要不要给它「座」。"
+  },
+  "evolution.c60": {
+   "label": "阶元、谱系与三律 · th #2",
+   "html": "境界"
+  },
+  "evolution.c61": {
+   "label": "阶元、谱系与三律 · th #3",
+   "html": "对应阶元"
+  },
+  "evolution.c62": {
+   "label": "阶元、谱系与三律 · th #4",
+   "html": "能否掌权"
+  },
+  "evolution.c63": {
+   "label": "阶元、谱系与三律 · td #5",
+   "html": "<span class=\"tier\" style=\"background:linear-gradient(135deg,var(--text-faint),var(--text-sub))\">初灵级</span>"
+  },
+  "evolution.c64": {
+   "label": "阶元、谱系与三律 · td #6",
+   "html": "多数不设座，无掌权权限"
+  },
+  "evolution.c65": {
+   "label": "阶元、谱系与三律 · td #7",
+   "html": "<span class=\"tier\" style=\"background:linear-gradient(135deg,var(--rank-blue),var(--rank-blue-deep))\">升灵级</span>"
+  },
+  "evolution.c66": {
+   "label": "阶元、谱系与三律 · td #8",
+   "html": "多数不设座，无掌权权限"
+  },
+  "evolution.c67": {
+   "label": "阶元、谱系与三律 · td #9",
+   "html": "<span class=\"tier\" style=\"background:linear-gradient(135deg,var(--rank-green),var(--rank-green-deep))\">族尊级</span>"
+  },
+  "evolution.c68": {
+   "label": "阶元、谱系与三律 · td #10",
+   "html": "从这一阶起可掌权"
+  },
+  "evolution.c69": {
+   "label": "阶元、谱系与三律 · td #11",
+   "html": "<span class=\"tier\" style=\"background:linear-gradient(135deg,var(--rank-yellow),var(--rank-yellow-deep))\">基座级</span>"
+  },
+  "evolution.c70": {
+   "label": "阶元、谱系与三律 · td #12",
+   "html": "可掌权"
+  },
+  "evolution.c71": {
+   "label": "阶元、谱系与三律 · td #13",
+   "html": "<span class=\"tier\" style=\"background:linear-gradient(135deg,var(--rank-orange),var(--rank-orange-deep))\">灵相级</span>"
+  },
+  "evolution.c72": {
+   "label": "阶元、谱系与三律 · td #14",
+   "html": "可掌权"
+  },
+  "evolution.c73": {
+   "label": "阶元、谱系与三律 · td #15",
+   "html": "<span class=\"tier\" style=\"background:linear-gradient(135deg,var(--rank-pink),var(--rank-pink-deep))\">律冠级</span>"
+  },
+  "evolution.c74": {
+   "label": "阶元、谱系与三律 · td #16",
+   "html": "可掌权"
+  },
+  "evolution.c75": {
+   "label": "阶元、谱系与三律 · td #17",
+   "html": "<span class=\"tier\" style=\"background:linear-gradient(135deg,var(--rank-purple),var(--rank-purple-deep))\">元灵级</span>"
+  },
+  "evolution.c76": {
+   "label": "阶元、谱系与三律 · td #18",
+   "html": "可掌权"
+  },
+  "evolution.c77": {
+   "label": "阶元、谱系与三律 · td #19",
+   "html": "不可达"
+  },
+  "evolution.c78": {
+   "label": "阶元、谱系与三律 · p #20",
+   "html": "<b>为什么从族尊起</b>：族尊掌一科、统御的下灵多，才有座可分。初灵、升灵极少数统御很多的，也能得权，但特别少，不写死。"
+  },
+  "evolution.c79": {
+   "label": "力｜战力 · 标题",
+   "html": "力｜战力"
+  },
+  "evolution.c80": {
+   "label": "力｜战力 · p #1",
+   "html": "等级与数值面板。修炼就涨，不用争。"
+  },
+  "evolution.c81": {
+   "label": "位｜生态位 · 标题",
+   "html": "位｜生态位"
+  },
+  "evolution.c82": {
+   "label": "位｜生态位 · p #1",
+   "html": "在八阶与谱系里占的位置。先有位，才谈得上争。"
+  },
+  "evolution.c83": {
+   "label": "权｜权柄 · 标题",
+   "html": "权｜权柄"
+  },
+  "evolution.c84": {
+   "label": "权｜权柄 · p #1",
+   "html": "生态界的管理员账号。只能争，不能练。"
+  },
+  "evolution.c85": {
+   "label": "正位 · 亚位 · 借位 · 标题",
+   "html": "正位 · 亚位 · 借位"
+  },
+  "evolution.c86": {
+   "label": "正位 · 亚位 · 借位 · p #1",
+   "html": "位分三种。看名字就知道它能不能往上晋。"
+  },
+  "evolution.c87": {
+   "label": "正位 · 标题",
+   "html": "正位"
+  },
+  "evolution.c88": {
+   "label": "正位 · p #1",
+   "html": "主节点，<span>一个节点只有一个位</span>。"
+  },
+  "evolution.c89": {
+   "label": "正位 · li #2",
+   "html": "<i class=\"fa-solid fa-circle\"></i><span>界 / 门 / 纲 / 目 / 科 / 属 / 种的主位。</span>"
+  },
+  "evolution.c90": {
+   "label": "正位 · li #3",
+   "html": "<i class=\"fa-solid fa-circle\"></i><span>可以被分封，也可以自己去争。</span>"
+  },
+  "evolution.c91": {
+   "label": "亚位 · 标题",
+   "html": "亚位"
+  },
+  "evolution.c92": {
+   "label": "亚位 · p #1",
+   "html": "本谱系的<span>副位</span>，只掌一小部分。"
+  },
+  "evolution.c93": {
+   "label": "亚位 · li #2",
+   "html": "<i class=\"fa-solid fa-circle\"></i><span>亚门 / 亚纲 / 亚目 / 亚科，止于亚科。</span>"
+  },
+  "evolution.c94": {
+   "label": "亚位 · li #3",
+   "html": "<i class=\"fa-solid fa-circle\"></i><span>不设亚属及以下，也不加群 / 类 / 族。</span>"
+  },
+  "evolution.c95": {
+   "label": "亚位 · li #4",
+   "html": "<i class=\"fa-solid fa-circle\"></i><span>比同阶段强，但要晋位得换路：先弃亚位、清空权引，改争一个正位。</span>"
+  },
+  "evolution.c96": {
+   "label": "借位 · 标题",
+   "html": "借位"
+  },
+  "evolution.c97": {
+   "label": "借位 · p #1",
+   "html": "跨生态界<span>借</span>第二属性的位。"
+  },
+  "evolution.c98": {
+   "label": "借位 · li #2",
+   "html": "<i class=\"fa-solid fa-circle\"></i><span>一般只有双属性精灵做得到。</span>"
+  },
+  "evolution.c99": {
+   "label": "借位 · li #3",
+   "html": "<i class=\"fa-solid fa-circle\"></i><span>登位掌权后主属性跟着换：火 / 钢 借钢界猫科 → 钢 / 火。</span>"
+  },
+  "evolution.c100": {
+   "label": "借位 · li #4",
+   "html": "<i class=\"fa-solid fa-circle\"></i><span>属性变了就是换界，同种整条进化链都改写。</span>"
+  },
+  "evolution.c101": {
+   "label": "借位 · p #5",
+   "html": "<b>两条底线</b>：位永远在，不存在「空出来的位」，只是暂时没人掌；同种、同境界，只能有一只掌权。正位精灵不会去弄借位。"
+  },
+  "evolution.c102": {
+   "label": "晋位的六步 · 标题",
+   "html": "晋位的六步"
+  },
+  "evolution.c103": {
+   "label": "晋位的六步 · p #1",
+   "html": "从族尊级往上，每一步都是这六件事的循环。"
+  },
+  "evolution.c104": {
+   "label": "权引 · 标题",
+   "html": "权引"
+  },
+  "evolution.c105": {
+   "label": "权引 · p #1",
+   "html": "先集<b>五枚权引</b>。"
+  },
+  "evolution.c106": {
+   "label": "权引 · p #2",
+   "html": "每个界 / 门 / 纲 / 目 / 科各有一套，同一科不同界也不一样。每套五件不同的天材地宝，各有名字。一只精灵最多持一套，换路先清旧套。"
+  },
+  "evolution.c107": {
+   "label": "垂青 · 标题",
+   "html": "垂青"
+  },
+  "evolution.c108": {
+   "label": "垂青 · p #1",
+   "html": "集齐五枚，才入<b>生态界</b>的眼。"
+  },
+  "evolution.c109": {
+   "label": "垂青 · p #2",
+   "html": "按枚数显档：一引垂青 → 二引 → 三引 → 四引 → 五引垂青。感应越来越强，关系越来越紧。满五枚，才有资格挑战该层现任。"
+  },
+  "evolution.c110": {
+   "label": "挑战 · 标题",
+   "html": "挑战"
+  },
+  "evolution.c111": {
+   "label": "挑战 · p #1",
+   "html": "无法拒绝，也<b>可以再来</b>。"
+  },
+  "evolution.c112": {
+   "label": "挑战 · p #2",
+   "html": "失败只扣一枚权引，散回生态界还能再寻回；垂青随枚数回落。所以输了不等于出局。"
+  },
+  "evolution.c113": {
+   "label": "掌权 · 标题",
+   "html": "掌权"
+  },
+  "evolution.c114": {
+   "label": "掌权 · p #1",
+   "html": "赢了，<b>力、位、权三合一</b>。"
+  },
+  "evolution.c115": {
+   "label": "掌权 · p #2",
+   "html": "可以留在本级当顶点，也可以选择晋位下一段。"
+  },
+  "evolution.c116": {
+   "label": "继位 · 标题",
+   "html": "继位"
+  },
+  "evolution.c117": {
+   "label": "继位 · p #1",
+   "html": "现任走了，<b>生态界自己选人</b>。"
+  },
+  "evolution.c118": {
+   "label": "继位 · p #2",
+   "html": "先选集齐五枚的人；没有，就按当前层级 4 → 3 → 2 → 1 枚随机；都没人持权引，允许空位。空位时，持权引者自动掌权。"
+  },
+  "evolution.c119": {
+   "label": "再晋位 · 标题",
+   "html": "再晋位"
+  },
+  "evolution.c120": {
+   "label": "再晋位 · p #1",
+   "html": "正位、借位能晋，<b>亚位不能</b>。"
+  },
+  "evolution.c121": {
+   "label": "再晋位 · p #2",
+   "html": "旧权交回生态界。到下一层从最弱的存在开始，重新走一遍新阶段的五枚权引。"
+  },
+  "evolution.c122": {
+   "label": "掌了位，怎么称呼 · 标题",
+   "html": "掌了位，怎么称呼"
+  },
+  "evolution.c123": {
+   "label": "掌了位，怎么称呼 · p #1",
+   "html": "同一个动作，在不同境界有不同叫法。写文时用得上。"
+  },
+  "evolution.c124": {
+   "label": "掌了位，怎么称呼 · span #2",
+   "html": "成尊"
+  },
+  "evolution.c125": {
+   "label": "掌了位，怎么称呼 · span #3",
+   "html": "登座"
+  },
+  "evolution.c126": {
+   "label": "掌了位，怎么称呼 · span #4",
+   "html": "拜相"
+  },
+  "evolution.c127": {
+   "label": "掌了位，怎么称呼 · span #5",
+   "html": "称冠"
+  },
+  "evolution.c128": {
+   "label": "掌了位，怎么称呼 · span #6",
+   "html": "君灵"
+  },
+  "evolution.c129": {
+   "label": "掌了位，怎么称呼 · span #7",
+   "html": "开元"
+  },
+  "evolution.c130": {
+   "label": "掌了位，怎么称呼 · div #8",
+   "html": "从族尊级晋位，成尊、登座，往上拜相、称冠、君灵，直到传说中的开元。"
+  },
+  "ranks-path.c1": {
+   "label": "阶元晋升路径 · 标题",
+   "html": "<i class=\"fa-solid fa-route\"></i> 阶元晋升路径"
+  },
+  "ranks-path.c2": {
+   "label": "阶元晋升路径 · p #1",
+   "html": "一条等级轴，两套阶梯：精灵的八阶（初灵 → 元）与御兽师的八阶（初生 → 掌元）一一对应，形态不变，变的是权限、法则与技\n能特效。拖动等级或点击任一阶元，查看该阶段的权限、表现与联盟名号。"
+  },
+  "ranks-path.c3": {
+   "label": "等级定位 · 标题",
+   "html": "<i class=\"fa-solid fa-ruler\"></i> 等级定位"
+  },
+  "ranks-path.c4": {
+   "label": "两条铁律 · 标题",
+   "html": "<i class=\"fa-solid fa-shield-halved\"></i> 两条铁律"
+  },
+  "authority.c1": {
+   "label": "权柄看板 · 标题",
+   "html": "<i class=\"fa-solid fa-crown\"></i> 权柄看板"
+  },
+  "authority.c2": {
+   "label": "权柄看板 · p #1",
+   "html": "精灵与御兽师的等级，本质上是「在生态界中占据的地位」。三律之下，万物有序——下面的沙盘把正典里的静态规则变成可交互推演：选一只精灵、给一个等级，看它在当前阶元能做什么；开启掌权，再看看代价。"
+  },
+  "authority.c3": {
+   "label": "核心三律 · 标题",
+   "html": "<i class=\"fa-solid fa-triangle-exclamation\"></i> 核心三律"
+  },
+  "authority.c4": {
+   "label": "权柄沙盘 · 标题",
+   "html": "<i class=\"fa-solid fa-sliders\"></i> 权柄沙盘"
+  },
+  "authority.c5": {
+   "label": "权柄循环五步 · 标题",
+   "html": "<i class=\"fa-solid fa-rotate\"></i> 权柄循环五步"
+  },
+  "authority.c6": {
+   "label": "三大机制 · 标题",
+   "html": "<i class=\"fa-solid fa-gears\"></i> 三大机制"
+  },
+  "authority.c7": {
+   "label": "书内权柄纪事 · 标题",
+   "html": "<i class=\"fa-solid fa-book\"></i> 书内权柄纪事"
+  },
+  "authority.c8": {
+   "label": "在册御兽精灵 · 标题",
+   "html": "<i class=\"fa-solid fa-list\"></i> 在册御兽精灵"
+  },
+  "certification.c1": {
+   "label": "认证换算 · 标题",
+   "html": "认证换算"
+  },
+  "certification.c2": {
+   "label": "认证换算 · p #1",
+   "html": "填肉身、精神、能量，直接看能认证到哪一阶哪一段；不选人物也能算。"
+  },
+  "certification.c3": {
+   "label": "境界认证 · 标题",
+   "html": "境界认证"
+  },
+  "certification.c4": {
+   "label": "境界认证 · p #1",
+   "html": "填入任意三维即可换算，不必是已登记的御兽师"
+  },
+  "certification.c5": {
+   "label": "精灵档案 · 标题",
+   "html": "精灵档案"
+  },
+  "certification.c6": {
+   "label": "精灵档案 · p #1",
+   "html": "不选也不影响左边的换算。"
+  },
+  "certification.c7": {
+   "label": "招式 · 标题",
+   "html": "招式"
+  },
+  "certification.c8": {
+   "label": "招式 · p #1",
+   "html": "一招一核；每招熟练度各算各的，维持和战斗耗能都按行独立。"
+  },
+  "certification.c9": {
+   "label": "招式 · p #2",
+   "html": "战斗时每招按阶位基 × 熟练度倍率扣能：入门 2×、熟练 1.5×、专精 1×、完美 0.5×。"
+  },
+  "compendium.c1": {
+   "label": "封面 · 世界观 · 设定总览",
+   "html": "世界观 · 设定总览"
+  },
+  "compendium.c2": {
+   "label": "标题 · 元域",
+   "html": "元域"
+  },
+  "compendium.c3": {
+   "label": "元域 · 最初只有一位神、三颗种子，和…",
+   "html": "最初只有一位神、三颗种子，和后来数不清的生灵。"
+  },
+  "compendium.c4": {
+   "label": "元域 · 火、草、水三颗种子，长成十八…",
+   "html": "火、草、水三颗种子，长成十八片生态界。力、位、权三条法则，托起精灵与人共同生活的世界。"
+  },
+  "compendium.c5": {
+   "label": "章节 · 第一章",
+   "html": "第一章"
+  },
+  "compendium.c6": {
+   "label": "标题 · 世界之初",
+   "html": "世界之初"
+  },
+  "compendium.c7": {
+   "label": "世界之初 · 很久以前，宇宙还没有名字。最…",
+   "html": "很久以前，宇宙还没有名字。最初的精灵【元】不耐永恒的寂静，便造出精灵，造出世界，取名【元域】。祂把存续之基留给万物，是为【力】；把森严的天地序列划给众生，是为【位】；又留下统御万灵的法则，是为【权】。做完这一切，祂丢下三颗种子——火、草、水，留下一句「去繁衍吧」，从此消失不见。"
+  },
+  "compendium.c8": {
+   "label": "世界之初 · 种子落地生根。草长得太盛，便…",
+   "html": "种子落地生根。草长得太盛，便有了啃食一切的虫，腐朽深处生出毒；火烧过山野，灰烬化为岩与地，升腾的烟尘化作飞行；水在极寒里结成冰，又在水面招来电。后来，当生灵有了智慧与执念，超能力与幽灵随之出现；凡俗生灵在生存中学会了格斗与恶，泥土深处的蛇则借水火百炼成龙。再往上，还有月光般带着戏谑的妖精。十八个生态界，就这样在漫长岁月里逐一成形。"
+  },
+  "compendium.c9": {
+   "label": "世界之初 · 如今，大多数人的一生只发生在…",
+   "html": "如今，大多数人的一生只发生在其中一角——九牧地区。而界壁之外，仍有许多不曾被写进图鉴的存在。"
+  },
+  "compendium.c10": {
+   "label": "章节 · 第二章",
+   "html": "第二章"
+  },
+  "compendium.c11": {
+   "label": "标题 · 力、位、权",
+   "html": "力、位、权"
+  },
+  "compendium.c12": {
+   "label": "力、位、权 · 元域的一切生灵，都活在力、位…",
+   "html": "元域的一切生灵，都活在力、位、权三条法则之下。"
+  },
+  "compendium.c13": {
+   "label": "力、位、权 · 力",
+   "html": "力"
+  },
+  "compendium.c14": {
+   "label": "力、位、权 · 修出来的本事",
+   "html": "修出来的本事"
+  },
+  "compendium.c15": {
+   "label": "力、位、权 · 等级、面板、招式，都是精灵自…",
+   "html": "等级、面板、招式，都是精灵自己的战力。只要肯下功夫，力就会增长；不必与谁争。"
+  },
+  "compendium.c16": {
+   "label": "力、位、权 · 位",
+   "html": "位"
+  },
+  "compendium.c17": {
+   "label": "力、位、权 · 站住的那一格",
+   "html": "站住的那一格"
+  },
+  "compendium.c18": {
+   "label": "力、位、权 · 精灵在谱系与生态界中的位置。…",
+   "html": "精灵在谱系与生态界中的位置。从种到域，层层分明；位永远都在，与哪只精灵执掌它无关。"
+  },
+  "compendium.c19": {
+   "label": "力、位、权 · 权",
+   "html": "权"
+  },
+  "compendium.c20": {
+   "label": "力、位、权 · 一界只容一位执掌者",
+   "html": "一界只容一位执掌者"
+  },
+  "compendium.c21": {
+   "label": "力、位、权 · 生态界的权柄只有一份，只能靠…",
+   "html": "生态界的权柄只有一份，只能靠战斗争夺。掌了权，便能借一界之力，也能改写一界的规则。"
+  },
+  "compendium.c22": {
+   "label": "力、位、权 · 契约只牵【力】与【位】，不碰…",
+   "html": "契约只牵【力】与【位】，不碰【权】。所以被人类带在身边的精灵，可以一直安稳地留在御兽空间里，保持原本的样子。"
+  },
+  "compendium.c23": {
+   "label": "力、位、权 · 若一只契约精灵想要掌权，它得…",
+   "html": "若一只契约精灵想要掌权，它得先与御兽师解契，以自由之身去挑战现任；赢下位子、借权完成晋位之后，再主动把权交还，才能重新回到御兽师身边。"
+  },
+  "compendium.c24": {
+   "label": "章节 · 第三章",
+   "html": "第三章"
+  },
+  "compendium.c25": {
+   "label": "标题 · 八阶与生态位",
+   "html": "八阶与生态位"
+  },
+  "compendium.c26": {
+   "label": "八阶与生态位 · 精灵从初灵一路走到元，共分八…",
+   "html": "精灵从初灵一路走到元，共分八阶。每一阶都有锁死的等级上限，也对应着谱系中的一层。"
+  },
+  "compendium.c27": {
+   "label": "八阶与生态位 · 初灵",
+   "html": "初灵"
+  },
+  "compendium.c28": {
+   "label": "八阶与生态位 · 1–15",
+   "html": "1–15"
+  },
+  "compendium.c29": {
+   "label": "八阶与生态位 · 种",
+   "html": "种"
+  },
+  "compendium.c30": {
+   "label": "八阶与生态位 · 刚刚觉醒的幼灵，只会凭本能出…",
+   "html": "刚刚觉醒的幼灵，只会凭本能出招。"
+  },
+  "compendium.c31": {
+   "label": "八阶与生态位 · 升灵",
+   "html": "升灵"
+  },
+  "compendium.c32": {
+   "label": "八阶与生态位 · 16–35",
+   "html": "16–35"
+  },
+  "compendium.c33": {
+   "label": "八阶与生态位 · 属",
+   "html": "属"
+  },
+  "compendium.c34": {
+   "label": "八阶与生态位 · 完成第一次形态跃迁，招式路数…",
+   "html": "完成第一次形态跃迁，招式路数渐渐成形。"
+  },
+  "compendium.c35": {
+   "label": "八阶与生态位 · 族尊",
+   "html": "族尊"
+  },
+  "compendium.c36": {
+   "label": "八阶与生态位 · 36–50",
+   "html": "36–50"
+  },
+  "compendium.c37": {
+   "label": "八阶与生态位 · 科",
+   "html": "科"
+  },
+  "compendium.c38": {
+   "label": "八阶与生态位 · 一科之主，统御同科同族；从这…",
+   "html": "一科之主，统御同科同族；从这一阶起，才有资格掌权。"
+  },
+  "compendium.c39": {
+   "label": "八阶与生态位 · 基座",
+   "html": "基座"
+  },
+  "compendium.c40": {
+   "label": "八阶与生态位 · 51–60",
+   "html": "51–60"
+  },
+  "compendium.c41": {
+   "label": "八阶与生态位 · 目",
+   "html": "目"
+  },
+  "compendium.c42": {
+   "label": "八阶与生态位 · 统合多科的生命支点，掌权后可…",
+   "html": "统合多科的生命支点，掌权后可改写招式特效。"
+  },
+  "compendium.c43": {
+   "label": "八阶与生态位 · 灵相",
+   "html": "灵相"
+  },
+  "compendium.c44": {
+   "label": "八阶与生态位 · 61–70",
+   "html": "61–70"
+  },
+  "compendium.c45": {
+   "label": "八阶与生态位 · 纲",
+   "html": "纲"
+  },
+  "compendium.c46": {
+   "label": "八阶与生态位 · 执掌一种自然现象或行为，掌权…",
+   "html": "执掌一种自然现象或行为，掌权后可改写一方环境。"
+  },
+  "compendium.c47": {
+   "label": "八阶与生态位 · 律冠",
+   "html": "律冠"
+  },
+  "compendium.c48": {
+   "label": "八阶与生态位 · 71–89",
+   "html": "71–89"
+  },
+  "compendium.c49": {
+   "label": "八阶与生态位 · 门",
+   "html": "门"
+  },
+  "compendium.c50": {
+   "label": "八阶与生态位 · 代生态界行使法则，掌权后可扭…",
+   "html": "代生态界行使法则，掌权后可扭转全图克制。"
+  },
+  "compendium.c51": {
+   "label": "八阶与生态位 · 元灵",
+   "html": "元灵"
+  },
+  "compendium.c52": {
+   "label": "八阶与生态位 · 90–99",
+   "html": "90–99"
+  },
+  "compendium.c53": {
+   "label": "八阶与生态位 · 界",
+   "html": "界"
+  },
+  "compendium.c54": {
+   "label": "八阶与生态位 · 即一界之主，掌权后可重写底层…",
+   "html": "即一界之主，掌权后可重写底层法则。"
+  },
+  "compendium.c55": {
+   "label": "八阶与生态位 · 元",
+   "html": "元"
+  },
+  "compendium.c56": {
+   "label": "八阶与生态位 · 100",
+   "html": "100"
+  },
+  "compendium.c57": {
+   "label": "八阶与生态位 · 域",
+   "html": "域"
+  },
+  "compendium.c58": {
+   "label": "八阶与生态位 · 最初的创世者，只存在于传说。",
+   "html": "最初的创世者，只存在于传说。"
+  },
+  "compendium.c59": {
+   "label": "八阶与生态位 · 从族尊级开始，等级上限不再是…",
+   "html": "从族尊级开始，等级上限不再是唯一的门槛：练到段顶就必须进化或晋位，否则级别无法再涨。而无论走到多高的阶位，精灵都保留自己的生物形态——火鸟到了律冠，依然是一只火鸟，只是振翅之间，足以焚山煮海。"
+  },
+  "compendium.c60": {
+   "label": "章节 · 第四章",
+   "html": "第四章"
+  },
+  "compendium.c61": {
+   "label": "标题 · 进化与晋位",
+   "html": "进化与晋位"
+  },
+  "compendium.c62": {
+   "label": "进化与晋位 · 族尊级以下，精灵走的是进化；…",
+   "html": "族尊级以下，精灵走的是进化；族尊级起，走的是晋位。前者改变形态，后者改变地位。"
+  },
+  "compendium.c63": {
+   "label": "进化与晋位 · 进化",
+   "html": "进化"
+  },
+  "compendium.c64": {
+   "label": "进化与晋位 · 初灵 → 升灵 → 族尊",
+   "html": "初灵 → 升灵 → 族尊"
+  },
+  "compendium.c65": {
+   "label": "进化与晋位 · 每次进化都会把精灵推向新的境…",
+   "html": "每次进化都会把精灵推向新的境界。不同精灵需要不同的条件，常见的三样是进化材料、进化环境、进化仪式；按各自所需填满即可，并不一定要三样齐备。普通精灵按自己的条件进化，只有身负天赋的精灵，才需要凑齐三样。两段形态的种族升到族尊级后，外形就不再改变。"
+  },
+  "compendium.c66": {
+   "label": "进化与晋位 · 晋位",
+   "html": "晋位"
+  },
+  "compendium.c67": {
+   "label": "进化与晋位 · 族尊级起，一直向上",
+   "html": "族尊级起，一直向上"
+  },
+  "compendium.c68": {
+   "label": "进化与晋位 · 到了族尊级，形态已经定格，剩…",
+   "html": "到了族尊级，形态已经定格，剩下的路拼的是位次。先集齐本阶段的一套五枚权引，等待生态界垂青；再向该层现任掌权者发起挑战。胜利者登上位子，可以选择留在本阶当顶点，也可以交还旧权，去更高一层从最弱处重新开始。若现任退位或离去，生态界会从持有权引的精灵中择人继位；无人可继时，位可以暂时空着。晋位并非十拿九稳：冲阶失败不会失去权位，也不会散掉权引，但会伤及本源、实力下降，只能靠时间慢慢修复。"
+  },
+  "compendium.c69": {
+   "label": "进化与晋位 · 正位",
+   "html": "正位"
+  },
+  "compendium.c70": {
+   "label": "进化与晋位 · 主位。界、门、纲、目、科、属…",
+   "html": "主位。界、门、纲、目、科、属、种各有一个正位，可由上封下，也可自己争夺。正位者可以继续晋位。"
+  },
+  "compendium.c71": {
+   "label": "进化与晋位 · 亚位",
+   "html": "亚位"
+  },
+  "compendium.c72": {
+   "label": "进化与晋位 · 副位。对应 亚门、亚纲、亚目…",
+   "html": "副位。对应<strong>亚门、亚纲、亚目、亚科</strong>，止于亚科；掌的是本谱系里的一小支，比同阶多数精灵更强，但不能直接晋位。若想继续向上，必须先舍去亚位、清空身上的权引，改争一个正位。"
+  },
+  "compendium.c73": {
+   "label": "进化与晋位 · 借位",
+   "html": "借位"
+  },
+  "compendium.c74": {
+   "label": "进化与晋位 · 跨界的位。一般只有双属性精灵…",
+   "html": "跨界的位。一般只有双属性精灵走这条路：以第一属性为本界，去第二属性的界中争夺一个位子。登位掌权之后，主属性随之迁徙，同种精灵的属性和样貌也会被改写。借位者同样可以晋位。"
+  },
+  "compendium.c75": {
+   "label": "进化与晋位 · 同一种精灵、同一个境界，只能…",
+   "html": "同一种精灵、同一个境界，只能有一位掌权者。"
+  },
+  "compendium.c76": {
+   "label": "章节 · 第五章",
+   "html": "第五章"
+  },
+  "compendium.c77": {
+   "label": "标题 · 精灵百态",
+   "html": "精灵百态"
+  },
+  "compendium.c78": {
+   "label": "精灵百态 · 同一种精灵，并不一定只有一副…",
+   "html": "同一种精灵，并不一定只有一副模样。最常见的是普通形态与异色形态；分布在不同生态界的同种，会因风土不同长出地区形态；极少数精灵在掌权、借位或生态界眷顾加深之后，还会出现新的形态。无论哪一种，都记在同一个图鉴编号下，仍是同一种精灵。"
+  },
+  "compendium.c79": {
+   "label": "精灵百态 · 精灵只有走到最终形态才会交配…",
+   "html": "精灵只有走到最终形态才会交配繁育；未完成进化的个体不会进入繁育期。"
+  },
+  "compendium.c80": {
+   "label": "章节 · 第六章",
+   "html": "第六章"
+  },
+  "compendium.c81": {
+   "label": "标题 · 人与九牧",
+   "html": "人与九牧"
+  },
+  "compendium.c82": {
+   "label": "人与九牧 · 御兽师凭肉身、精神、能量三样…",
+   "html": "御兽师凭肉身、精神、能量三样立身。肉身决定身体能承受多少战斗与冲击，精神决定能契约多强的精灵，能量则支撑契约与御兽空间的消耗。三维达到门槛，御兽师才能与相应阶位的精灵并肩同行。"
+  },
+  "compendium.c83": {
+   "label": "人与九牧 · 精灵掌权时，会抽取下位同属性…",
+   "html": "精灵掌权时，会抽取下位同属性精灵的力量来托举自己，这份重量也会压在御兽师身上；所以许多御兽师会在精灵晋位之后主动放权，卸下负担，再重新契约。"
+  },
+  "compendium.c84": {
+   "label": "人与九牧 · 精灵生来有先天血脉，由自身属…",
+   "html": "精灵生来有先天血脉，由自身属性决定；后天还可以借血脉之石唤醒异变、黑暗、光明、属性四条血脉。血脉带来新的形态与招式，却不改变属性克制。"
+  },
+  "compendium.c85": {
+   "label": "人与九牧 · 人类文明按地区划分，每个地区…",
+   "html": "人类文明按地区划分，每个地区有自己的联盟。故事的主舞台九牧地区由九牧联盟治理，盟主掌政务，戎枢掌军事；御兽师从初生、精英、职业一路向上，参加联盟大赛，争取名号。联盟地图之外是荒野，那里没有法律，也没有人能保证平安。"
+  },
+  "compendium.c86": {
+   "label": "标题 · 延伸阅读",
+   "html": "延伸阅读"
+  },
+  "compendium.c87": {
+   "label": "延伸阅读 · 元域演化史",
+   "html": "元域演化史"
+  },
+  "compendium.c88": {
+   "label": "延伸阅读 · 进化与晋位",
+   "html": "进化与晋位"
+  },
+  "compendium.c89": {
+   "label": "延伸阅读 · 等级体系",
+   "html": "等级体系"
+  },
+  "compendium.c90": {
+   "label": "延伸阅读 · 权柄看板",
+   "html": "权柄看板"
+  },
+  "compendium.c91": {
+   "label": "延伸阅读 · 血脉图鉴",
+   "html": "血脉图鉴"
+  },
+  "compendium.c92": {
+   "label": "延伸阅读 · 御兽师图鉴",
+   "html": "御兽师图鉴"
+  },
+  "compendium.c93": {
+   "label": "延伸阅读 · 势力版图",
+   "html": "势力版图"
+  },
+  "compendium.c94": {
+   "label": "延伸阅读 · 认证换算",
+   "html": "认证换算"
+  },
+  "compendium.c95": {
+   "label": "延伸阅读 · 以上是元域设定的入门总览。更…",
+   "html": "以上是元域设定的入门总览。更细的内容，都在各处专题页里。"
+  },
+  "compendium.c96": {
+   "label": "章节目录 · 世界之初",
+   "html": "世界之初"
+  },
+  "compendium.c97": {
+   "label": "章节目录 · 力、位、权",
+   "html": "力、位、权"
+  },
+  "compendium.c98": {
+   "label": "章节目录 · 八阶与生态位",
+   "html": "八阶与生态位"
+  },
+  "compendium.c99": {
+   "label": "章节目录 · 进化与晋位",
+   "html": "进化与晋位"
+  },
+  "compendium.c100": {
+   "label": "章节目录 · 精灵百态",
+   "html": "精灵百态"
+  },
+  "compendium.c101": {
+   "label": "章节目录 · 人与九牧",
+   "html": "人与九牧"
   }
  }
 }
