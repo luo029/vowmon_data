@@ -279,8 +279,8 @@
             "abilityEffect": "攻击时，可以将威力较低的招式的威力提高。",
             "ability2": "",
             "ability2Effect": "",
-            "hiddenAbility": "",
-            "hiddenAbilityEffect": "",
+            "hiddenAbility": "如梦令",
+            "hiddenAbilityEffect": "对手处于睡眠状态时，自身使用的招式威力翻倍。",
             "evoFrom": [
                 "401"
             ],
@@ -331,8 +331,8 @@
             "abilityEffect": "HP 减少的时候，虫属性的招式威力会提高。",
             "ability2": "",
             "ability2Effect": "",
-            "hiddenAbility": "",
-            "hiddenAbilityEffect": "",
+            "hiddenAbility": "夜未央",
+            "hiddenAbilityEffect": "当圆笙童子开始歌唱，精神低于童子的精灵必定陷入【睡眠】状态。",
             "evoFrom": [],
             "evoTo": [
                 "402"
