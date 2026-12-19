@@ -1509,6 +1509,300 @@
             },
             "rank": "",
             "evoMethods": []
+        },
+        {
+            "id": "636",
+            "name": "宵行虫",
+            "types": [
+                "虫",
+                "火"
+            ],
+            "stage": "一阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "火浣",
+            "abilityEffect": "受到火属性的招式攻击时，伤害减半，并清除自身的异常状态。每场战斗最多触发 2 次。",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [],
+            "evoTo": [
+                "637"
+            ],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "",
+            "height": 0.35,
+            "weight": 3.8,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "虫",
+                "phylum": "节肢动物",
+                "class": "昆虫",
+                "order": "鳞翅",
+                "family": "夜蛾",
+                "genus": "浣蛾",
+                "species": "耀夜蛾"
+            },
+            "region": [],
+            "origin": "宝可梦-燃烧虫→火神蛾（只取虫 / 火两段结构，不取数值与招式）；神话-礼记·月令-腐草为萤；现实-夜蛾科（Noctuidae）",
+            "image": "sprites/636.png",
+            "shiny": [
+                "sprites/636_s.png"
+            ],
+            "description": "腐草堆里生出来的小虫，尾端亮起的光像是一盏小灯。",
+            "stats": {
+                "hp": 45,
+                "atk": 70,
+                "def": 38,
+                "spAtk": 25,
+                "spDef": 38,
+                "spd": 44
+            },
+            "rank": "",
+            "evoMethods": [
+                {
+                    "to": "637",
+                    "material": "一捧腐草＋它自己蜕下的空壳",
+                    "environment": "腐草堆顶端",
+                    "ritual": "大暑夜自行点燃、扑进草堆，烧成灰，演一遍「腐草化萤」"
+                }
+            ]
+        },
+        {
+            "id": "637",
+            "name": "耀夜蛾",
+            "types": [
+                "虫",
+                "火"
+            ],
+            "stage": "二阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "火浣",
+            "abilityEffect": "受到火属性的招式攻击时，伤害减半，并清除自身的异常状态。每场战斗最多触发 2 次。",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "余火",
+            "hiddenAbilityEffect": "HP 减少的时候，火属性的招式威力会提高。",
+            "evoFrom": [
+                "636"
+            ],
+            "evoTo": [],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "",
+            "height": 1.4,
+            "weight": 21.0,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "虫",
+                "phylum": "节肢动物",
+                "class": "昆虫",
+                "order": "鳞翅",
+                "family": "夜蛾",
+                "genus": "浣蛾",
+                "species": "耀夜蛾"
+            },
+            "region": [],
+            "origin": "宝可梦-燃烧虫→火神蛾（只取虫 / 火两段结构，不取数值与招式）；神话-礼记·月令-腐草为萤；现实-夜蛾科（Noctuidae）",
+            "image": "sprites/637.png",
+            "shiny": [
+                "sprites/637_s.png"
+            ],
+            "description": "喜食火气，大暑那夜成群飞出，使得田垄之间像是着了火。",
+            "stats": {
+                "hp": 75,
+                "atk": 50,
+                "def": 50,
+                "spAtk": 115,
+                "spDef": 70,
+                "spd": 90
+            },
+            "rank": "",
+            "evoMethods": []
+        },
+        {
+            "id": "506",
+            "name": "听风犬",
+            "types": [
+                "一般",
+                "飞行"
+            ],
+            "stage": "一阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "",
+            "abilityEffect": "",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [],
+            "evoTo": [
+                "507"
+            ],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "否",
+            "height": 0.5,
+            "weight": 8.0,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "一般",
+                "phylum": "脊索动物",
+                "class": "哺乳",
+                "order": "食肉",
+                "family": "犬",
+                "genus": "风犬",
+                "species": "引风犬"
+            },
+            "region": [
+                "九牧地区"
+            ],
+            "origin": "原创；九牧风犬；造型参考-奥拉星-可达犬线",
+            "image": "sprites/506.png",
+            "shiny": [
+                "sprites/506_s.png"
+            ],
+            "description": "听着风的声音，它是属于风的狗狗。",
+            "stats": {
+                "hp": 45,
+                "atk": 35,
+                "def": 50,
+                "spAtk": 55,
+                "spDef": 50,
+                "spd": 75
+            },
+            "rank": "",
+            "evoMethods": [
+                {
+                    "to": "507",
+                    "material": "檐铃",
+                    "environment": "有穿堂风的山脊或竹林",
+                    "ritual": "檐铃系耳，长风彻夜"
+                }
+            ]
+        },
+        {
+            "id": "507",
+            "name": "顺风犬",
+            "types": [
+                "一般",
+                "飞行"
+            ],
+            "stage": "二阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "",
+            "abilityEffect": "",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [
+                "506"
+            ],
+            "evoTo": [
+                "508"
+            ],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "否",
+            "height": 1.05,
+            "weight": 26.0,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "一般",
+                "phylum": "脊索动物",
+                "class": "哺乳",
+                "order": "食肉",
+                "family": "犬",
+                "genus": "风犬",
+                "species": "引风犬"
+            },
+            "region": [
+                "九牧地区"
+            ],
+            "origin": "原创；九牧风犬；造型参考-奥拉星-可达犬线",
+            "image": "sprites/507.png",
+            "shiny": [
+                "sprites/507_s.png"
+            ],
+            "description": "跟着风跑，从不问风要去哪。",
+            "stats": {
+                "hp": 60,
+                "atk": 45,
+                "def": 70,
+                "spAtk": 75,
+                "spDef": 65,
+                "spd": 90
+            },
+            "rank": "",
+            "evoMethods": [
+                {
+                    "to": "508",
+                    "material": "风眼石",
+                    "environment": "山顶常年刮风的风口",
+                    "ritual": "风口长立，引风而转"
+                }
+            ]
+        },
+        {
+            "id": "508",
+            "name": "引风犬",
+            "types": [
+                "一般",
+                "飞行"
+            ],
+            "stage": "三阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "",
+            "abilityEffect": "",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [
+                "507"
+            ],
+            "evoTo": [],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "否",
+            "height": 1.25,
+            "weight": 40.0,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "一般",
+                "phylum": "脊索动物",
+                "class": "哺乳",
+                "order": "食肉",
+                "family": "犬",
+                "genus": "风犬",
+                "species": "引风犬"
+            },
+            "region": [
+                "九牧地区"
+            ],
+            "origin": "原创；九牧风犬；造型参考-奥拉星-可达犬线",
+            "image": "sprites/508.png",
+            "shiny": [
+                "sprites/508_s.png"
+            ],
+            "description": "起风的时候，说不定是它在转耳朵。",
+            "stats": {
+                "hp": 70,
+                "atk": 60,
+                "def": 80,
+                "spAtk": 90,
+                "spDef": 80,
+                "spd": 120
+            },
+            "rank": "",
+            "evoMethods": []
         }
     ]
 }
