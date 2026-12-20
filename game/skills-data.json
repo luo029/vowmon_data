@@ -343,6 +343,58 @@
                     "level": 6
                 }
             ]
+        },
+        {
+            "id": "s025",
+            "name": "腐草化萤",
+            "type": "火",
+            "category": "特殊",
+            "cost": 3,
+            "power": 110,
+            "tags": [
+                "进攻"
+            ],
+            "desc": "把翅脉里攒下的火气一次点着，整个身子扑进火光里。",
+            "effect": "使用后自身损失最大体力的 1/4。",
+            "learners": [
+                "637"
+            ],
+            "stoneLearners": [],
+            "origin": ""
+        },
+        {
+            "id": "s026",
+            "name": "火苗",
+            "type": "火",
+            "category": "特殊",
+            "cost": 1,
+            "power": 40,
+            "tags": [
+                "进攻",
+                "灼伤"
+            ],
+            "desc": "向目标弹出一小团火苗进行攻击。",
+            "effect": "攻击目标造成伤害。\n\n火苗有 10% 的几率使目标陷入灼伤状态。",
+            "learners": [],
+            "stoneLearners": [],
+            "origin": ""
+        },
+        {
+            "id": "s027",
+            "name": "掠影",
+            "type": "一般",
+            "category": "物理",
+            "cost": 1,
+            "power": 40,
+            "tags": [
+                "进攻",
+                "先手"
+            ],
+            "desc": "速度极快，掠出残影，抢在对手前头发动攻击。",
+            "effect": "攻击目标造成伤害。\n\n掠影必定能够先制攻击。",
+            "learners": [],
+            "stoneLearners": [],
+            "origin": ""
         }
     ]
 }
