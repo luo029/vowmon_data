@@ -395,6 +395,47 @@
             "learners": [],
             "stoneLearners": [],
             "origin": ""
+        },
+        {
+            "id": "s028",
+            "name": "乘风",
+            "type": "飞行",
+            "category": "变化",
+            "cost": 1,
+            "power": 0,
+            "tags": [
+                "强化"
+            ],
+            "desc": "乘着浪头卷起的风腾身而起，双翼一振，风儿拢入羽间。",
+            "effect": "自身特攻提高 1 级。",
+            "learners": [
+                "278",
+                "279"
+            ],
+            "stoneLearners": [],
+            "origin": ""
+        },
+        {
+            "id": "s029",
+            "name": "水矢",
+            "type": "水",
+            "category": "特殊",
+            "cost": 1,
+            "power": 40,
+            "tags": [
+                "进攻"
+            ],
+            "desc": "喷出一股水流，像箭一样朝对手射去。",
+            "effect": "攻击目标造成伤害。",
+            "learners": [
+                "007",
+                "008",
+                "009",
+                "278",
+                "279"
+            ],
+            "stoneLearners": [],
+            "origin": ""
         }
     ]
 }
