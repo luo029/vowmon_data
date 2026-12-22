@@ -188,6 +188,23 @@
             "price": "2000",
             "currency": "联盟币",
             "origin": "亚墨地区（精灵工匠制作）"
+        },
+        {
+            "id": "i008",
+            "name": "热情药水",
+            "kind": "物品",
+            "group": "对战道具",
+            "category": "战斗增益",
+            "icon": "",
+            "iconClass": "fa-solid fa-flask",
+            "color": "#e64980",
+            "desc": "精灵喝下后短时间热情高涨，但要小心亢奋过头，容易不听御兽师的命令。",
+            "obtain": [
+                "药师制作"
+            ],
+            "price": "1000",
+            "currency": "联盟币",
+            "origin": "九牧地区（药师调制）"
         }
     ]
 }
