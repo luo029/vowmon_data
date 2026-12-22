@@ -459,6 +459,60 @@
     "node": "",
     "subRank": ""
    }
+  },
+  {
+   "id": "ind009",
+   "nickname": "",
+   "speciesId": "100",
+   "gender": "",
+   "nature": "自大",
+   "personality": "",
+   "traits": [
+    "静音"
+   ],
+   "skills": [],
+   "racialSkills": [],
+   "inheritedSkills": [],
+   "bloodline": "无",
+   "bloodlineSkill": "",
+   "bloodlineAttr": "",
+   "level": 8,
+   "ownerId": "cha010",
+   "items": [],
+   "shiny": false,
+   "groupId": "",
+   "body": null,
+   "spirit": null,
+   "energy": null,
+   "rankFlags": {
+    "quan": false,
+    "wei": true,
+    "li": true
+   },
+   "scopeNote": "",
+   "authority": {
+    "roots": 0,
+    "rootNames": [],
+    "type": "",
+    "node": "",
+    "subRank": ""
+   },
+   "taxonomy": {
+    "domain": "",
+    "kingdom": "",
+    "phylum": "",
+    "class": "",
+    "order": "",
+    "family": "",
+    "genus": "",
+    "species": ""
+   },
+   "contractDate": "",
+   "contractChapter": "",
+   "milestones": [],
+   "experience": "",
+   "customFields": [],
+   "notes": ""
   }
  ],
  "fieldTemplates": [],
