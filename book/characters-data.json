@@ -14,7 +14,9 @@
    "spirit": 10,
    "energy": 10,
    "inventory": [],
-   "vowIds": [],
+   "vowIds": [
+    "ind002"
+   ],
    "links": [
     {
      "id": "cha003",
@@ -78,7 +80,9 @@
    "spirit": 3,
    "energy": 20,
    "inventory": [],
-   "vowIds": [],
+   "vowIds": [
+    "ind005"
+   ],
    "links": [
     {
      "id": "cha002",
@@ -127,7 +131,10 @@
    "spirit": 100,
    "energy": 3333,
    "inventory": [],
-   "vowIds": [],
+   "vowIds": [
+    "ind003",
+    "ind004"
+   ],
    "links": [
     {
      "id": "cha002",
@@ -212,7 +219,9 @@
    "spirit": 7,
    "energy": 70,
    "inventory": [],
-   "vowIds": [],
+   "vowIds": [
+    "ind006"
+   ],
    "links": [
     {
      "id": "cha002",
@@ -248,7 +257,9 @@
    "spirit": 9,
    "energy": 9,
    "inventory": [],
-   "vowIds": [],
+   "vowIds": [
+    "ind008"
+   ],
    "links": [
     {
      "id": "cha002",
@@ -292,7 +303,9 @@
    "spirit": 6,
    "energy": 78,
    "inventory": [],
-   "vowIds": [],
+   "vowIds": [
+    "ind007"
+   ],
    "links": [
     {
      "id": "cha002",
@@ -358,7 +371,9 @@
    "spirit": 6,
    "energy": 6,
    "inventory": [],
-   "vowIds": [],
+   "vowIds": [
+    "ind009"
+   ],
    "links": [],
    "bio": "",
    "background": "临海一中高三生，零班选拔赛失败，在挑战赛挑战李德",
