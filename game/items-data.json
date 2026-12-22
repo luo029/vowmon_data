@@ -175,6 +175,23 @@
             "price": "99",
             "currency": "联盟币",
             "origin": "九牧地区（量产基础款能量饮；具体地点 / 厂商待定）"
+        },
+        {
+            "id": "i007",
+            "name": "避雷针",
+            "kind": "物品",
+            "group": "进化道具",
+            "category": "工匠器物",
+            "icon": "",
+            "iconClass": "fa-solid fa-bolt",
+            "color": "#f08c00",
+            "desc": "精灵工匠打的避雷针，针尖断口发黑，满是雷火烧蚀的麻点。",
+            "obtain": [
+                "精灵工匠制作"
+            ],
+            "price": "2000",
+            "currency": "联盟币",
+            "origin": "亚墨地区（精灵工匠制作）"
         }
     ]
 }
