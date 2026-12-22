@@ -1803,6 +1803,119 @@
             },
             "rank": "",
             "evoMethods": []
+        },
+        {
+            "id": "100",
+            "name": "雷丸",
+            "types": [
+                "电",
+                "火"
+            ],
+            "stage": "一阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "静音",
+            "abilityEffect": "自身入场时，将场地变为「静音」，持续 5 回合；静音期间，场上所有精灵无法发声。",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "滚雷",
+            "hiddenAbilityEffect": "自身速度比对手慢时，电属性的招式威力提高 50%。",
+            "evoFrom": [],
+            "evoTo": [
+                "101"
+            ],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "否",
+            "height": 0.35,
+            "weight": 5.5,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "电",
+                "phylum": "脊索动物",
+                "class": "哺乳",
+                "order": "有甲",
+                "family": "犰狳",
+                "genus": "绻甲",
+                "species": "雷甲"
+            },
+            "region": [
+                "亚墨"
+            ],
+            "origin": "原创；球状闪电 + 三带犰狳（唯一能卷成完整球的犰狳）；数值对标宝可梦霹雳电球 / 顽皮雷弹",
+            "image": "",
+            "shiny": [],
+            "description": "受惊时会缩成一个球，放出的强烈电流甚至会迸出火花。",
+            "stats": {
+                "hp": 60,
+                "atk": 30,
+                "def": 60,
+                "spAtk": 75,
+                "spDef": 60,
+                "spd": 45
+            },
+            "rank": "",
+            "evoMethods": [
+                {
+                    "to": "101",
+                    "material": "避雷针",
+                    "environment": "雷雨夜的旷野",
+                    "ritual": "被雷直接劈中一次"
+                }
+            ]
+        },
+        {
+            "id": "101",
+            "name": "雷甲",
+            "types": [
+                "电",
+                "火"
+            ],
+            "stage": "二阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "静音",
+            "abilityEffect": "自身入场时，将场地变为「静音」，持续 5 回合；静音期间，场上所有精灵无法发声。",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "滚雷",
+            "hiddenAbilityEffect": "自身速度比对手慢时，电属性的招式威力提高 50%。",
+            "evoFrom": [
+                "100"
+            ],
+            "evoTo": [],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "否",
+            "height": 1.15,
+            "weight": 62.0,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "电",
+                "phylum": "脊索动物",
+                "class": "哺乳",
+                "order": "有甲",
+                "family": "犰狳",
+                "genus": "绻甲",
+                "species": "雷甲"
+            },
+            "region": [
+                "亚墨"
+            ],
+            "origin": "原创；球状闪电 + 三带犰狳（唯一能卷成完整球的犰狳）；数值对标宝可梦霹雳电球 / 顽皮雷弹",
+            "image": "",
+            "shiny": [],
+            "description": "雷甲的甲缝每年宽一圈。到了某个雷雨夜，它会在原地烧成一团火，只剩一颗空壳。",
+            "stats": {
+                "hp": 95,
+                "atk": 50,
+                "def": 90,
+                "spAtk": 115,
+                "spDef": 85,
+                "spd": 55
+            },
+            "rank": "",
+            "evoMethods": []
         }
     ]
 }

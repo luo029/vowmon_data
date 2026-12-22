@@ -375,7 +375,10 @@
             ],
             "desc": "向目标弹出一小团火苗进行攻击。",
             "effect": "攻击目标造成伤害。\n\n火苗有 10% 的几率使目标陷入灼伤状态。",
-            "learners": [],
+            "learners": [
+                "100",
+                "101"
+            ],
             "stoneLearners": [],
             "origin": ""
         },
@@ -436,6 +439,44 @@
             ],
             "stoneLearners": [],
             "origin": ""
+        },
+        {
+            "id": "s030",
+            "name": "电火花",
+            "type": "电",
+            "category": "特殊",
+            "cost": 1,
+            "power": 40,
+            "tags": [
+                "进攻",
+                "麻痹"
+            ],
+            "desc": "迸出一簇细碎电火花，攻击对手。",
+            "effect": "攻击目标造成伤害。\n\n电火花有 10% 的几率使目标陷入麻痹状态。",
+            "learners": [
+                "100",
+                "101"
+            ],
+            "stoneLearners": [],
+            "origin": "宝可梦-电击（Thunder Shock）"
+        },
+        {
+            "id": "s031",
+            "name": "合甲",
+            "type": "一般",
+            "category": "变化",
+            "cost": 1,
+            "power": 0,
+            "tags": [
+                "强化"
+            ],
+            "desc": "头和四肢往壳里一缩，变成一颗密不透风的球。",
+            "effect": "自身防御提高 1 级。\n\n自身速度降低 1 级。",
+            "learners": [
+                "101"
+            ],
+            "stoneLearners": [],
+            "origin": "原创"
         }
     ]
 }
