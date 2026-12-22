@@ -470,7 +470,18 @@
    "traits": [
     "静音"
    ],
-   "skills": [],
+   "skills": [
+    {
+     "name": "电火花",
+     "level": "入门",
+     "core": false
+    },
+    {
+     "name": "合甲",
+     "level": "入门",
+     "core": false
+    }
+   ],
    "racialSkills": [],
    "inheritedSkills": [],
    "bloodline": "无",
