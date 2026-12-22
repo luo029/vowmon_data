@@ -85,7 +85,14 @@
     "environment": "能量充沛",
     "ritual": "用歌声平定一场战役，童子终成君，其鸣彻四方。"
    },
-   "groupId": ""
+   "groupId": "",
+   "authority": {
+    "roots": 0,
+    "rootNames": [],
+    "type": "",
+    "node": "",
+    "subRank": ""
+   }
   },
   {
    "id": "ind003",
@@ -143,7 +150,14 @@
     "ritual": "控制水流撞碎一座冰山"
    },
    "notes": "",
-   "groupId": ""
+   "groupId": "",
+   "authority": {
+    "roots": 0,
+    "rootNames": [],
+    "type": "",
+    "node": "",
+    "subRank": ""
+   }
   },
   {
    "id": "ind004",
@@ -201,7 +215,14 @@
     "ritual": "于寒冬之夜，维持一座火炉不灭"
    },
    "notes": "",
-   "groupId": ""
+   "groupId": "",
+   "authority": {
+    "roots": 0,
+    "rootNames": [],
+    "type": "",
+    "node": "",
+    "subRank": ""
+   }
   },
   {
    "id": "ind005",
@@ -257,7 +278,14 @@
     "ritual": "翱翔万里，途径暗流、风暴"
    },
    "notes": "",
-   "groupId": ""
+   "groupId": "",
+   "authority": {
+    "roots": 0,
+    "rootNames": [],
+    "type": "",
+    "node": "",
+    "subRank": ""
+   }
   },
   {
    "id": "ind006",
@@ -304,7 +332,14 @@
    "experience": "",
    "customFields": [],
    "notes": "",
-   "groupId": ""
+   "groupId": "",
+   "authority": {
+    "roots": 0,
+    "rootNames": [],
+    "type": "",
+    "node": "",
+    "subRank": ""
+   }
   },
   {
    "id": "ind007",
@@ -351,7 +386,14 @@
    "experience": "",
    "customFields": [],
    "notes": "",
-   "groupId": ""
+   "groupId": "",
+   "authority": {
+    "roots": 0,
+    "rootNames": [],
+    "type": "",
+    "node": "",
+    "subRank": ""
+   }
   },
   {
    "id": "ind008",
@@ -409,7 +451,14 @@
     "ritual": "战胜十只精灵"
    },
    "notes": "",
-   "groupId": ""
+   "groupId": "",
+   "authority": {
+    "roots": 0,
+    "rootNames": [],
+    "type": "",
+    "node": "",
+    "subRank": ""
+   }
   }
  ],
  "fieldTemplates": [],
