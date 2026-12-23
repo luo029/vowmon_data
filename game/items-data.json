@@ -205,6 +205,23 @@
             "price": "1000",
             "currency": "联盟币",
             "origin": "九牧地区（药师调制）"
+        },
+        {
+            "id": "i009",
+            "name": "体力恢复药水",
+            "kind": "物品",
+            "group": "御兽补给",
+            "category": "能量补给",
+            "icon": "",
+            "iconClass": "fa-solid fa-flask",
+            "color": "#51cf66",
+            "desc": "药师调制的体力恢复药水，精灵喝下后能快速恢复体力。",
+            "obtain": [
+                "药师制作"
+            ],
+            "price": "300",
+            "currency": "联盟币",
+            "origin": "九牧地区（药师调制）"
         }
     ]
 }
