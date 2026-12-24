@@ -124,7 +124,7 @@
    "faction": "",
    "birthplace": "",
    "position": "",
-   "leagueNo": "13209",
+   "leagueNo": "83209",
    "intlNo": "",
    "money": 2421235,
    "body": 99,
@@ -155,15 +155,7 @@
    "strength": "",
    "avatar": "",
    "avatarFace": "",
-   "leagueNoHistory": [
-    {
-     "date": "2026-12-17",
-     "rank": "",
-     "segment": null,
-     "no": "13209",
-     "reason": ""
-    }
-   ],
+   "leagueNoHistory": [],
    "milestones": [],
    "groupId": "重要角色",
    "customFields": [],
@@ -250,7 +242,7 @@
    "faction": "",
    "birthplace": "九牧",
    "position": "",
-   "leagueNo": "52333",
+   "leagueNo": "52235243",
    "intlNo": "",
    "money": 163432,
    "body": 9,
@@ -275,15 +267,7 @@
    "strength": "",
    "avatar": "",
    "avatarFace": "",
-   "leagueNoHistory": [
-    {
-     "date": "2333-03-04",
-     "rank": "",
-     "segment": null,
-     "no": "52333",
-     "reason": ""
-    }
-   ],
+   "leagueNoHistory": [],
    "milestones": [],
    "groupId": "重要角色",
    "customFields": [],
