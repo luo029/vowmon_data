@@ -1963,7 +1963,7 @@
             "shiny": [
                 "sprites/187_s.png"
             ],
-            "description": "球心裹着一粒烧红的炭，风一吹就开始滚动，留下一串焦痕。",
+            "description": "风一吹就开始滚动，留下一串焦痕。",
             "stats": {
                 "hp": 40,
                 "atk": 42,
