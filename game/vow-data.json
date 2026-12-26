@@ -2088,6 +2088,172 @@
             },
             "rank": "",
             "evoMethods": []
+        },
+        {
+            "id": "403",
+            "name": "青壳仔",
+            "types": [
+                "虫"
+            ],
+            "stage": "一阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "",
+            "abilityEffect": "",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [],
+            "evoTo": [
+                "404"
+            ],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "否",
+            "height": 0.22,
+            "weight": 1.0,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "虫",
+                "phylum": "节肢动物",
+                "class": "昆虫",
+                "order": "直翅",
+                "family": "蟋蟀",
+                "genus": "斗蟋",
+                "species": "白露王"
+            },
+            "region": [
+                "九牧"
+            ],
+            "origin": "原创；九牧斗蟋民俗；现实-迷卡斗蟋",
+            "image": "sprites/403.png",
+            "shiny": [
+                "sprites/403_s.png"
+            ],
+            "description": "头比身子还大，被碰到就会低头，用力顶回去。",
+            "stats": {
+                "hp": 55,
+                "atk": 55,
+                "def": 45,
+                "spAtk": 30,
+                "spDef": 45,
+                "spd": 70
+            },
+            "rank": "",
+            "evoMethods": []
+        },
+        {
+            "id": "404",
+            "name": "赤牙将",
+            "types": [
+                "虫",
+                "格斗"
+            ],
+            "stage": "二阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "",
+            "abilityEffect": "",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [
+                "403"
+            ],
+            "evoTo": [
+                "405"
+            ],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "否",
+            "height": 0.6,
+            "weight": 11.0,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "虫",
+                "phylum": "节肢动物",
+                "class": "昆虫",
+                "order": "直翅",
+                "family": "蟋蟀",
+                "genus": "斗蟋",
+                "species": "白露王"
+            },
+            "region": [
+                "九牧"
+            ],
+            "origin": "原创；九牧斗蟋民俗；现实-迷卡斗蟋",
+            "image": "sprites/404.png",
+            "shiny": [
+                "sprites/404_s.png"
+            ],
+            "description": "牙变成朱红色，遇到对手会竖起翅膀示威。",
+            "stats": {
+                "hp": 65,
+                "atk": 90,
+                "def": 65,
+                "spAtk": 30,
+                "spDef": 60,
+                "spd": 90
+            },
+            "rank": "",
+            "evoMethods": []
+        },
+        {
+            "id": "405",
+            "name": "白露王",
+            "types": [
+                "虫",
+                "格斗"
+            ],
+            "stage": "三阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "",
+            "abilityEffect": "",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [
+                "404"
+            ],
+            "evoTo": [],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "否",
+            "height": 1.1,
+            "weight": 32.0,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "虫",
+                "phylum": "节肢动物",
+                "class": "昆虫",
+                "order": "直翅",
+                "family": "蟋蟀",
+                "genus": "斗蟋",
+                "species": "白露王"
+            },
+            "region": [
+                "九牧"
+            ],
+            "origin": "原创；九牧斗蟋民俗；现实-迷卡斗蟋",
+            "image": "sprites/405.png",
+            "shiny": [
+                "sprites/405_s.png"
+            ],
+            "description": "据说一整个秋天都能斗赢的蟋蟀，最后才会变成白露王。",
+            "stats": {
+                "hp": 80,
+                "atk": 125,
+                "def": 85,
+                "spAtk": 30,
+                "spDef": 75,
+                "spd": 105
+            },
+            "rank": "",
+            "evoMethods": []
         }
     ]
 }
