@@ -19,9 +19,7 @@
                 "067"
             ],
             "evoTo": [],
-            "realmTags": [
-                "late"
-            ],
+            "realmTags": [],
             "eggGroup": "",
             "rideable": "",
             "height": 1.9,
@@ -105,9 +103,7 @@
                 "species": "武豪"
             },
             "evoMethods": [],
-            "realmTags": [
-                "late"
-            ]
+            "realmTags": []
         },
         {
             "id": "066",
@@ -158,9 +154,7 @@
                 "species": "武豪"
             },
             "evoMethods": [],
-            "realmTags": [
-                "late"
-            ]
+            "realmTags": []
         },
         {
             "id": "279",
@@ -974,12 +968,10 @@
                 "499"
             ],
             "evoTo": [],
-            "realmTags": [
-                "legendary"
-            ],
+            "realmTags": [],
             "eggGroup": "",
             "rideable": "",
-            "height": 2.0,
+            "height": 2,
             "weight": 320,
             "taxonomy": {
                 "domain": "元",
@@ -1088,7 +1080,7 @@
             "realmTags": [],
             "eggGroup": "",
             "rideable": "",
-            "height": 1.0,
+            "height": 1,
             "weight": 58,
             "taxonomy": {
                 "domain": "元",
@@ -1352,7 +1344,7 @@
             "realmTags": [],
             "eggGroup": "",
             "rideable": "是",
-            "height": 1.0,
+            "height": 1,
             "weight": 130,
             "taxonomy": {
                 "domain": "元",
@@ -1473,9 +1465,7 @@
                 "751"
             ],
             "evoTo": [],
-            "realmTags": [
-                "mythical"
-            ],
+            "realmTags": [],
             "eggGroup": "",
             "rideable": "是",
             "height": 2.5,
@@ -1594,7 +1584,7 @@
             "eggGroup": "",
             "rideable": "",
             "height": 1.4,
-            "weight": 21.0,
+            "weight": 21,
             "taxonomy": {
                 "domain": "元",
                 "kingdom": "虫",
@@ -1647,7 +1637,7 @@
             "eggGroup": "",
             "rideable": "否",
             "height": 0.5,
-            "weight": 8.0,
+            "weight": 8,
             "taxonomy": {
                 "domain": "元",
                 "kingdom": "一般",
@@ -1711,7 +1701,7 @@
             "eggGroup": "",
             "rideable": "否",
             "height": 1.05,
-            "weight": 26.0,
+            "weight": 26,
             "taxonomy": {
                 "domain": "元",
                 "kingdom": "一般",
@@ -1773,7 +1763,7 @@
             "eggGroup": "",
             "rideable": "否",
             "height": 1.25,
-            "weight": 40.0,
+            "weight": 40,
             "taxonomy": {
                 "domain": "元",
                 "kingdom": "一般",
@@ -1890,7 +1880,7 @@
             "eggGroup": "",
             "rideable": "否",
             "height": 1.15,
-            "weight": 62.0,
+            "weight": 62,
             "taxonomy": {
                 "domain": "元",
                 "kingdom": "电",
@@ -2068,7 +2058,7 @@
             "eggGroup": "",
             "rideable": "否",
             "height": 2.4,
-            "weight": 30.0,
+            "weight": 30,
             "taxonomy": {
                 "domain": "元",
                 "kingdom": "火",
