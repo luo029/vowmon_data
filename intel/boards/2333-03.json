@@ -354,6 +354,76 @@
   "2333-03-06": {
    "gossip": {
     "top": {
+     "text": "族尊·亮鬃马约战族尊·火龙卷，当前激情对战中！",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    }
+   },
+   "contest": {
+    "top": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    }
+   },
+   "resource": {
+    "top": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    }
+   },
+   "manual": {
+    "top": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    }
+   }
+  },
+  "2333-03-07": {
+   "gossip": {
+    "top": {
      "text": "",
      "used": "open",
      "note": ""
