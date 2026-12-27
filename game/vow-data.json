@@ -2141,7 +2141,14 @@
                 "spd": 70
             },
             "rank": "",
-            "evoMethods": []
+            "evoMethods": [
+                {
+                    "to": "404",
+                    "material": "芡草",
+                    "environment": "一只旧瓦盆",
+                    "ritual": "白露前后，用芡草把它撩到开牙"
+                }
+            ]
         },
         {
             "id": "404",
@@ -2198,7 +2205,14 @@
                 "spd": 90
             },
             "rank": "",
-            "evoMethods": []
+            "evoMethods": [
+                {
+                    "to": "405",
+                    "material": "盆底泥",
+                    "environment": "历经百战的斗盆",
+                    "ritual": "连斗九十九场不败"
+                }
+            ]
         },
         {
             "id": "405",

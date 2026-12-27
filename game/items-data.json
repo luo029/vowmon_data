@@ -256,6 +256,41 @@
             "price": "5000",
             "currency": "联盟币",
             "origin": "亚墨地区（大平原野火后烧焦的树根）"
+        },
+        {
+            "id": "i012",
+            "name": "芡草",
+            "kind": "物品",
+            "group": "进化道具",
+            "category": "草木作物",
+            "icon": "",
+            "iconClass": "fa-solid fa-seedling",
+            "color": "#40c057",
+            "desc": "九牧田埂边采的一根细草茎，顶端带几根软毛，斗虫人拿它一撩，虫就开牙。",
+            "obtain": [
+                "九牧·田埂草丛采集",
+                "九牧·各地集市摊位购得"
+            ],
+            "price": "1000",
+            "currency": "联盟币",
+            "origin": "九牧地区（田埂草丛）"
+        },
+        {
+            "id": "i013",
+            "name": "盆底泥",
+            "kind": "物品",
+            "group": "进化道具",
+            "category": "自然矿物",
+            "icon": "",
+            "iconClass": "fa-solid fa-cubes",
+            "color": "#495057",
+            "desc": "九牧老斗盆底结下的一层黑泥，混着历年的虫蜕和草屑，刮下来是一块一块的。",
+            "obtain": [
+                "九牧·老斗盆底刮取"
+            ],
+            "price": "5000",
+            "currency": "联盟币",
+            "origin": "九牧地区（老斗盆底结成的黑泥）"
         }
     ]
 }
