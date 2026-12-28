@@ -291,6 +291,23 @@
             "price": "5000",
             "currency": "联盟币",
             "origin": "九牧地区（老斗盆底结成的黑泥）"
+        },
+        {
+            "id": "i014",
+            "name": "便携式精灵强度分析仪",
+            "kind": "物品",
+            "group": "其他道具",
+            "category": "工匠器物",
+            "icon": "items/i014.png",
+            "iconClass": "fa-solid fa-microchip",
+            "color": "#4dabf7",
+            "desc": "黑色手持的精灵强度分析仪，顶上竖着两根银色细天线，屏幕外圈围着一圈蓝灯，能分析出精灵的强度。",
+            "obtain": [
+                "九牧·各地商铺购得"
+            ],
+            "price": "10000",
+            "currency": "联盟币",
+            "origin": "九牧地区（制式量测仪器；具体厂商待定）"
         }
     ]
 }
