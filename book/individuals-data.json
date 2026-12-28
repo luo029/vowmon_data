@@ -289,7 +289,7 @@
   },
   {
    "id": "ind006",
-   "nickname": "",
+   "nickname": "小薛",
    "speciesId": "004",
    "gender": "雄",
    "nature": "",
@@ -329,7 +329,7 @@
    "contractDate": "",
    "contractChapter": "",
    "milestones": [],
-   "experience": "",
+   "experience": "一年多猫龄。\n名字来自【薛定谔的猫】",
    "customFields": [],
    "notes": "",
    "groupId": "",
@@ -343,7 +343,7 @@
   },
   {
    "id": "ind007",
-   "nickname": "",
+   "nickname": "鹿子",
    "speciesId": "001",
    "gender": "雄",
    "nature": "",
@@ -402,9 +402,7 @@
    "gender": "雌",
    "nature": "固执",
    "personality": "憨憨的，喜欢蹲着一动不动",
-   "traits": [
-    "焦土"
-   ],
+   "traits": [],
    "skills": [],
    "racialSkills": [],
    "inheritedSkills": [],
@@ -446,9 +444,9 @@
      "environment",
      "ritual"
     ],
-    "material": "火山灰",
+    "material": "火山石",
     "environment": "火山",
-    "ritual": "战胜十只精灵"
+    "ritual": "获取十场胜利"
    },
    "notes": "",
    "groupId": "",
