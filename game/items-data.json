@@ -331,6 +331,23 @@
             "price": "1500",
             "currency": "联盟币",
             "origin": "待定（火山岩地带；具体地点待地图姬定稿）"
+        },
+        {
+            "id": "i016",
+            "name": "基础能量叶",
+            "kind": "物品",
+            "group": "御兽补给",
+            "category": "能量补给",
+            "icon": "items/i016.png",
+            "iconClass": "fa-solid fa-leaf",
+            "color": "#51cf66",
+            "desc": "属于虫系精灵基础饮食，是富含能量的树叶。",
+            "obtain": [
+                "商店购买"
+            ],
+            "price": "30",
+            "currency": "联盟币",
+            "origin": "待定（培育手册推荐的蚰蚰食品；具体产地 / 厂商待定）"
         }
     ]
 }
