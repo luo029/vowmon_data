@@ -167,7 +167,7 @@
             "kind": "物品",
             "group": "御兽补给",
             "category": "能量补给",
-            "icon": "",
+            "icon": "items/i006.png",
             "iconClass": "fa-solid fa-droplet",
             "color": "#4dabf7",
             "desc": "九牧量产的入门能量饮，一小时内恢复10点能量；便宜管用，御兽师随身常备。",
