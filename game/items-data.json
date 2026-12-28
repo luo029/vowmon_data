@@ -314,6 +314,23 @@
             "price": "10000",
             "currency": "联盟币",
             "origin": "九牧地区（制式量测仪器；具体厂商待定）"
+        },
+        {
+            "id": "i015",
+            "name": "火山石",
+            "kind": "物品",
+            "group": "进化道具",
+            "category": "自然矿物",
+            "icon": "items/i015.png",
+            "iconClass": "fa-solid fa-fire",
+            "color": "#d9480f",
+            "desc": "火山口边捡来的暗红色石头，表面坑坑洼洼，摸上去还带着余温。",
+            "obtain": [
+                "火山岩地带捡拾"
+            ],
+            "price": "1500",
+            "currency": "联盟币",
+            "origin": "待定（火山岩地带；具体地点待地图姬定稿）"
         }
     ]
 }
