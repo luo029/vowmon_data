@@ -41,6 +41,11 @@
             "color": "#f0b429"
         },
         {
+            "name": "科技产品",
+            "icon": "fa-solid fa-microchip",
+            "color": "#4dabf7"
+        },
+        {
             "name": "其他道具",
             "icon": "fa-solid fa-box",
             "color": "#8d99ae"
@@ -56,7 +61,8 @@
         "契约道具",
         "战斗增益",
         "通用货币",
-        "特殊货币"
+        "特殊货币",
+        "科技仪器"
     ],
     "currencies": [
         "联盟币"
@@ -296,12 +302,12 @@
             "id": "i014",
             "name": "便携式精灵强度分析仪",
             "kind": "物品",
-            "group": "其他道具",
-            "category": "工匠器物",
+            "group": "科技产品",
+            "category": "科技仪器",
             "icon": "items/i014.png",
             "iconClass": "fa-solid fa-microchip",
             "color": "#4dabf7",
-            "desc": "黑色手持的精灵强度分析仪，顶上竖着两根银色细天线，屏幕外圈围着一圈蓝灯，能分析出精灵的强度。",
+            "desc": "手持的精灵强度分析仪，通过顶上两根细天线射出的探测射线，能分析出精灵的强度。",
             "obtain": [
                 "九牧·各地商铺购得"
             ],
