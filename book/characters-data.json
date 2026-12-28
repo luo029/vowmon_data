@@ -42,6 +42,11 @@
      "id": "cha006",
      "rel": "同学",
      "note": ""
+    },
+    {
+     "id": "cha011",
+     "rel": "好友",
+     "note": ""
     }
    ],
    "bio": "",
@@ -372,6 +377,83 @@
    "groupId": "临海一中",
    "customFields": [],
    "notes": ""
+  },
+  {
+   "id": "cha011",
+   "name": "田十一",
+   "title": "",
+   "faction": "学术协会",
+   "birthplace": "九牧",
+   "position": "临海市研究所博士",
+   "leagueNo": "",
+   "intlNo": "",
+   "money": 0,
+   "body": 9,
+   "spirit": 9,
+   "energy": 100,
+   "inventory": [],
+   "vowIds": [],
+   "links": [
+    {
+     "id": "cha002",
+     "rel": "好友",
+     "note": ""
+    },
+    {
+     "id": "cha012",
+     "rel": "师父",
+     "note": ""
+    }
+   ],
+   "bio": "小田卷博士（九牧的样子）",
+   "background": "临海市研究所博士\n师从【大博士】陆山野",
+   "personality": "温和，类似小田卷博士",
+   "relations": "",
+   "appearance": "络腮胡，卷发\n大肚腩\n短袖、短裤、拖鞋，外穿白大褂",
+   "strength": "",
+   "avatar": "",
+   "avatarFace": "",
+   "leagueNoHistory": [],
+   "milestones": [],
+   "groupId": "学者",
+   "customFields": [],
+   "notes": ""
+  },
+  {
+   "id": "cha012",
+   "name": "陆江野",
+   "title": "大博士",
+   "faction": "学术协会",
+   "birthplace": "九牧",
+   "position": "",
+   "leagueNo": "",
+   "intlNo": "",
+   "money": 0,
+   "body": 190,
+   "spirit": 190,
+   "energy": 3000,
+   "inventory": [],
+   "vowIds": [],
+   "links": [
+    {
+     "id": "cha011",
+     "rel": "徒弟",
+     "note": ""
+    }
+   ],
+   "bio": "",
+   "background": "",
+   "personality": "",
+   "relations": "",
+   "appearance": "",
+   "strength": "",
+   "avatar": "",
+   "avatarFace": "",
+   "leagueNoHistory": [],
+   "milestones": [],
+   "groupId": "学者",
+   "customFields": [],
+   "notes": ""
   }
  ],
  "factions": [
@@ -386,6 +468,10 @@
   {
    "name": "裴氏农场",
    "color": "#718096"
+  },
+  {
+   "name": "学术协会",
+   "color": "#38b2ac"
   }
  ],
  "groups": [
@@ -400,6 +486,10 @@
   {
    "name": "枢座级别",
    "color": "#3182ce"
+  },
+  {
+   "name": "学者",
+   "color": "#5a67d8"
   }
  ],
  "fieldTemplates": [],
@@ -410,11 +500,6 @@
    "isDefault": true
   },
   {
-   "name": "徒弟",
-   "rev": "师父",
-   "isDefault": true
-  },
-  {
    "name": "父亲",
    "rev": "子女",
    "isDefault": true
@@ -422,11 +507,6 @@
   {
    "name": "母亲",
    "rev": "子女",
-   "isDefault": true
-  },
-  {
-   "name": "子女",
-   "rev": "父母",
    "isDefault": true
   },
   {
@@ -475,8 +555,8 @@
    "isDefault": true
   },
   {
-   "name": "契约搭档",
-   "rev": "契约搭档",
+   "name": "好友",
+   "rev": "好友",
    "isDefault": true
   }
  ]
