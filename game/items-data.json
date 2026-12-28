@@ -74,7 +74,7 @@
             "kind": "物品",
             "group": "精灵培养",
             "category": "草木作物",
-            "icon": "",
+            "icon": "items/i001.png",
             "iconClass": "fa-solid fa-leaf",
             "color": "#e03131",
             "desc": "老槐树经霜的红叶，带着清甜的香气，精灵吃下一片，心神渐宁，习练招式时将格外通透。",
