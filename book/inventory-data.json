@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T17:30:34.184Z",
+  "updatedAt": "2026-12-29T17:30:52.683Z",
   "items": [
     {
       "id": "inv01",
-      "name": "槐安叶",
-      "itemId": "i001",
+      "name": "基础能量叶",
+      "itemId": "i016",
       "rateQty": 5,
       "rateDays": 1,
       "startDate": "2333-03-05",
