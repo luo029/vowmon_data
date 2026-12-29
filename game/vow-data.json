@@ -1364,6 +1364,14 @@
             "shiny": [
                 "sprites/750_s.png"
             ],
+            "forms": [
+                {
+                    "id": "f1",
+                    "name": "焰鬃形态",
+                    "image": "sprites/750_f1.png",
+                    "shiny": []
+                }
+            ],
             "description": "整夜守在车边，天一亮就困得走不动路。",
             "stats": {
                 "hp": 55,
@@ -1427,6 +1435,14 @@
             "shiny": [
                 "sprites/751_s.png"
             ],
+            "forms": [
+                {
+                    "id": "f1",
+                    "name": "焰鬃形态",
+                    "image": "sprites/751_f1.png",
+                    "shiny": []
+                }
+            ],
             "description": "当启明星出现，它就做好了奔跑的姿态。",
             "stats": {
                 "hp": 80,
@@ -1487,6 +1503,14 @@
             "image": "sprites/752.png",
             "shiny": [
                 "sprites/752_s.png"
+            ],
+            "forms": [
+                {
+                    "id": "f1",
+                    "name": "焰鬃形态",
+                    "image": "sprites/752_f1.png",
+                    "shiny": []
+                }
             ],
             "description": "据说白昼是亮鬃马拉出来的，鬃毛里落下的光铺到地上，天就亮了。",
             "stats": {
