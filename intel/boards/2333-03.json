@@ -424,6 +424,76 @@
   "2333-03-07": {
    "gossip": {
     "top": {
+     "text": "族尊·亮鬃马打败族尊·火龙卷，夺取对方部分权柄！\n亮鬃马种群精灵，火系亲和度大幅度提高！\n火龙卷种群精灵，火系亲和度大幅度下降！",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    }
+   },
+   "contest": {
+    "top": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    }
+   },
+   "resource": {
+    "top": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    }
+   },
+   "manual": {
+    "top": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "blast": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    },
+    "hot": {
+     "text": "",
+     "used": "open",
+     "note": ""
+    }
+   }
+  },
+  "2333-03-08": {
+   "gossip": {
+    "top": {
      "text": "",
      "used": "open",
      "note": ""
