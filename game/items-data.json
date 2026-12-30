@@ -348,6 +348,24 @@
             "price": "30",
             "currency": "联盟币",
             "origin": "待定（培育手册推荐的蚰蚰食品；具体产地 / 厂商待定）"
+        },
+        {
+            "id": "i017",
+            "name": "便携式精灵强度分析仪·李德定制款",
+            "kind": "物品",
+            "group": "科技产品",
+            "category": "科技仪器",
+            "icon": "items/i017.png",
+            "iconClass": "fa-solid fa-microchip",
+            "color": "#4dabf7",
+            "desc": "手持的精灵强度分析仪，通过顶上两根细天线射出的探测射线，能分析出精灵的强度。",
+            "obtain": [
+                "九牧·各地商铺购得"
+            ],
+            "price": "10000",
+            "currency": "联盟币",
+            "origin": "九牧地区（制式量测仪器；具体厂商待定）",
+            "baseItemId": "i014"
         }
     ]
 }
