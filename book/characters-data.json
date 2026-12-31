@@ -13,7 +13,14 @@
    "body": 2,
    "spirit": 10,
    "energy": 10,
-   "inventory": [],
+   "inventory": [
+    {
+     "itemId": "i017",
+     "name": "便携式精灵强度分析仪·李德定制款",
+     "qty": 1,
+     "note": ""
+    }
+   ],
    "vowIds": [
     "ind002"
    ],
