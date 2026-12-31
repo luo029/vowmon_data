@@ -2292,6 +2292,170 @@
             },
             "rank": "",
             "evoMethods": []
+        },
+        {
+            "id": "813",
+            "name": "蜡蜂",
+            "types": [
+                "火"
+            ],
+            "stage": "一阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "",
+            "abilityEffect": "",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [],
+            "evoTo": [
+                "814"
+            ],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "否",
+            "height": 0.25,
+            "weight": 1.8,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "火",
+                "phylum": "节肢动物",
+                "class": "昆虫",
+                "order": "膜翅",
+                "family": "蜜蜂",
+                "genus": "漆蜂",
+                "species": "火漆蜂"
+            },
+            "region": [
+                "鸢尾"
+            ],
+            "origin": "原创；现实-蜜蜂（膜翅目蜜蜂科）；文化-鸢尾帝国金蜂徽记与火漆封蜡；属性／六维结构参考宝可梦-炎兔儿线（只取纯火、速攻与 310／420／530，不取外形与招式）",
+            "image": "sprites/813.png",
+            "shiny": [
+                "sprites/813_s.png"
+            ],
+            "description": "旧时鸢尾人封信，爱请蜡蜂用尾尖那滴红蜡点一下信封口，再拿颈间白绒按平。",
+            "stats": {
+                "hp": 38,
+                "atk": 62,
+                "def": 36,
+                "spAtk": 54,
+                "spDef": 36,
+                "spd": 84
+            },
+            "rank": "",
+            "evoMethods": []
+        },
+        {
+            "id": "814",
+            "name": "朱印蜂",
+            "types": [
+                "火"
+            ],
+            "stage": "二阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "",
+            "abilityEffect": "",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [
+                "813"
+            ],
+            "evoTo": [
+                "815"
+            ],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "否",
+            "height": 0.7,
+            "weight": 9.5,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "火",
+                "phylum": "节肢动物",
+                "class": "昆虫",
+                "order": "膜翅",
+                "family": "蜜蜂",
+                "genus": "漆蜂",
+                "species": "火漆蜂"
+            },
+            "region": [
+                "鸢尾"
+            ],
+            "origin": "原创；现实-蜜蜂（膜翅目蜜蜂科）；文化-鸢尾帝国金蜂徽记与火漆封蜡；属性／六维结构参考宝可梦-炎兔儿线（只取纯火、速攻与 310／420／530，不取外形与招式）",
+            "image": "sprites/814.png",
+            "shiny": [
+                "sprites/814_s.png"
+            ],
+            "description": "朱印蜂一见信封就落上去，腹上的朱黄环纹一层压一层，像盖下了一枚歪歪扭扭的朱印。",
+            "stats": {
+                "hp": 58,
+                "atk": 92,
+                "def": 50,
+                "spAtk": 72,
+                "spDef": 50,
+                "spd": 98
+            },
+            "rank": "",
+            "evoMethods": []
+        },
+        {
+            "id": "815",
+            "name": "火漆蜂",
+            "types": [
+                "火"
+            ],
+            "stage": "三阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "",
+            "abilityEffect": "",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [
+                "814"
+            ],
+            "evoTo": [],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "否",
+            "height": 1.2,
+            "weight": 24.0,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "火",
+                "phylum": "节肢动物",
+                "class": "昆虫",
+                "order": "膜翅",
+                "family": "蜜蜂",
+                "genus": "漆蜂",
+                "species": "火漆蜂"
+            },
+            "region": [
+                "鸢尾"
+            ],
+            "origin": "原创；现实-蜜蜂（膜翅目蜜蜂科）；文化-鸢尾帝国金蜂徽记与火漆封蜡；属性／六维结构参考宝可梦-炎兔儿线（只取纯火、速攻与 310／420／530，不取外形与招式）",
+            "image": "sprites/815.png",
+            "shiny": [
+                "sprites/815_s.png"
+            ],
+            "description": "据说旧时鸢尾的帝国徽记是一枚金蜂，火漆蜂额心那朵金花便由此而来。",
+            "stats": {
+                "hp": 78,
+                "atk": 122,
+                "def": 66,
+                "spAtk": 92,
+                "spDef": 66,
+                "spd": 106
+            },
+            "rank": "",
+            "evoMethods": []
         }
     ]
 }
