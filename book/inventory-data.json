@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T17:30:52.683Z",
+  "updatedAt": "2027-01-01T00:49:24.101Z",
   "items": [
     {
       "id": "inv01",
@@ -8,7 +8,7 @@
       "itemId": "i016",
       "rateQty": 5,
       "rateDays": 1,
-      "startDate": "2333-03-05",
+      "startDate": "2333-03-04",
       "note": "圆笙童子口粮",
       "ownerId": "cha002",
       "remindEnabled": true,
@@ -17,7 +17,7 @@
         {
           "id": "b01",
           "qty": 30,
-          "acquiredDate": "2333-03-05",
+          "acquiredDate": "2333-03-04",
           "expiryDate": "",
           "note": ""
         }
