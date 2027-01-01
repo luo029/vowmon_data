@@ -249,12 +249,20 @@
      "core": false
     }
    ],
-   "racialSkills": [],
+   "racialSkills": [
+    {
+     "name": "乘风",
+     "level": "入门",
+     "unlockLevel": 4,
+     "learned": false,
+     "core": false
+    }
+   ],
    "inheritedSkills": [],
    "bloodline": "无",
    "bloodlineSkill": "",
    "bloodlineAttr": "",
-   "level": 1,
+   "level": 8,
    "ownerId": "cha003",
    "items": [],
    "shiny": true,
@@ -596,7 +604,7 @@
    "bloodline": "无",
    "bloodlineSkill": "",
    "bloodlineAttr": "",
-   "level": 6,
+   "level": 9,
    "ownerId": "cha013",
    "items": [],
    "shiny": false,
@@ -650,8 +658,98 @@
    "bloodline": "无",
    "bloodlineSkill": "",
    "bloodlineAttr": "",
-   "level": 6,
+   "level": 9,
    "ownerId": "cha014",
+   "items": [],
+   "shiny": false,
+   "groupId": "",
+   "body": null,
+   "spirit": null,
+   "energy": null,
+   "rankFlags": {
+    "quan": false,
+    "wei": true,
+    "li": true
+   },
+   "scopeNote": "",
+   "authority": {
+    "roots": 0,
+    "rootNames": [],
+    "type": "",
+    "node": "",
+    "subRank": ""
+   },
+   "taxonomy": {
+    "domain": "",
+    "kingdom": "",
+    "phylum": "",
+    "class": "",
+    "order": "",
+    "family": "",
+    "genus": "",
+    "species": ""
+   },
+   "contractDate": "",
+   "contractChapter": "",
+   "milestones": [],
+   "experience": "",
+   "customFields": [],
+   "notes": ""
+  },
+  {
+   "id": "ind012",
+   "nickname": "阿狸",
+   "speciesId": "258",
+   "gender": "",
+   "nature": "",
+   "personality": "",
+   "traits": [
+    "坝基"
+   ],
+   "skills": [
+    {
+     "name": "水矢",
+     "level": "入门",
+     "core": false
+    },
+    {
+     "name": "冲撞",
+     "level": "入门",
+     "core": false
+    },
+    {
+     "name": "磨牙",
+     "level": "入门",
+     "core": false
+    },
+    {
+     "name": "拍水",
+     "level": "入门",
+     "core": false
+    }
+   ],
+   "racialSkills": [
+    {
+     "name": "抡木",
+     "level": "入门",
+     "unlockLevel": 15,
+     "learned": false,
+     "core": false
+    },
+    {
+     "name": "抱木",
+     "level": "入门",
+     "unlockLevel": 7,
+     "learned": true,
+     "core": false
+    }
+   ],
+   "inheritedSkills": [],
+   "bloodline": "无",
+   "bloodlineSkill": "",
+   "bloodlineAttr": "",
+   "level": 12,
+   "ownerId": "cha015",
    "items": [],
    "shiny": false,
    "groupId": "",
