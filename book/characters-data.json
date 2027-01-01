@@ -477,9 +477,51 @@
    "energy": null,
    "inventory": [],
    "vowIds": [],
-   "links": [],
+   "links": [
+    {
+     "id": "cha014",
+     "rel": "女友",
+     "note": ""
+    }
+   ],
    "bio": "",
    "background": "临海一中【原零班生】，后在挑战赛上，被裴居易打败",
+   "personality": "",
+   "relations": "",
+   "appearance": "",
+   "strength": "",
+   "avatar": "",
+   "avatarFace": "",
+   "leagueNoHistory": [],
+   "milestones": [],
+   "groupId": "临海一中",
+   "customFields": [],
+   "notes": ""
+  },
+  {
+   "id": "cha014",
+   "name": "任娇",
+   "title": "",
+   "faction": "",
+   "birthplace": "",
+   "position": "",
+   "leagueNo": "",
+   "intlNo": "",
+   "money": 0,
+   "body": null,
+   "spirit": null,
+   "energy": null,
+   "inventory": [],
+   "vowIds": [],
+   "links": [
+    {
+     "id": "cha013",
+     "rel": "男友",
+     "note": ""
+    }
+   ],
+   "bio": "",
+   "background": "临海一中【原零班生】，后在挑战赛上，被杨凡打败",
    "personality": "",
    "relations": "",
    "appearance": "",
@@ -594,6 +636,11 @@
   {
    "name": "好友",
    "rev": "好友",
+   "isDefault": true
+  },
+  {
+   "name": "男友",
+   "rev": "女友",
    "isDefault": true
   }
  ]
