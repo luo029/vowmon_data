@@ -232,7 +232,23 @@
    "nature": "胆小",
    "personality": "胆小的小公主，喜欢待在裴居易的头顶。\n时而展翅，但却不飞翔。",
    "traits": [],
-   "skills": [],
+   "skills": [
+    {
+     "name": "掠影",
+     "level": "入门",
+     "core": false
+    },
+    {
+     "name": "水矢",
+     "level": "入门",
+     "core": false
+    },
+    {
+     "name": "乘风",
+     "level": "入门",
+     "core": false
+    }
+   ],
    "racialSkills": [],
    "inheritedSkills": [],
    "bloodline": "无",
@@ -403,8 +419,44 @@
    "nature": "固执",
    "personality": "憨憨的，喜欢蹲着一动不动",
    "traits": [],
-   "skills": [],
-   "racialSkills": [],
+   "skills": [
+    {
+     "name": "冲撞",
+     "level": "熟练",
+     "core": false
+    },
+    {
+     "name": "火苗",
+     "level": "熟练",
+     "core": false
+    },
+    {
+     "name": "掠影",
+     "level": "熟练",
+     "core": false
+    },
+    {
+     "name": "鸣响",
+     "level": "入门",
+     "core": false
+    }
+   ],
+   "racialSkills": [
+    {
+     "name": "跃焰",
+     "level": "入门",
+     "unlockLevel": 17,
+     "learned": false,
+     "core": false
+    },
+    {
+     "name": "焦爪",
+     "level": "熟练",
+     "unlockLevel": 9,
+     "learned": true,
+     "core": true
+    }
+   ],
    "inheritedSkills": [],
    "bloodline": "无",
    "bloodlineSkill": "",
