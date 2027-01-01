@@ -504,6 +504,9 @@
                 "genus": "沧水",
                 "species": "沧水獭"
             },
+            "region": [
+                "九牧地区"
+            ],
             "origin": "水獭",
             "image": "sprites/007.png",
             "shiny": [
@@ -661,6 +664,9 @@
                 "genus": "焰猫",
                 "species": "煌焰猫"
             },
+            "region": [
+                "九牧地区"
+            ],
             "origin": "山猫",
             "image": "sprites/004.png",
             "shiny": [
@@ -819,6 +825,9 @@
                 "genus": "森鹿",
                 "species": "古森鹿"
             },
+            "region": [
+                "九牧地区"
+            ],
             "origin": "鹿",
             "image": "sprites/001.png",
             "shiny": [
@@ -1341,7 +1350,9 @@
             "evoTo": [
                 "751"
             ],
-            "realmTags": [],
+            "realmTags": [
+                "starter"
+            ],
             "eggGroup": "",
             "rideable": "是",
             "height": 1,
@@ -2312,7 +2323,9 @@
             "evoTo": [
                 "814"
             ],
-            "realmTags": [],
+            "realmTags": [
+                "starter"
+            ],
             "eggGroup": "",
             "rideable": "否",
             "height": 0.25,
@@ -2467,6 +2480,182 @@
                 "spAtk": 92,
                 "spDef": 66,
                 "spd": 106
+            },
+            "rank": "",
+            "evoMethods": []
+        },
+        {
+            "id": "258",
+            "name": "坝狸仔",
+            "types": [
+                "水"
+            ],
+            "stage": "一阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "坝基",
+            "abilityEffect": "自身受到对手的招式伤害后，自身防御+1。多段招式只计 1 次，最多 3 层。离场时清零。",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [],
+            "evoTo": [
+                "259"
+            ],
+            "realmTags": [
+                "starter"
+            ],
+            "eggGroup": "",
+            "rideable": "否",
+            "height": 0.35,
+            "weight": 4.0,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "水",
+                "phylum": "脊索动物",
+                "class": "哺乳",
+                "order": "啮齿",
+                "family": "河狸",
+                "genus": "坝狸",
+                "species": "拦江坝"
+            },
+            "region": [
+                "亚墨"
+            ],
+            "origin": "原创；现实-北美河狸（Castor canadensis，河狸科河狸属）；属性结构参考宝可梦-巨沼怪（只取水 → 水／地面，不取形态与数值）",
+            "image": "",
+            "shiny": [],
+            "description": "坝狸仔总把啃了一半的短木桩抱在怀里，连睡觉也不撒手。",
+            "stats": {
+                "hp": 62,
+                "atk": 60,
+                "def": 55,
+                "spAtk": 38,
+                "spDef": 50,
+                "spd": 45
+            },
+            "rank": "",
+            "evoMethods": [
+                {
+                    "to": "259",
+                    "material": "一捆湿树枝",
+                    "environment": "林间河湾的浅滩",
+                    "ritual": "用尾巴把湿树枝和泥拍上背，垒出第一层小坝基"
+                }
+            ]
+        },
+        {
+            "id": "259",
+            "name": "筑坝狸",
+            "types": [
+                "水",
+                "地面"
+            ],
+            "stage": "二阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "坝基",
+            "abilityEffect": "自身受到对手的招式伤害后，自身防御+1。多段招式只计 1 次，最多 3 层。离场时清零。",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [
+                "258"
+            ],
+            "evoTo": [
+                "260"
+            ],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "否",
+            "height": 0.85,
+            "weight": 28.0,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "水",
+                "phylum": "脊索动物",
+                "class": "哺乳",
+                "order": "啮齿",
+                "family": "河狸",
+                "genus": "坝狸",
+                "species": "拦江坝"
+            },
+            "region": [
+                "亚墨"
+            ],
+            "origin": "原创；现实-北美河狸（Castor canadensis，河狸科河狸属）；属性结构参考宝可梦-巨沼怪（只取水 → 水／地面，不取形态与数值）",
+            "image": "",
+            "shiny": [],
+            "description": "筑坝狸的门牙长成一对橙黄大凿，而且一生都在生长，它只好不停啃树来磨短。",
+            "stats": {
+                "hp": 82,
+                "atk": 82,
+                "def": 78,
+                "spAtk": 45,
+                "spDef": 65,
+                "spd": 68
+            },
+            "rank": "",
+            "evoMethods": [
+                {
+                    "to": "260",
+                    "material": "一截老树桩",
+                    "environment": "两山之间的窄河道",
+                    "ritual": "往河心一趴，拦水成湖"
+                }
+            ]
+        },
+        {
+            "id": "260",
+            "name": "拦江坝",
+            "types": [
+                "水",
+                "地面"
+            ],
+            "stage": "三阶",
+            "evoPos": "初始",
+            "form": "主形态",
+            "ability": "蓄湖",
+            "abilityEffect": "回合结束时，若本回合未受到伤害，回复自身最大 HP 的 1/16。",
+            "ability2": "",
+            "ability2Effect": "",
+            "hiddenAbility": "",
+            "hiddenAbilityEffect": "",
+            "evoFrom": [
+                "259"
+            ],
+            "evoTo": [],
+            "realmTags": [],
+            "eggGroup": "",
+            "rideable": "否",
+            "height": 2.0,
+            "weight": 140.0,
+            "taxonomy": {
+                "domain": "元",
+                "kingdom": "水",
+                "phylum": "脊索动物",
+                "class": "哺乳",
+                "order": "啮齿",
+                "family": "河狸",
+                "genus": "坝狸",
+                "species": "拦江坝"
+            },
+            "region": [
+                "亚墨"
+            ],
+            "origin": "原创；现实-北美河狸（Castor canadensis，河狸科河狸属）；属性结构参考宝可梦-巨沼怪（只取水 → 水／地面，不取形态与数值）",
+            "image": "",
+            "shiny": [],
+            "description": "拦江坝往河道里一趴，就像是一道水坝，会引来不少水属性精灵在它身后安家。",
+            "stats": {
+                "hp": 112,
+                "atk": 112,
+                "def": 108,
+                "spAtk": 55,
+                "spDef": 85,
+                "spd": 58
             },
             "rank": "",
             "evoMethods": []
