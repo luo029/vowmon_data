@@ -315,9 +315,9 @@
    "id": "ind006",
    "nickname": "小薛",
    "speciesId": "004",
-   "gender": "雄",
+   "gender": "雌",
    "nature": "",
-   "personality": "",
+   "personality": "照顾人的好猫",
    "traits": [
     "余火"
    ],
@@ -371,7 +371,7 @@
    "speciesId": "001",
    "gender": "雄",
    "nature": "",
-   "personality": "",
+   "personality": "对主人脾气暴躁，但在其他人面前，是优雅小鹿",
    "traits": [
     "返青"
    ],
@@ -425,8 +425,10 @@
    "speciesId": "725",
    "gender": "雌",
    "nature": "固执",
-   "personality": "憨憨的，喜欢蹲着一动不动",
-   "traits": [],
+   "personality": "憨憨的，喜欢蹲着一动不动。\n平常懒散，战斗的时候格外认真固执。",
+   "traits": [
+    "焦土"
+   ],
    "skills": [
     {
      "name": "冲撞",
