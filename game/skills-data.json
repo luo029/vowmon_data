@@ -781,6 +781,81 @@
             ],
             "stoneLearners": [],
             "origin": "原创"
+        },
+        {
+            "id": "s046",
+            "name": "焦爪",
+            "type": "火",
+            "category": "物理",
+            "cost": 1,
+            "power": 45,
+            "tags": [
+                "进攻",
+                "灼伤"
+            ],
+            "desc": "抬起前爪，爪尖带着炭火朝对手抓去。",
+            "effect": "攻击目标造成伤害。\n\n场上存在【焦土】时，命中后使目标陷入【灼伤】状态。",
+            "learners": [
+                "725",
+                "726",
+                "727"
+            ],
+            "stoneLearners": [],
+            "racial": [
+                {
+                    "rank": "species",
+                    "kingdom": "火",
+                    "node": "日轮猫",
+                    "level": 9
+                }
+            ],
+            "origin": "原创"
+        },
+        {
+            "id": "s047",
+            "name": "跃焰",
+            "type": "火",
+            "category": "物理",
+            "cost": 2,
+            "power": 65,
+            "tags": [
+                "进攻"
+            ],
+            "desc": "尾尖火苗猛地窜高，裹着火光朝对手扑过去。",
+            "effect": "攻击目标造成伤害。\n\n若目标处于【灼伤】状态，本次招式威力提高 50%。",
+            "learners": [
+                "725",
+                "726",
+                "727"
+            ],
+            "stoneLearners": [],
+            "racial": [
+                {
+                    "rank": "genus",
+                    "kingdom": "火",
+                    "node": "阳猫",
+                    "level": 17
+                }
+            ],
+            "origin": "原创"
+        },
+        {
+            "id": "s048",
+            "name": "日轮",
+            "type": "火",
+            "category": "物理",
+            "cost": 3,
+            "power": 100,
+            "tags": [
+                "进攻"
+            ],
+            "desc": "额前太阳轮骤亮，一道灼热火线贴地犁向对手。",
+            "effect": "攻击目标造成伤害。\n\n场上存在【焦土】时，本次招式威力提高 20%。\n\n命中后，【焦土】的持续时间延长 1 回合。",
+            "learners": [
+                "727"
+            ],
+            "stoneLearners": [],
+            "origin": "原创"
         }
     ]
 }
