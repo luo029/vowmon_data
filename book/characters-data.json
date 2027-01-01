@@ -476,7 +476,9 @@
    "spirit": null,
    "energy": null,
    "inventory": [],
-   "vowIds": [],
+   "vowIds": [
+    "ind010"
+   ],
    "links": [
     {
      "id": "cha014",
@@ -512,7 +514,9 @@
    "spirit": null,
    "energy": null,
    "inventory": [],
-   "vowIds": [],
+   "vowIds": [
+    "ind011"
+   ],
    "links": [
     {
      "id": "cha013",
