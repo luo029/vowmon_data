@@ -2524,8 +2524,10 @@
                 "亚墨"
             ],
             "origin": "原创；现实-北美河狸（Castor canadensis，河狸科河狸属）；属性结构参考宝可梦-巨沼怪（只取水 → 水／地面，不取形态与数值）",
-            "image": "",
-            "shiny": [],
+            "image": "sprites/258.png",
+            "shiny": [
+                "sprites/258_s.png"
+            ],
             "description": "坝狸仔总把啃了一半的短木桩抱在怀里，连睡觉也不撒手。",
             "stats": {
                 "hp": 62,
@@ -2586,8 +2588,10 @@
                 "亚墨"
             ],
             "origin": "原创；现实-北美河狸（Castor canadensis，河狸科河狸属）；属性结构参考宝可梦-巨沼怪（只取水 → 水／地面，不取形态与数值）",
-            "image": "",
-            "shiny": [],
+            "image": "sprites/259.png",
+            "shiny": [
+                "sprites/259_s.png"
+            ],
             "description": "筑坝狸的门牙长成一对橙黄大凿，而且一生都在生长，它只好不停啃树来磨短。",
             "stats": {
                 "hp": 82,
@@ -2646,8 +2650,10 @@
                 "亚墨"
             ],
             "origin": "原创；现实-北美河狸（Castor canadensis，河狸科河狸属）；属性结构参考宝可梦-巨沼怪（只取水 → 水／地面，不取形态与数值）",
-            "image": "",
-            "shiny": [],
+            "image": "sprites/260.png",
+            "shiny": [
+                "sprites/260_s.png"
+            ],
             "description": "拦江坝往河道里一趴，就像是一道水坝，会引来不少水属性精灵在它身后安家。",
             "stats": {
                 "hp": 112,
