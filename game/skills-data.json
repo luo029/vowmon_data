@@ -740,9 +740,19 @@
             "desc": "把怀里的短木桩横在身前，缩起脑袋抱紧。",
             "effect": "自身防御+1，速度-1。",
             "learners": [
-                "258"
+                "258",
+                "259",
+                "260"
             ],
             "stoneLearners": [],
+            "racial": [
+                {
+                    "rank": "species",
+                    "kingdom": "水",
+                    "node": "拦江坝",
+                    "level": 7
+                }
+            ],
             "origin": "原创"
         },
         {
@@ -777,9 +787,19 @@
             "desc": "抱紧木桩，把啃出尖的一头朝对手抡过去。",
             "effect": "攻击目标造成伤害。\n\n命中后有 50% 的几率令目标的防御-1。",
             "learners": [
-                "258"
+                "258",
+                "259",
+                "260"
             ],
             "stoneLearners": [],
+            "racial": [
+                {
+                    "rank": "genus",
+                    "kingdom": "水",
+                    "node": "坝狸",
+                    "level": 15
+                }
+            ],
             "origin": "原创"
         },
         {
