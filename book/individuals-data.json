@@ -527,6 +527,114 @@
    "experience": "",
    "customFields": [],
    "notes": ""
+  },
+  {
+   "id": "ind010",
+   "nickname": "",
+   "speciesId": "187",
+   "gender": "",
+   "nature": "",
+   "personality": "",
+   "traits": [
+    "滚焰"
+   ],
+   "skills": [],
+   "racialSkills": [],
+   "inheritedSkills": [],
+   "bloodline": "无",
+   "bloodlineSkill": "",
+   "bloodlineAttr": "",
+   "level": 6,
+   "ownerId": "cha013",
+   "items": [],
+   "shiny": false,
+   "groupId": "",
+   "body": null,
+   "spirit": null,
+   "energy": null,
+   "rankFlags": {
+    "quan": false,
+    "wei": true,
+    "li": true
+   },
+   "scopeNote": "",
+   "authority": {
+    "roots": 0,
+    "rootNames": [],
+    "type": "",
+    "node": "",
+    "subRank": ""
+   },
+   "taxonomy": {
+    "domain": "",
+    "kingdom": "",
+    "phylum": "",
+    "class": "",
+    "order": "",
+    "family": "",
+    "genus": "",
+    "species": ""
+   },
+   "contractDate": "",
+   "contractChapter": "",
+   "milestones": [],
+   "experience": "",
+   "customFields": [],
+   "notes": ""
+  },
+  {
+   "id": "ind011",
+   "nickname": "",
+   "speciesId": "004",
+   "gender": "",
+   "nature": "",
+   "personality": "",
+   "traits": [
+    "余火"
+   ],
+   "skills": [],
+   "racialSkills": [],
+   "inheritedSkills": [],
+   "bloodline": "无",
+   "bloodlineSkill": "",
+   "bloodlineAttr": "",
+   "level": 6,
+   "ownerId": "cha014",
+   "items": [],
+   "shiny": false,
+   "groupId": "",
+   "body": null,
+   "spirit": null,
+   "energy": null,
+   "rankFlags": {
+    "quan": false,
+    "wei": true,
+    "li": true
+   },
+   "scopeNote": "",
+   "authority": {
+    "roots": 0,
+    "rootNames": [],
+    "type": "",
+    "node": "",
+    "subRank": ""
+   },
+   "taxonomy": {
+    "domain": "",
+    "kingdom": "",
+    "phylum": "",
+    "class": "",
+    "order": "",
+    "family": "",
+    "genus": "",
+    "species": ""
+   },
+   "contractDate": "",
+   "contractChapter": "",
+   "milestones": [],
+   "experience": "",
+   "customFields": [],
+   "notes": ""
   }
  ],
  "fieldTemplates": [],
