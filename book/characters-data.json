@@ -552,7 +552,9 @@
    "spirit": 7,
    "energy": 280,
    "inventory": [],
-   "vowIds": [],
+   "vowIds": [
+    "ind012"
+   ],
    "links": [],
    "bio": "",
    "background": "",
