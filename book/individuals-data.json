@@ -327,7 +327,7 @@
    "bloodline": "无",
    "bloodlineSkill": "",
    "bloodlineAttr": "",
-   "level": 10,
+   "level": 14,
    "ownerId": "cha006",
    "items": [],
    "shiny": false,
@@ -381,7 +381,7 @@
    "bloodline": "无",
    "bloodlineSkill": "",
    "bloodlineAttr": "",
-   "level": 8,
+   "level": 14,
    "ownerId": "cha008",
    "items": [],
    "shiny": false,
@@ -431,17 +431,17 @@
     {
      "name": "冲撞",
      "level": "熟练",
-     "core": false
+     "core": true
     },
     {
      "name": "火苗",
      "level": "熟练",
-     "core": false
+     "core": true
     },
     {
      "name": "掠影",
      "level": "熟练",
-     "core": false
+     "core": true
     },
     {
      "name": "鸣响",
@@ -469,7 +469,7 @@
    "bloodline": "无",
    "bloodlineSkill": "",
    "bloodlineAttr": "",
-   "level": 15,
+   "level": 16,
    "ownerId": "cha007",
    "items": [],
    "shiny": false,
