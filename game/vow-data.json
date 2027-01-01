@@ -34,7 +34,9 @@
                 "genus": "武犬",
                 "species": "武豪"
             },
-            "region": [],
+            "region": [
+                "九牧"
+            ],
             "origin": "宝可梦-怪力",
             "image": "sprites/068.png",
             "shiny": [
@@ -78,6 +80,9 @@
             "rideable": "",
             "height": 1.6,
             "weight": 75,
+            "region": [
+                "九牧"
+            ],
             "origin": "宝可梦-豪力",
             "image": "sprites/067.png",
             "shiny": [
@@ -129,6 +134,9 @@
             "rideable": "",
             "height": 0.8,
             "weight": 19.6,
+            "region": [
+                "九牧"
+            ],
             "origin": "宝可梦-腕力",
             "image": "sprites/066.png",
             "shiny": [
@@ -191,7 +199,9 @@
                 "genus": "随浪",
                 "species": "浮水鸥"
             },
-            "region": [],
+            "region": [
+                "九牧"
+            ],
             "origin": "宝可梦-大嘴鸥",
             "image": "sprites/279.png",
             "shiny": [
@@ -234,6 +244,9 @@
             "rideable": "",
             "height": 0.6,
             "weight": 9.9,
+            "region": [
+                "九牧"
+            ],
             "origin": "宝可梦-长翅鸥",
             "image": "sprites/278.png",
             "shiny": [
@@ -294,7 +307,9 @@
                 "genus": "音蟋",
                 "species": "鸣笙君"
             },
-            "region": [],
+            "region": [
+                "九牧"
+            ],
             "origin": "宝可梦-音箱蟀",
             "image": "sprites/402.png",
             "shiny": [
@@ -346,7 +361,9 @@
                 "genus": "音蟋",
                 "species": "鸣笙君"
             },
-            "region": "",
+            "region": [
+                "九牧"
+            ],
             "origin": "宝可梦-圆法师",
             "image": "sprites/401.png",
             "shiny": [
@@ -398,7 +415,9 @@
                 "genus": "沧水",
                 "species": "沧水獭"
             },
-            "region": [],
+            "region": [
+                "九牧"
+            ],
             "origin": "",
             "image": "sprites/009.png",
             "shiny": [
@@ -442,6 +461,9 @@
             "rideable": "",
             "height": 0.91,
             "weight": 20.1,
+            "region": [
+                "九牧"
+            ],
             "origin": "",
             "image": "sprites/008.png",
             "shiny": [
@@ -505,7 +527,7 @@
                 "species": "沧水獭"
             },
             "region": [
-                "九牧地区"
+                "九牧"
             ],
             "origin": "水獭",
             "image": "sprites/007.png",
@@ -558,7 +580,9 @@
                 "genus": "焰猫",
                 "species": "煌焰猫"
             },
-            "region": [],
+            "region": [
+                "九牧"
+            ],
             "origin": "",
             "image": "sprites/006.png",
             "shiny": [
@@ -602,6 +626,9 @@
             "rideable": "",
             "height": 0.98,
             "weight": 22.3,
+            "region": [
+                "九牧"
+            ],
             "origin": "",
             "image": "sprites/005.png",
             "shiny": [
@@ -665,7 +692,7 @@
                 "species": "煌焰猫"
             },
             "region": [
-                "九牧地区"
+                "九牧"
             ],
             "origin": "山猫",
             "image": "sprites/004.png",
@@ -718,7 +745,9 @@
                 "genus": "森鹿",
                 "species": "古森鹿"
             },
-            "region": [],
+            "region": [
+                "九牧"
+            ],
             "origin": "",
             "image": "sprites/003.png",
             "shiny": [
@@ -772,6 +801,9 @@
                 "genus": "森鹿",
                 "species": "古森鹿"
             },
+            "region": [
+                "九牧"
+            ],
             "origin": "",
             "image": "sprites/002.png",
             "shiny": [
@@ -826,7 +858,7 @@
                 "species": "古森鹿"
             },
             "region": [
-                "九牧地区"
+                "九牧"
             ],
             "origin": "鹿",
             "image": "sprites/001.png",
@@ -881,7 +913,7 @@
                 "species": "丰收豕"
             },
             "region": [
-                "九牧地区"
+                "九牧"
             ],
             "origin": "神话-山海经-当康；现实-野猪（Sus scrofa）",
             "image": "sprites/498.png",
@@ -938,7 +970,7 @@
                 "species": "丰收豕"
             },
             "region": [
-                "九牧地区"
+                "九牧"
             ],
             "origin": "神话-山海经-当康；现实-野猪（Sus scrofa）",
             "image": "sprites/499.png",
@@ -993,7 +1025,7 @@
                 "species": "丰收豕"
             },
             "region": [
-                "九牧地区"
+                "九牧"
             ],
             "origin": "神话-山海经-当康；现实-野猪（Sus scrofa）",
             "image": "sprites/500.png",
@@ -1046,7 +1078,9 @@
                 "genus": "陶窑",
                 "species": "窑变龙"
             },
-            "region": [],
+            "region": [
+                "九牧"
+            ],
             "origin": "宝可梦-小火龙；神话-沙罗曼达；现实-中国石龙子（Plestiodon chinensis）",
             "image": "sprites/909.png",
             "shiny": [
@@ -1101,7 +1135,9 @@
                 "genus": "陶窑",
                 "species": "窑变龙"
             },
-            "region": [],
+            "region": [
+                "九牧"
+            ],
             "origin": "宝可梦-小火龙；神话-沙罗曼达；现实-中国石龙子（Plestiodon chinensis）",
             "image": "sprites/910.png",
             "shiny": [
@@ -1154,7 +1190,9 @@
                 "genus": "陶窑",
                 "species": "窑变龙"
             },
-            "region": [],
+            "region": [
+                "九牧"
+            ],
             "origin": "宝可梦-小火龙；神话-沙罗曼达；现实-中国石龙子（Plestiodon chinensis）",
             "image": "sprites/911.png",
             "shiny": [
@@ -1206,7 +1244,9 @@
                 "genus": "阳猫",
                 "species": "日轮猫"
             },
-            "region": [],
+            "region": [
+                "九牧"
+            ],
             "origin": "原创；宝可梦-火斑喵线（只取三阶火猫结构）；现实-猫科骨架参考",
             "image": "sprites/725.png",
             "shiny": [
@@ -1260,7 +1300,9 @@
                 "genus": "阳猫",
                 "species": "日轮猫"
             },
-            "region": [],
+            "region": [
+                "九牧"
+            ],
             "origin": "原创；宝可梦-火斑喵线（只取三阶火猫结构）；现实-猫科骨架参考",
             "image": "sprites/726.png",
             "shiny": [
@@ -1313,7 +1355,9 @@
                 "genus": "阳猫",
                 "species": "日轮猫"
             },
-            "region": [],
+            "region": [
+                "九牧"
+            ],
             "origin": "原创；宝可梦-火斑喵线（只取三阶火猫结构）；现实-猫科骨架参考",
             "image": "sprites/727.png",
             "shiny": [
@@ -1570,7 +1614,9 @@
                 "genus": "浣蛾",
                 "species": "耀夜蛾"
             },
-            "region": [],
+            "region": [
+                "九牧"
+            ],
             "origin": "宝可梦-燃烧虫→火神蛾（只取虫 / 火两段结构，不取数值与招式）；神话-礼记·月令-腐草为萤；现实-夜蛾科（Noctuidae）",
             "image": "sprites/636.png",
             "shiny": [
@@ -1630,7 +1676,9 @@
                 "genus": "浣蛾",
                 "species": "耀夜蛾"
             },
-            "region": [],
+            "region": [
+                "九牧"
+            ],
             "origin": "宝可梦-燃烧虫→火神蛾（只取虫 / 火两段结构，不取数值与招式）；神话-礼记·月令-腐草为萤；现实-夜蛾科（Noctuidae）",
             "image": "sprites/637.png",
             "shiny": [
@@ -1684,7 +1732,7 @@
                 "species": "引风犬"
             },
             "region": [
-                "九牧地区"
+                "九牧"
             ],
             "origin": "原创；九牧风犬；造型参考-奥拉星-可达犬线",
             "image": "sprites/506.png",
@@ -1748,7 +1796,7 @@
                 "species": "引风犬"
             },
             "region": [
-                "九牧地区"
+                "九牧"
             ],
             "origin": "原创；九牧风犬；造型参考-奥拉星-可达犬线",
             "image": "sprites/507.png",
@@ -1810,7 +1858,7 @@
                 "species": "引风犬"
             },
             "region": [
-                "九牧地区"
+                "九牧"
             ],
             "origin": "原创；九牧风犬；造型参考-奥拉星-可达犬线",
             "image": "sprites/508.png",
